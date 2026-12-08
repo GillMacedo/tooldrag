@@ -1,0 +1,47 @@
+{
+	"Path": "example.com/orders-split",
+	"Main": true,
+	"Dir": "/workspace/repo/examples/orders-split",
+	"GoMod": "/workspace/repo/examples/orders-split/go.mod",
+	"GoVersion": "1.24"
+}
+{
+	"Path": "example.com/assert",
+	"Version": "v1.0.0",
+	"Time": "2026-01-01T00:00:00Z",
+	"Dir": "/tmp/exmodcache2/example.com/assert@v1.0.0",
+	"GoMod": "/tmp/exmodcache2/cache/download/example.com/assert/@v/v1.0.0.mod",
+	"GoVersion": "1.21",
+	"Sum": "h1:A13Zz584T25JRm1pC0Ov+PPJw/qMMhzPRZ4kEYBAUTY=",
+	"GoModSum": "h1:QbrEMVca73Xh4KLp0qeVOoqMept/eY+jpu3muMHnG+Y="
+}
+{
+	"Path": "example.com/clock",
+	"Version": "v1.0.0",
+	"Time": "2026-01-01T00:00:00Z",
+	"Dir": "/tmp/exmodcache2/example.com/clock@v1.0.0",
+	"GoMod": "/tmp/exmodcache2/cache/download/example.com/clock/@v/v1.0.0.mod",
+	"GoVersion": "1.21",
+	"Sum": "h1:sT3g8lAQOsOREOST9AyTXqdgFwqTp5rT+PlyNI019eg=",
+	"GoModSum": "h1:giodeOPpKOEc3nLLw8P1w9g4RbmgcXzpY2tpkFo4BLI="
+}
+{
+	"Path": "example.com/payclient",
+	"Version": "v1.0.0",
+	"Time": "2026-01-01T00:00:00Z",
+	"Dir": "/tmp/exmodcache2/example.com/payclient@v1.0.0",
+	"GoMod": "/tmp/exmodcache2/cache/download/example.com/payclient/@v/v1.0.0.mod",
+	"GoVersion": "1.21",
+	"Sum": "h1:TMGs9aq35f6/ixw+ZXqLLFGW2isxFglICc5gNZwBdqA=",
+	"GoModSum": "h1:rzZSFU6JpWPxpbmKtYOaRJpVK5vjrhOLp884LC3a/GI="
+}
+{
+	"Path": "example.com/retry",
+	"Version": "v1.0.0",
+	"Time": "2026-01-01T00:00:00Z",
+	"Dir": "/tmp/exmodcache2/example.com/retry@v1.0.0",
+	"GoMod": "/tmp/exmodcache2/cache/download/example.com/retry/@v/v1.0.0.mod",
+	"GoVersion": "1.21",
+	"Sum": "h1:Ub0c7o6J5GXK5M8LVuQezbO1MxgosKox8oSEzGpBmMg=",
+	"GoModSum": "h1:l2OtJRGSMbfFI4upuyw5wYBd89sQGFUtrAj+b56KSd0="
+}

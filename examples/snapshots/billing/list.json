@@ -1,0 +1,59 @@
+{
+	"Path": "example.com/billing",
+	"Main": true,
+	"Dir": "/workspace/repo/examples/billing",
+	"GoMod": "/workspace/repo/examples/billing/go.mod",
+	"GoVersion": "1.22"
+}
+{
+	"Path": "example.com/assert",
+	"Version": "v1.2.0",
+	"Time": "2026-01-01T00:00:00Z",
+	"Indirect": true,
+	"Dir": "/tmp/exmodcache2/example.com/assert@v1.2.0",
+	"GoMod": "/tmp/exmodcache2/cache/download/example.com/assert/@v/v1.2.0.mod",
+	"GoVersion": "1.21",
+	"Sum": "h1:J18HwuznzUDou3wBvROUse0fs2V7+/Mi3r8T9eLvdxA=",
+	"GoModSum": "h1:QbrEMVca73Xh4KLp0qeVOoqMept/eY+jpu3muMHnG+Y="
+}
+{
+	"Path": "example.com/astutil",
+	"Version": "v0.3.0",
+	"Time": "2026-01-01T00:00:00Z",
+	"Indirect": true,
+	"Dir": "/tmp/exmodcache2/example.com/astutil@v0.3.0",
+	"GoMod": "/tmp/exmodcache2/cache/download/example.com/astutil/@v/v0.3.0.mod",
+	"GoVersion": "1.21",
+	"Sum": "h1:YVA9FT+pW46wcQaHv/U3hsbMY6qYjPVoOtyDgSFzYvM=",
+	"GoModSum": "h1:4dGMKupZKQEF6ujRp83m0zbTESUqsreSIdlTrhHPURE="
+}
+{
+	"Path": "example.com/lintkit",
+	"Version": "v0.9.0",
+	"Time": "2026-01-01T00:00:00Z",
+	"Dir": "/tmp/exmodcache2/example.com/lintkit@v0.9.0",
+	"GoMod": "/tmp/exmodcache2/cache/download/example.com/lintkit/@v/v0.9.0.mod",
+	"GoVersion": "1.21",
+	"Sum": "h1:CXi+M/NUUtfl5o/y7yb0+e+hpzgvxJoDp+Z++hd2vvg=",
+	"GoModSum": "h1:tpJAxPo4jIj1dkCdfIeoz48dYHKqk7qGrkzO2h2bC8M="
+}
+{
+	"Path": "example.com/payclient",
+	"Version": "v1.0.0",
+	"Time": "2026-01-01T00:00:00Z",
+	"Dir": "/tmp/exmodcache2/example.com/payclient@v1.0.0",
+	"GoMod": "/tmp/exmodcache2/cache/download/example.com/payclient/@v/v1.0.0.mod",
+	"GoVersion": "1.21",
+	"Sum": "h1:TMGs9aq35f6/ixw+ZXqLLFGW2isxFglICc5gNZwBdqA=",
+	"GoModSum": "h1:rzZSFU6JpWPxpbmKtYOaRJpVK5vjrhOLp884LC3a/GI="
+}
+{
+	"Path": "example.com/retry",
+	"Version": "v1.4.0",
+	"Time": "2026-01-01T00:00:00Z",
+	"Dir": "/tmp/exmodcache2/example.com/retry@v1.4.0",
+	"GoMod": "/tmp/exmodcache2/cache/download/example.com/retry/@v/v1.4.0.mod",
+	"GoVersion": "1.21",
+	"Sum": "h1:xOE5kSizsJprA29V4Vo/WyJU0fpNWAVhzPXjO1tWjxo=",
+	"GoModSum": "h1:l2OtJRGSMbfFI4upuyw5wYBd89sQGFUtrAj+b56KSd0="
+}

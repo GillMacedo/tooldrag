@@ -1,0 +1,9 @@
+[
+	{
+		"package": "example.com/lintkit/cmd/lintkit",
+		"source": "tools/tools.go:8",
+		"tags": [
+			"tools"
+		]
+	}
+]

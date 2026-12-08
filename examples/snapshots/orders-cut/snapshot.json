@@ -1,0 +1,15 @@
+{
+	"tool": "tooldrag 0.1.0",
+	"module": "example.com/orders",
+	"files": {
+		"build.json": "eede203471179d98b15b3855a508fd02c2d4aab7838655e19062a5960bc324c5",
+		"edit.json": "efe79e78b92e749c2e113c1c00cc536c0c2823a43a9bd69ab47ea5a08092b30d",
+		"go.mod.txt": "8825409a20873e301d0ee50cbcbb22fb5427c0d0e9da55a2788c6c1c3e569234",
+		"graph.txt": "09f7098a60c46bcd7c4f6abffe91348cd2d5dfdc3e4c494ce68afd476c1ce3d5",
+		"imports.json": "bfd484a389603209cb2902ed8870c0b8537a9996d986a77670cd2e8eb665ba28",
+		"list.json": "4fe8a57089d5afc6ede5a0afc58020b77c871c06ce24f6b09a9d73a3e50f2f82",
+		"roots.json": "54f3f6fda14c0b0dcd882cb8516f4cf96ae787f0bbb513af545eb1d82266a625",
+		"test.json": "b875fa704522147c98bc12d7013097f0ca8e8ad6f9a9b56b147b2dc748c87984",
+		"tools.json": "cfd859d83fe3e55e603d308fa2188d8d189ff1bca1b522d217a72edb59c59218"
+	}
+}

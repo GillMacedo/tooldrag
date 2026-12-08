@@ -1,0 +1,6 @@
+[
+	{
+		"package": "example.com/lintkit/cmd/lintkit",
+		"source": "go.mod:17"
+	}
+]

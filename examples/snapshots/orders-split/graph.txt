@@ -1,0 +1,12 @@
+example.com/orders-split example.com/assert@v1.0.0
+example.com/orders-split example.com/clock@v1.0.0
+example.com/orders-split example.com/payclient@v1.0.0
+example.com/orders-split example.com/retry@v1.0.0
+example.com/orders-split go@1.24
+example.com/assert@v1.0.0 go@1.21
+example.com/clock@v1.0.0 go@1.21
+example.com/payclient@v1.0.0 example.com/assert@v1.0.0
+example.com/payclient@v1.0.0 example.com/retry@v1.0.0
+example.com/payclient@v1.0.0 go@1.21
+example.com/retry@v1.0.0 go@1.21
+go@1.24 toolchain@go1.24

@@ -1,0 +1,15 @@
+example.com/ledger example.com/assert@v1.2.0
+example.com/ledger example.com/astutil@v0.3.0
+example.com/ledger example.com/clock@v1.0.0
+example.com/ledger example.com/lintkit@v0.9.0
+example.com/ledger example.com/retry@v1.4.0
+example.com/ledger go@1.22
+example.com/assert@v1.2.0 go@1.21
+example.com/astutil@v0.3.0 go@1.21
+example.com/clock@v1.0.0 go@1.21
+example.com/lintkit@v0.9.0 example.com/assert@v1.2.0
+example.com/lintkit@v0.9.0 example.com/astutil@v0.3.0
+example.com/lintkit@v0.9.0 example.com/retry@v1.4.0
+example.com/lintkit@v0.9.0 go@1.21
+example.com/retry@v1.4.0 go@1.21
+go@1.22 toolchain@go1.22

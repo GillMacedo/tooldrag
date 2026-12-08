@@ -1,0 +1,15 @@
+{
+	"tool": "tooldrag 0.1.0",
+	"module": "example.com/ledger",
+	"files": {
+		"build.json": "8fc7f4f0016f14de85778e75af9384092323433d1269d9530c25b54169fd26e2",
+		"edit.json": "3aba5272f29ff2c4764c9abbe9e1e2f84dceaa0ee2e6e52a311af55653b02cff",
+		"go.mod.txt": "7bb0a7507deb84c97253f01111b05d7800326733477f2b9377b352d307a7acda",
+		"graph.txt": "142d41feac1b8fb7fed73b77364272010c42e1f7875417c1916b7109e80bcce0",
+		"imports.json": "f0e065d58cdf874fc39f23387721a698621560ac6da2d30cbea2b2e6d2f64b3c",
+		"list.json": "466332ccf2f569b231e5c01c9edf565039ca99d4a6adacd48ad3b4e1e925632c",
+		"roots.json": "956edba8cf22a0641aec6b2347ceb18768cdc06b935b4312def2fe981f666ffb",
+		"test.json": "8fc7f4f0016f14de85778e75af9384092323433d1269d9530c25b54169fd26e2",
+		"tools.json": "0324b25312c0e7791544dde93b44a482fb8303131165b6adc61449a4510f7c59"
+	}
+}

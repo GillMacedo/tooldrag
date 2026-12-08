@@ -1,0 +1,31 @@
+{
+	"Module": {
+		"Path": "example.com/ledger"
+	},
+	"Go": "1.22",
+	"Require": [
+		{
+			"Path": "example.com/clock",
+			"Version": "v1.0.0"
+		},
+		{
+			"Path": "example.com/lintkit",
+			"Version": "v0.9.0"
+		},
+		{
+			"Path": "example.com/assert",
+			"Version": "v1.2.0",
+			"Indirect": true
+		},
+		{
+			"Path": "example.com/astutil",
+			"Version": "v0.3.0",
+			"Indirect": true
+		},
+		{
+			"Path": "example.com/retry",
+			"Version": "v1.4.0",
+			"Indirect": true
+		}
+	]
+}

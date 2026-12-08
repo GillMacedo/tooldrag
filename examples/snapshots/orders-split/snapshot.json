@@ -1,0 +1,14 @@
+{
+	"tool": "tooldrag 0.1.0",
+	"module": "example.com/orders-split",
+	"files": {
+		"build.json": "e8aaaf730633be199af8ccf266d2de20febb0e8f94aae4acdb2abf3d2c46d16a",
+		"edit.json": "4370bf0444c4c77f3c371212852f7cc03e7b6d0bb9f25d19cea6688617d26b39",
+		"go.mod.txt": "bfe8e508b3c1c678ad74560d90cb329b40cfd3c964c0b299e7d11565d8f303fe",
+		"graph.txt": "9c2eff44369d4e0f1a874d0d89493eaac544a738c1466cee810f544b0298cfc6",
+		"imports.json": "bfd484a389603209cb2902ed8870c0b8537a9996d986a77670cd2e8eb665ba28",
+		"list.json": "ace05f128812d3aca4ec048766ace9d16eb864c44a61f47dbda6dd6fa1db82d3",
+		"roots.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+		"test.json": "874b408ed77b2a85bfd18ce7042d688aa41931d38eb2ea6f16f00ce37a52bfb2"
+	}
+}

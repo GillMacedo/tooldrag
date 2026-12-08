@@ -1,0 +1,15 @@
+{
+	"tool": "tooldrag 0.1.0",
+	"module": "example.com/billing",
+	"files": {
+		"build.json": "a2962c91f1b09b41c127978f7b027dcf6b87a1783f0f4903dbdb834e4d97f24b",
+		"edit.json": "8e239e25e7436ca60c889009ea512545698d12c152eba54a026ba467bd0a7d95",
+		"go.mod.txt": "591e7b70a1b021a17a01c23f0e18bee22a6ea4241548d046d16383bc06cab081",
+		"graph.txt": "acd2331d5907b43cd17def54e872e95ef6bbd4dce520f78066344ff90c321a0f",
+		"imports.json": "98954d9a65fad770cb3e20ab978bc6ccfe0531d6772ede304eb1d6b629847c04",
+		"list.json": "e9bef463c72443dbacb9400416cf777ffa449597f3629e9179662cf6b76c5ece",
+		"roots.json": "956edba8cf22a0641aec6b2347ceb18768cdc06b935b4312def2fe981f666ffb",
+		"test.json": "a2962c91f1b09b41c127978f7b027dcf6b87a1783f0f4903dbdb834e4d97f24b",
+		"tools.json": "6af42aecab00ca05e0021e07bced327cebb65b576f4f87e10e09af4319104185"
+	}
+}

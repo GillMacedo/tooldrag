@@ -1,0 +1,8 @@
+[
+	"example.com/assert",
+	"example.com/clock",
+	"example.com/payclient",
+	"example.com/retry",
+	"fmt",
+	"testing"
+]

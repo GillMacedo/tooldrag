@@ -1,0 +1,34 @@
+[
+	{
+		"package": "github.com/boumenot/gocover-cobertura",
+		"source": "go.mod:6"
+	},
+	{
+		"package": "github.com/golangci/golangci-lint/v2/cmd/golangci-lint",
+		"source": "go.mod:7"
+	},
+	{
+		"package": "github.com/jstemmer/go-junit-report",
+		"source": "go.mod:8"
+	},
+	{
+		"package": "github.com/princjef/gomarkdoc/cmd/gomarkdoc",
+		"source": "go.mod:9"
+	},
+	{
+		"package": "github.com/segmentio/golines",
+		"source": "go.mod:10"
+	},
+	{
+		"package": "go.uber.org/mock/mockgen",
+		"source": "go.mod:11"
+	},
+	{
+		"package": "golang.org/x/vuln/cmd/govulncheck",
+		"source": "go.mod:12"
+	},
+	{
+		"package": "mvdan.cc/gofumpt",
+		"source": "go.mod:13"
+	}
+]

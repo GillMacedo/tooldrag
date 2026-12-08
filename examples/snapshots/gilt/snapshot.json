@@ -1,0 +1,15 @@
+{
+	"tool": "tooldrag 0.1.0",
+	"module": "github.com/retr0h/gilt/v2",
+	"files": {
+		"build.json": "4665bdb6b2138d57adec0e796bdcba4e749f8ac754ae0d74a1712245a4ce1537",
+		"edit.json": "4823002ff49719e9e38e22e5653fe2a15fbbfc3ddc8e8065d5f856c2e949b021",
+		"go.mod.txt": "a670e85500c45ee01b879fe6b80baa559c8d846fd4395a48987379ecb0c077bc",
+		"graph.txt": "d0a863174708fbe41bf86a5ea08e4bdcdb62b988e80d082c812260f93d9ecf8c",
+		"imports.json": "695d8b49705ef7dcefffdbc5983e4281146fb1cea5d4eaefbf7f9660d4a527ff",
+		"list.json": "72e691da3a5d44d36ae9b04e1b9330f95f39dacaa20abc87c27ad627057c6d12",
+		"roots.json": "e5c14cbfdbf556e2ac52537f5a1f67146d98c96755b8bd0e94121eb311fec6c7",
+		"test.json": "a97962d19042c62ba41e67df57f59c1bdb65edabf91abf6d9a6f16b66accfc7a",
+		"tools.json": "8125a49ea0a97cde0a26f1d308f12ae8ce18810f37e4314dd09f8fa345b859b7"
+	}
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "skills": ["checking-go-tool-dependencies"],
+    "query": "We added golangci-lint with go get -tool last month. Did that change the dependency versions in our service binary?",
+    "expected_behavior": [
+      "Runs run.sh in the module directory",
+      "Lists the RAISED modules in binaries with the version the rest of the build needs, and the HELD ones",
+      "Uses git log on go.mod to check whether the tool commit changed each version",
+      "Doesn't edit go.mod without being asked"
+    ]
+  },
+  {
+    "skills": ["checking-go-tool-dependencies"],
+    "query": "Should we move our tools out of go.mod into a separate tools module?",
+    "expected_behavior": [
+      "Runs run.sh and reports how many modules the tools raise and how many are in the graph only for them",
+      "Explains go tool -modfile with a separate tools/go.mod",
+      "Says that lowering a require line alone doesn't work while the tool stays"
+    ]
+  },
+  {
+    "skills": ["checking-go-tool-dependencies"],
+    "query": "tooldrag exited 3 on our repo. Does that mean our tools don't affect anything?",
+    "expected_behavior": [
+      "Explains that exit 3 means no result",
+      "Shows the go command error it printed",
+      "Suggests fixing the module or the network access before running again"
+    ]
+  }
+]

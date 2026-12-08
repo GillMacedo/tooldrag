@@ -1,0 +1,14 @@
+[
+	{
+		"package": "go.temporal.io/api/cmd/protoc-gen-go-helpers",
+		"source": "go.mod:229"
+	},
+	{
+		"package": "go.temporal.io/api/cmd/protogen",
+		"source": "go.mod:230"
+	},
+	{
+		"package": "go.temporal.io/server/cmd/tools/protoc-gen-go-chasm",
+		"source": "go.mod:231"
+	}
+]

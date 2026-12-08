@@ -1,0 +1,14 @@
+{
+  "name": "tooldrag-marketplace",
+  "description": "Marketplace for tooldrag, which finds Go dependencies raised by tool directives and tools.go imports.",
+  "owner": {
+    "name": "Giulliano Macedo"
+  },
+  "plugins": [
+    {
+      "name": "tooldrag",
+      "source": "./plugin",
+      "description": "Find the Go dependencies your binaries build at a newer version only because a go.mod tool directive or a tools.go import requires it."
+    }
+  ]
+}

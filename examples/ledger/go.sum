@@ -1,0 +1,10 @@
+example.com/assert v1.2.0 h1:J18HwuznzUDou3wBvROUse0fs2V7+/Mi3r8T9eLvdxA=
+example.com/assert v1.2.0/go.mod h1:QbrEMVca73Xh4KLp0qeVOoqMept/eY+jpu3muMHnG+Y=
+example.com/astutil v0.3.0 h1:YVA9FT+pW46wcQaHv/U3hsbMY6qYjPVoOtyDgSFzYvM=
+example.com/astutil v0.3.0/go.mod h1:4dGMKupZKQEF6ujRp83m0zbTESUqsreSIdlTrhHPURE=
+example.com/clock v1.0.0 h1:sT3g8lAQOsOREOST9AyTXqdgFwqTp5rT+PlyNI019eg=
+example.com/clock v1.0.0/go.mod h1:giodeOPpKOEc3nLLw8P1w9g4RbmgcXzpY2tpkFo4BLI=
+example.com/lintkit v0.9.0 h1:CXi+M/NUUtfl5o/y7yb0+e+hpzgvxJoDp+Z++hd2vvg=
+example.com/lintkit v0.9.0/go.mod h1:tpJAxPo4jIj1dkCdfIeoz48dYHKqk7qGrkzO2h2bC8M=
+example.com/retry v1.4.0 h1:xOE5kSizsJprA29V4Vo/WyJU0fpNWAVhzPXjO1tWjxo=
+example.com/retry v1.4.0/go.mod h1:l2OtJRGSMbfFI4upuyw5wYBd89sQGFUtrAj+b56KSd0=

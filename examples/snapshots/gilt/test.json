@@ -1,0 +1,5424 @@
+{
+	"ImportPath": "internal/goarch",
+	"Standard": true
+}
+{
+	"ImportPath": "unsafe",
+	"Standard": true
+}
+{
+	"ImportPath": "internal/abi",
+	"Standard": true,
+	"Imports": [
+		"internal/goarch",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/unsafeheader",
+	"Standard": true,
+	"Imports": [
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/cpu",
+	"Standard": true,
+	"Imports": [
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/bytealg",
+	"Standard": true,
+	"Imports": [
+		"internal/cpu",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/byteorder",
+	"Standard": true
+}
+{
+	"ImportPath": "internal/chacha8rand",
+	"Standard": true,
+	"Imports": [
+		"internal/byteorder",
+		"internal/cpu",
+		"internal/goarch",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/coverage/rtcov",
+	"Standard": true,
+	"Imports": [
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/godebugs",
+	"Standard": true
+}
+{
+	"ImportPath": "internal/goexperiment",
+	"Standard": true
+}
+{
+	"ImportPath": "internal/goos",
+	"Standard": true
+}
+{
+	"ImportPath": "internal/profilerecord",
+	"Standard": true
+}
+{
+	"ImportPath": "internal/runtime/atomic",
+	"Standard": true,
+	"Imports": [
+		"internal/cpu",
+		"internal/goarch",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/runtime/syscall/linux",
+	"Standard": true,
+	"Imports": [
+		"internal/goarch",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "math/bits",
+	"Standard": true,
+	"Imports": [
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/strconv",
+	"Standard": true,
+	"Imports": [
+		"math/bits",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/runtime/cgroup",
+	"Standard": true,
+	"Imports": [
+		"internal/bytealg",
+		"internal/runtime/syscall/linux",
+		"internal/strconv",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/runtime/exithook",
+	"Standard": true,
+	"Imports": [
+		"internal/runtime/atomic",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/runtime/gc",
+	"Standard": true,
+	"Imports": [
+		"internal/goarch"
+	]
+}
+{
+	"ImportPath": "internal/runtime/sys",
+	"Standard": true,
+	"Imports": [
+		"internal/cpu",
+		"internal/goarch",
+		"internal/goos",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/runtime/gc/scan",
+	"Standard": true,
+	"Imports": [
+		"internal/goarch",
+		"internal/runtime/gc",
+		"internal/runtime/sys",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/asan",
+	"Standard": true,
+	"Imports": [
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/msan",
+	"Standard": true,
+	"Imports": [
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/race",
+	"Standard": true,
+	"Imports": [
+		"internal/abi",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/runtime/math",
+	"Standard": true,
+	"Imports": [
+		"internal/goarch"
+	]
+}
+{
+	"ImportPath": "internal/runtime/maps",
+	"Standard": true,
+	"Imports": [
+		"internal/abi",
+		"internal/asan",
+		"internal/byteorder",
+		"internal/cpu",
+		"internal/goarch",
+		"internal/goexperiment",
+		"internal/msan",
+		"internal/race",
+		"internal/runtime/math",
+		"internal/runtime/sys",
+		"math/bits",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/runtime/pprof/label",
+	"Standard": true
+}
+{
+	"ImportPath": "internal/stringslite",
+	"Standard": true,
+	"Imports": [
+		"internal/bytealg",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/trace/tracev2",
+	"Standard": true
+}
+{
+	"ImportPath": "runtime",
+	"Standard": true,
+	"Imports": [
+		"internal/abi",
+		"internal/bytealg",
+		"internal/byteorder",
+		"internal/chacha8rand",
+		"internal/coverage/rtcov",
+		"internal/cpu",
+		"internal/goarch",
+		"internal/godebugs",
+		"internal/goexperiment",
+		"internal/goos",
+		"internal/profilerecord",
+		"internal/runtime/atomic",
+		"internal/runtime/cgroup",
+		"internal/runtime/exithook",
+		"internal/runtime/gc",
+		"internal/runtime/gc/scan",
+		"internal/runtime/maps",
+		"internal/runtime/math",
+		"internal/runtime/pprof/label",
+		"internal/runtime/sys",
+		"internal/runtime/syscall/linux",
+		"internal/strconv",
+		"internal/stringslite",
+		"internal/trace/tracev2",
+		"math/bits",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/reflectlite",
+	"Standard": true,
+	"Imports": [
+		"internal/abi",
+		"internal/goarch",
+		"internal/unsafeheader",
+		"runtime",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "errors",
+	"Standard": true,
+	"Imports": [
+		"internal/reflectlite",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "sync/atomic",
+	"Standard": true,
+	"Imports": [
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/sync",
+	"Standard": true,
+	"Imports": [
+		"internal/abi",
+		"internal/goarch",
+		"internal/race",
+		"sync/atomic",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/synctest",
+	"Standard": true,
+	"Imports": [
+		"internal/abi",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "sync",
+	"Standard": true,
+	"Imports": [
+		"internal/race",
+		"internal/runtime/atomic",
+		"internal/sync",
+		"internal/synctest",
+		"runtime",
+		"sync/atomic",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "io",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"sync"
+	]
+}
+{
+	"ImportPath": "iter",
+	"Standard": true,
+	"Imports": [
+		"internal/race",
+		"runtime",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "unicode",
+	"Standard": true
+}
+{
+	"ImportPath": "unicode/utf8",
+	"Standard": true
+}
+{
+	"ImportPath": "bytes",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/bytealg",
+		"io",
+		"iter",
+		"math/bits",
+		"unicode",
+		"unicode/utf8",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/oserror",
+	"Standard": true,
+	"Imports": [
+		"errors"
+	]
+}
+{
+	"ImportPath": "path",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/bytealg",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "cmp",
+	"Standard": true
+}
+{
+	"ImportPath": "slices",
+	"Standard": true,
+	"Imports": [
+		"cmp",
+		"iter",
+		"math/bits",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "syscall",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/asan",
+		"internal/bytealg",
+		"internal/byteorder",
+		"internal/goarch",
+		"internal/msan",
+		"internal/oserror",
+		"internal/race",
+		"internal/runtime/syscall/linux",
+		"internal/strconv",
+		"runtime",
+		"slices",
+		"sync",
+		"sync/atomic",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "time",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/bytealg",
+		"internal/stringslite",
+		"math/bits",
+		"runtime",
+		"sync",
+		"syscall",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "io/fs",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/bytealg",
+		"internal/oserror",
+		"io",
+		"path",
+		"slices",
+		"time",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "embed",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/bytealg",
+		"internal/stringslite",
+		"io",
+		"io/fs",
+		"time"
+	]
+}
+{
+	"ImportPath": "math",
+	"Standard": true,
+	"Imports": [
+		"math/bits",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "strconv",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/bytealg",
+		"internal/strconv",
+		"internal/stringslite",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "reflect",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/abi",
+		"internal/bytealg",
+		"internal/goarch",
+		"internal/goexperiment",
+		"internal/race",
+		"internal/runtime/maps",
+		"internal/runtime/sys",
+		"internal/strconv",
+		"internal/unsafeheader",
+		"iter",
+		"math",
+		"runtime",
+		"strconv",
+		"sync",
+		"unicode",
+		"unicode/utf8",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/fmtsort",
+	"Standard": true,
+	"Imports": [
+		"cmp",
+		"reflect",
+		"slices"
+	]
+}
+{
+	"ImportPath": "internal/filepathlite",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/bytealg",
+		"internal/stringslite",
+		"io/fs",
+		"slices"
+	]
+}
+{
+	"ImportPath": "internal/syscall/unix",
+	"Standard": true,
+	"Imports": [
+		"internal/strconv",
+		"runtime",
+		"sync/atomic",
+		"syscall",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/poll",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/strconv",
+		"internal/syscall/unix",
+		"io",
+		"runtime",
+		"sync",
+		"sync/atomic",
+		"syscall",
+		"time",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/syscall/execenv",
+	"Standard": true,
+	"Imports": [
+		"syscall"
+	]
+}
+{
+	"ImportPath": "internal/testlog",
+	"Standard": true,
+	"Imports": [
+		"sync",
+		"sync/atomic",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "os",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/bytealg",
+		"internal/byteorder",
+		"internal/filepathlite",
+		"internal/goarch",
+		"internal/poll",
+		"internal/strconv",
+		"internal/stringslite",
+		"internal/syscall/execenv",
+		"internal/syscall/unix",
+		"internal/testlog",
+		"io",
+		"io/fs",
+		"runtime",
+		"slices",
+		"sync",
+		"sync/atomic",
+		"syscall",
+		"time",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "fmt",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/fmtsort",
+		"internal/stringslite",
+		"io",
+		"math",
+		"os",
+		"reflect",
+		"slices",
+		"strconv",
+		"sync",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "encoding",
+	"Standard": true
+}
+{
+	"ImportPath": "encoding/json/internal",
+	"Standard": true,
+	"Imports": [
+		"errors"
+	]
+}
+{
+	"ImportPath": "encoding/json/internal/jsonflags",
+	"Standard": true,
+	"Imports": [
+		"encoding/json/internal"
+	]
+}
+{
+	"ImportPath": "encoding/json/internal/jsonopts",
+	"Standard": true,
+	"Imports": [
+		"encoding/json/internal",
+		"encoding/json/internal/jsonflags"
+	]
+}
+{
+	"ImportPath": "strings",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/abi",
+		"internal/bytealg",
+		"internal/stringslite",
+		"io",
+		"iter",
+		"math/bits",
+		"sync",
+		"unicode",
+		"unicode/utf8",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "unicode/utf16",
+	"Standard": true
+}
+{
+	"ImportPath": "encoding/json/internal/jsonwire",
+	"Standard": true,
+	"Imports": [
+		"cmp",
+		"encoding/json/internal/jsonflags",
+		"errors",
+		"io",
+		"math",
+		"slices",
+		"strconv",
+		"strings",
+		"unicode",
+		"unicode/utf16",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "encoding/json/jsontext",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"encoding/json/internal",
+		"encoding/json/internal/jsonflags",
+		"encoding/json/internal/jsonopts",
+		"encoding/json/internal/jsonwire",
+		"errors",
+		"io",
+		"iter",
+		"math",
+		"math/bits",
+		"slices",
+		"strconv",
+		"strings",
+		"sync",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "encoding/base32",
+	"Standard": true,
+	"Imports": [
+		"io",
+		"slices",
+		"strconv"
+	]
+}
+{
+	"ImportPath": "encoding/base64",
+	"Standard": true,
+	"Imports": [
+		"internal/byteorder",
+		"io",
+		"slices",
+		"strconv"
+	]
+}
+{
+	"ImportPath": "encoding/binary",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"io",
+		"math",
+		"reflect",
+		"slices",
+		"sync"
+	]
+}
+{
+	"ImportPath": "encoding/hex",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"fmt",
+		"io",
+		"slices",
+		"strings"
+	]
+}
+{
+	"ImportPath": "encoding/json/v2",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"cmp",
+		"encoding",
+		"encoding/base32",
+		"encoding/base64",
+		"encoding/binary",
+		"encoding/hex",
+		"encoding/json/internal",
+		"encoding/json/internal/jsonflags",
+		"encoding/json/internal/jsonopts",
+		"encoding/json/internal/jsonwire",
+		"encoding/json/jsontext",
+		"errors",
+		"fmt",
+		"io",
+		"math",
+		"math/bits",
+		"reflect",
+		"slices",
+		"strconv",
+		"strings",
+		"sync",
+		"time",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "encoding/json",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"cmp",
+		"encoding",
+		"encoding/json/internal",
+		"encoding/json/internal/jsonflags",
+		"encoding/json/internal/jsonopts",
+		"encoding/json/internal/jsonwire",
+		"encoding/json/jsontext",
+		"encoding/json/v2",
+		"errors",
+		"fmt",
+		"io",
+		"reflect",
+		"strconv",
+		"strings"
+	]
+}
+{
+	"ImportPath": "runtime/debug",
+	"Standard": true,
+	"Imports": [
+		"fmt",
+		"internal/poll",
+		"os",
+		"runtime",
+		"slices",
+		"strconv",
+		"strings",
+		"time",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "text/tabwriter",
+	"Standard": true,
+	"Imports": [
+		"fmt",
+		"io",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "github.com/caarlos0/go-version",
+	"Module": {
+		"Path": "github.com/caarlos0/go-version",
+		"Version": "v0.2.2",
+		"Time": "2025-09-10T00:52:32Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/caarlos0/go-version@v0.2.2",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/caarlos0/go-version/@v/v0.2.2.mod",
+		"GoVersion": "1.22",
+		"Sum": "h1:5r+nlrg4H2wOVwWjqRqRRIRbZ7ytRmjC9xoMIP0a5kQ=",
+		"GoModSum": "h1:X+rI5VAtJDpcjCjeEIXpxGa5+rTcgur1FK66wS0/944="
+	},
+	"Imports": [
+		"cmp",
+		"encoding/json",
+		"fmt",
+		"runtime",
+		"runtime/debug",
+		"strings",
+		"text/tabwriter",
+		"time"
+	]
+}
+{
+	"ImportPath": "context",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/reflectlite",
+		"sync",
+		"sync/atomic",
+		"time"
+	]
+}
+{
+	"ImportPath": "github.com/goccy/go-yaml/token",
+	"Module": {
+		"Path": "github.com/goccy/go-yaml",
+		"Version": "v1.19.2",
+		"Time": "2026-01-08T01:12:13Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/goccy/go-yaml/@v/v1.19.2.mod",
+		"GoVersion": "1.21.0",
+		"Sum": "h1:PmFC1S6h8ljIz6gMRBopkjP1TVT7xuwrButHID66PoM=",
+		"GoModSum": "h1:XBurs7gK8ATbW4ZPGKgcbrY1Br56PdM69F7LkFRi1kA="
+	},
+	"Imports": [
+		"errors",
+		"fmt",
+		"strconv",
+		"strings",
+		"time"
+	]
+}
+{
+	"ImportPath": "github.com/goccy/go-yaml/ast",
+	"Module": {
+		"Path": "github.com/goccy/go-yaml",
+		"Version": "v1.19.2",
+		"Time": "2026-01-08T01:12:13Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/goccy/go-yaml/@v/v1.19.2.mod",
+		"GoVersion": "1.21.0",
+		"Sum": "h1:PmFC1S6h8ljIz6gMRBopkjP1TVT7xuwrButHID66PoM=",
+		"GoModSum": "h1:XBurs7gK8ATbW4ZPGKgcbrY1Br56PdM69F7LkFRi1kA="
+	},
+	"Imports": [
+		"errors",
+		"fmt",
+		"github.com/goccy/go-yaml/token",
+		"io",
+		"math",
+		"strconv",
+		"strings"
+	]
+}
+{
+	"ImportPath": "github.com/goccy/go-yaml/printer",
+	"Module": {
+		"Path": "github.com/goccy/go-yaml",
+		"Version": "v1.19.2",
+		"Time": "2026-01-08T01:12:13Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/goccy/go-yaml/@v/v1.19.2.mod",
+		"GoVersion": "1.21.0",
+		"Sum": "h1:PmFC1S6h8ljIz6gMRBopkjP1TVT7xuwrButHID66PoM=",
+		"GoModSum": "h1:XBurs7gK8ATbW4ZPGKgcbrY1Br56PdM69F7LkFRi1kA="
+	},
+	"Imports": [
+		"fmt",
+		"github.com/goccy/go-yaml/ast",
+		"github.com/goccy/go-yaml/token",
+		"math",
+		"strings"
+	]
+}
+{
+	"ImportPath": "github.com/goccy/go-yaml/internal/errors",
+	"Module": {
+		"Path": "github.com/goccy/go-yaml",
+		"Version": "v1.19.2",
+		"Time": "2026-01-08T01:12:13Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/goccy/go-yaml/@v/v1.19.2.mod",
+		"GoVersion": "1.21.0",
+		"Sum": "h1:PmFC1S6h8ljIz6gMRBopkjP1TVT7xuwrButHID66PoM=",
+		"GoModSum": "h1:XBurs7gK8ATbW4ZPGKgcbrY1Br56PdM69F7LkFRi1kA="
+	},
+	"Imports": [
+		"errors",
+		"fmt",
+		"github.com/goccy/go-yaml/ast",
+		"github.com/goccy/go-yaml/printer",
+		"github.com/goccy/go-yaml/token",
+		"reflect"
+	]
+}
+{
+	"ImportPath": "github.com/goccy/go-yaml/internal/format",
+	"Module": {
+		"Path": "github.com/goccy/go-yaml",
+		"Version": "v1.19.2",
+		"Time": "2026-01-08T01:12:13Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/goccy/go-yaml/@v/v1.19.2.mod",
+		"GoVersion": "1.21.0",
+		"Sum": "h1:PmFC1S6h8ljIz6gMRBopkjP1TVT7xuwrButHID66PoM=",
+		"GoModSum": "h1:XBurs7gK8ATbW4ZPGKgcbrY1Br56PdM69F7LkFRi1kA="
+	},
+	"Imports": [
+		"github.com/goccy/go-yaml/ast",
+		"github.com/goccy/go-yaml/token",
+		"strings"
+	]
+}
+{
+	"ImportPath": "github.com/goccy/go-yaml/scanner",
+	"Module": {
+		"Path": "github.com/goccy/go-yaml",
+		"Version": "v1.19.2",
+		"Time": "2026-01-08T01:12:13Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/goccy/go-yaml/@v/v1.19.2.mod",
+		"GoVersion": "1.21.0",
+		"Sum": "h1:PmFC1S6h8ljIz6gMRBopkjP1TVT7xuwrButHID66PoM=",
+		"GoModSum": "h1:XBurs7gK8ATbW4ZPGKgcbrY1Br56PdM69F7LkFRi1kA="
+	},
+	"Imports": [
+		"errors",
+		"fmt",
+		"github.com/goccy/go-yaml/token",
+		"io",
+		"strconv",
+		"strings",
+		"sync"
+	]
+}
+{
+	"ImportPath": "github.com/goccy/go-yaml/lexer",
+	"Module": {
+		"Path": "github.com/goccy/go-yaml",
+		"Version": "v1.19.2",
+		"Time": "2026-01-08T01:12:13Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/goccy/go-yaml/@v/v1.19.2.mod",
+		"GoVersion": "1.21.0",
+		"Sum": "h1:PmFC1S6h8ljIz6gMRBopkjP1TVT7xuwrButHID66PoM=",
+		"GoModSum": "h1:XBurs7gK8ATbW4ZPGKgcbrY1Br56PdM69F7LkFRi1kA="
+	},
+	"Imports": [
+		"github.com/goccy/go-yaml/scanner",
+		"github.com/goccy/go-yaml/token",
+		"io"
+	]
+}
+{
+	"ImportPath": "github.com/goccy/go-yaml/parser",
+	"Module": {
+		"Path": "github.com/goccy/go-yaml",
+		"Version": "v1.19.2",
+		"Time": "2026-01-08T01:12:13Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/goccy/go-yaml/@v/v1.19.2.mod",
+		"GoVersion": "1.21.0",
+		"Sum": "h1:PmFC1S6h8ljIz6gMRBopkjP1TVT7xuwrButHID66PoM=",
+		"GoModSum": "h1:XBurs7gK8ATbW4ZPGKgcbrY1Br56PdM69F7LkFRi1kA="
+	},
+	"Imports": [
+		"fmt",
+		"github.com/goccy/go-yaml/ast",
+		"github.com/goccy/go-yaml/internal/errors",
+		"github.com/goccy/go-yaml/lexer",
+		"github.com/goccy/go-yaml/token",
+		"os",
+		"strings"
+	]
+}
+{
+	"ImportPath": "maps",
+	"Standard": true,
+	"Imports": [
+		"iter",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "path/filepath",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/bytealg",
+		"internal/filepathlite",
+		"io/fs",
+		"os",
+		"runtime",
+		"slices",
+		"strings",
+		"syscall",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "sort",
+	"Standard": true,
+	"Imports": [
+		"internal/reflectlite",
+		"math/bits",
+		"slices"
+	]
+}
+{
+	"ImportPath": "github.com/goccy/go-yaml",
+	"Module": {
+		"Path": "github.com/goccy/go-yaml",
+		"Version": "v1.19.2",
+		"Time": "2026-01-08T01:12:13Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/goccy/go-yaml/@v/v1.19.2.mod",
+		"GoVersion": "1.21.0",
+		"Sum": "h1:PmFC1S6h8ljIz6gMRBopkjP1TVT7xuwrButHID66PoM=",
+		"GoModSum": "h1:XBurs7gK8ATbW4ZPGKgcbrY1Br56PdM69F7LkFRi1kA="
+	},
+	"Imports": [
+		"bytes",
+		"context",
+		"encoding",
+		"encoding/base64",
+		"fmt",
+		"github.com/goccy/go-yaml/ast",
+		"github.com/goccy/go-yaml/internal/errors",
+		"github.com/goccy/go-yaml/internal/format",
+		"github.com/goccy/go-yaml/parser",
+		"github.com/goccy/go-yaml/printer",
+		"github.com/goccy/go-yaml/token",
+		"io",
+		"maps",
+		"math",
+		"os",
+		"path/filepath",
+		"reflect",
+		"sort",
+		"strconv",
+		"strings",
+		"sync",
+		"time",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "log/internal",
+	"Standard": true
+}
+{
+	"ImportPath": "log",
+	"Standard": true,
+	"Imports": [
+		"fmt",
+		"io",
+		"log/internal",
+		"os",
+		"runtime",
+		"sync",
+		"sync/atomic",
+		"time"
+	]
+}
+{
+	"ImportPath": "log/slog/internal",
+	"Standard": true
+}
+{
+	"ImportPath": "log/slog/internal/buffer",
+	"Standard": true,
+	"Imports": [
+		"sync"
+	]
+}
+{
+	"ImportPath": "log/slog",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"context",
+		"encoding",
+		"encoding/json",
+		"errors",
+		"fmt",
+		"internal/goexperiment",
+		"io",
+		"log",
+		"log/internal",
+		"log/slog/internal",
+		"log/slog/internal/buffer",
+		"math",
+		"reflect",
+		"runtime",
+		"slices",
+		"strconv",
+		"strings",
+		"sync",
+		"sync/atomic",
+		"time",
+		"unicode",
+		"unicode/utf8",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "github.com/lmittmann/tint",
+	"Module": {
+		"Path": "github.com/lmittmann/tint",
+		"Version": "v1.2.1",
+		"Time": "2026-10-02T13:49:45Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/lmittmann/tint@v1.2.1",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/lmittmann/tint/@v/v1.2.1.mod",
+		"GoVersion": "1.21",
+		"Sum": "h1:zOadah+f+nSm3jZM044jOsqh0+vSfgG/d9Ota9a/TLE=",
+		"GoModSum": "h1:HIS3gSy7qNwGCj+5oRjAutErFBl4BzdQP6cJZ0NfMwE="
+	},
+	"Imports": [
+		"context",
+		"encoding",
+		"fmt",
+		"io",
+		"log/slog",
+		"path/filepath",
+		"reflect",
+		"runtime",
+		"strconv",
+		"strings",
+		"sync",
+		"time",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "bufio",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"errors",
+		"io",
+		"strings",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "hash",
+	"Standard": true,
+	"Imports": [
+		"io"
+	]
+}
+{
+	"ImportPath": "crypto",
+	"Standard": true,
+	"Imports": [
+		"hash",
+		"io",
+		"strconv"
+	]
+}
+{
+	"ImportPath": "internal/bisect",
+	"Standard": true,
+	"Imports": [
+		"runtime",
+		"sync",
+		"sync/atomic"
+	]
+}
+{
+	"ImportPath": "internal/godebug",
+	"Standard": true,
+	"Imports": [
+		"internal/bisect",
+		"internal/godebugs",
+		"sync",
+		"sync/atomic",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140deps/godebug",
+	"Standard": true,
+	"Imports": [
+		"internal/godebug"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140",
+	"Standard": true,
+	"Imports": [
+		"crypto/internal/fips140deps/godebug",
+		"errors",
+		"runtime",
+		"strings",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/alias",
+	"Standard": true,
+	"Imports": [
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140deps/byteorder",
+	"Standard": true,
+	"Imports": [
+		"internal/byteorder"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140deps/cpu",
+	"Standard": true,
+	"Imports": [
+		"internal/cpu",
+		"internal/goarch"
+	]
+}
+{
+	"ImportPath": "crypto/internal/impl",
+	"Standard": true,
+	"Imports": [
+		"strings"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/sha256",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"crypto/internal/fips140",
+		"crypto/internal/fips140deps/byteorder",
+		"crypto/internal/fips140deps/cpu",
+		"crypto/internal/impl",
+		"errors",
+		"hash",
+		"math/bits"
+	]
+}
+{
+	"ImportPath": "crypto/internal/constanttime",
+	"Standard": true
+}
+{
+	"ImportPath": "crypto/internal/fips140/subtle",
+	"Standard": true,
+	"Imports": [
+		"crypto/internal/constanttime",
+		"crypto/internal/fips140/alias",
+		"crypto/internal/fips140deps/byteorder",
+		"math/bits"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/sha3",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"crypto/internal/fips140",
+		"crypto/internal/fips140/subtle",
+		"crypto/internal/fips140deps/byteorder",
+		"crypto/internal/fips140deps/cpu",
+		"crypto/internal/impl",
+		"errors",
+		"math/bits",
+		"runtime",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/sha512",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"crypto/internal/fips140",
+		"crypto/internal/fips140deps/byteorder",
+		"crypto/internal/fips140deps/cpu",
+		"crypto/internal/impl",
+		"errors",
+		"hash",
+		"math/bits"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/hmac",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"crypto/internal/fips140",
+		"crypto/internal/fips140/sha256",
+		"crypto/internal/fips140/sha3",
+		"crypto/internal/fips140/sha512",
+		"errors",
+		"hash"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/check",
+	"Standard": true,
+	"Imports": [
+		"crypto/internal/fips140",
+		"crypto/internal/fips140/hmac",
+		"crypto/internal/fips140/sha256",
+		"crypto/internal/fips140deps/byteorder",
+		"crypto/internal/fips140deps/godebug",
+		"io",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/aes",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"crypto/internal/fips140",
+		"crypto/internal/fips140/alias",
+		"crypto/internal/fips140/check",
+		"crypto/internal/fips140/subtle",
+		"crypto/internal/fips140deps/byteorder",
+		"crypto/internal/fips140deps/cpu",
+		"crypto/internal/fips140deps/godebug",
+		"crypto/internal/impl",
+		"errors",
+		"math/bits",
+		"strconv"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140deps/time",
+	"Standard": true,
+	"Imports": [
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "crypto/internal/entropy/v1.0.0",
+	"Standard": true,
+	"Imports": [
+		"crypto/internal/fips140deps/time",
+		"errors",
+		"math/bits",
+		"sync/atomic",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "crypto/internal/sysrand",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/syscall/unix",
+		"math",
+		"os",
+		"runtime",
+		"sync",
+		"sync/atomic",
+		"syscall",
+		"time",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/drbg",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"crypto/internal/entropy/v1.0.0",
+		"crypto/internal/fips140",
+		"crypto/internal/fips140/aes",
+		"crypto/internal/fips140/check",
+		"crypto/internal/fips140/subtle",
+		"crypto/internal/fips140deps/byteorder",
+		"crypto/internal/sysrand",
+		"errors",
+		"io",
+		"math/bits",
+		"sync",
+		"sync/atomic"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/aes/gcm",
+	"Standard": true,
+	"Imports": [
+		"crypto/internal/fips140",
+		"crypto/internal/fips140/aes",
+		"crypto/internal/fips140/alias",
+		"crypto/internal/fips140/check",
+		"crypto/internal/fips140/drbg",
+		"crypto/internal/fips140/subtle",
+		"crypto/internal/fips140deps/byteorder",
+		"crypto/internal/fips140deps/cpu",
+		"crypto/internal/impl",
+		"errors",
+		"math"
+	]
+}
+{
+	"ImportPath": "crypto/fips140",
+	"Standard": true,
+	"Imports": [
+		"crypto/internal/fips140",
+		"crypto/internal/fips140/check",
+		"internal/godebug",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140only",
+	"Standard": true,
+	"Imports": [
+		"crypto/fips140",
+		"crypto/internal/fips140/drbg",
+		"crypto/internal/fips140/sha256",
+		"crypto/internal/fips140/sha3",
+		"crypto/internal/fips140/sha512",
+		"hash",
+		"io"
+	]
+}
+{
+	"ImportPath": "crypto/subtle",
+	"Standard": true,
+	"Imports": [
+		"crypto/internal/constanttime",
+		"crypto/internal/fips140/subtle",
+		"internal/runtime/sys",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "crypto/cipher",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"crypto/internal/fips140/aes",
+		"crypto/internal/fips140/aes/gcm",
+		"crypto/internal/fips140/alias",
+		"crypto/internal/fips140only",
+		"crypto/subtle",
+		"errors",
+		"internal/byteorder",
+		"io"
+	]
+}
+{
+	"ImportPath": "crypto/internal/boring/sig",
+	"Standard": true
+}
+{
+	"ImportPath": "crypto/internal/boring",
+	"Standard": true,
+	"Imports": [
+		"crypto",
+		"crypto/cipher",
+		"crypto/internal/boring/sig",
+		"hash"
+	]
+}
+{
+	"ImportPath": "crypto/sha256",
+	"Standard": true,
+	"Imports": [
+		"crypto",
+		"crypto/internal/boring",
+		"crypto/internal/fips140/sha256",
+		"hash"
+	]
+}
+{
+	"ImportPath": "github.com/gabriel-vasile/mimetype/internal/scan",
+	"Module": {
+		"Path": "github.com/gabriel-vasile/mimetype",
+		"Version": "v1.4.16",
+		"Time": "2026-10-17T10:11:07Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/gabriel-vasile/mimetype@v1.4.16",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/gabriel-vasile/mimetype/@v/v1.4.16.mod",
+		"GoVersion": "1.24",
+		"Sum": "h1:5izNFuvA37st1dDRAcA7TtmngBmRgiIPDmTtiEvjx1E=",
+		"GoModSum": "h1:3oFFwxX8kTklZwzIl2aQEDZT0lKY8xH92ST88bAwba4="
+	},
+	"Imports": [
+		"bytes",
+		"encoding/binary"
+	]
+}
+{
+	"ImportPath": "github.com/gabriel-vasile/mimetype/internal/markup",
+	"Module": {
+		"Path": "github.com/gabriel-vasile/mimetype",
+		"Version": "v1.4.16",
+		"Time": "2026-10-17T10:11:07Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/gabriel-vasile/mimetype@v1.4.16",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/gabriel-vasile/mimetype/@v/v1.4.16.mod",
+		"GoVersion": "1.24",
+		"Sum": "h1:5izNFuvA37st1dDRAcA7TtmngBmRgiIPDmTtiEvjx1E=",
+		"GoModSum": "h1:3oFFwxX8kTklZwzIl2aQEDZT0lKY8xH92ST88bAwba4="
+	},
+	"Imports": [
+		"bytes",
+		"github.com/gabriel-vasile/mimetype/internal/scan"
+	]
+}
+{
+	"ImportPath": "github.com/gabriel-vasile/mimetype/internal/charset",
+	"Module": {
+		"Path": "github.com/gabriel-vasile/mimetype",
+		"Version": "v1.4.16",
+		"Time": "2026-10-17T10:11:07Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/gabriel-vasile/mimetype@v1.4.16",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/gabriel-vasile/mimetype/@v/v1.4.16.mod",
+		"GoVersion": "1.24",
+		"Sum": "h1:5izNFuvA37st1dDRAcA7TtmngBmRgiIPDmTtiEvjx1E=",
+		"GoModSum": "h1:3oFFwxX8kTklZwzIl2aQEDZT0lKY8xH92ST88bAwba4="
+	},
+	"Imports": [
+		"bytes",
+		"github.com/gabriel-vasile/mimetype/internal/markup",
+		"github.com/gabriel-vasile/mimetype/internal/scan",
+		"strings",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "compress/flate",
+	"Standard": true,
+	"Imports": [
+		"bufio",
+		"errors",
+		"fmt",
+		"io",
+		"math",
+		"math/bits",
+		"slices",
+		"strconv",
+		"sync"
+	]
+}
+{
+	"ImportPath": "hash/adler32",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"hash",
+		"internal/byteorder"
+	]
+}
+{
+	"ImportPath": "compress/zlib",
+	"Standard": true,
+	"Imports": [
+		"bufio",
+		"compress/flate",
+		"encoding/binary",
+		"errors",
+		"fmt",
+		"hash",
+		"hash/adler32",
+		"io"
+	]
+}
+{
+	"ImportPath": "debug/dwarf",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"encoding/binary",
+		"errors",
+		"fmt",
+		"io",
+		"path",
+		"sort",
+		"strconv",
+		"strings"
+	]
+}
+{
+	"ImportPath": "internal/saferio",
+	"Standard": true,
+	"Imports": [
+		"io",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "debug/macho",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"compress/zlib",
+		"debug/dwarf",
+		"encoding/binary",
+		"fmt",
+		"internal/saferio",
+		"io",
+		"os",
+		"strconv",
+		"strings"
+	]
+}
+{
+	"ImportPath": "github.com/gabriel-vasile/mimetype/internal/cdf",
+	"Module": {
+		"Path": "github.com/gabriel-vasile/mimetype",
+		"Version": "v1.4.16",
+		"Time": "2026-10-17T10:11:07Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/gabriel-vasile/mimetype@v1.4.16",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/gabriel-vasile/mimetype/@v/v1.4.16.mod",
+		"GoVersion": "1.24",
+		"Sum": "h1:5izNFuvA37st1dDRAcA7TtmngBmRgiIPDmTtiEvjx1E=",
+		"GoModSum": "h1:3oFFwxX8kTklZwzIl2aQEDZT0lKY8xH92ST88bAwba4="
+	},
+	"Imports": [
+		"bytes",
+		"encoding/binary",
+		"github.com/gabriel-vasile/mimetype/internal/scan"
+	]
+}
+{
+	"ImportPath": "github.com/gabriel-vasile/mimetype/internal/csv",
+	"Module": {
+		"Path": "github.com/gabriel-vasile/mimetype",
+		"Version": "v1.4.16",
+		"Time": "2026-10-17T10:11:07Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/gabriel-vasile/mimetype@v1.4.16",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/gabriel-vasile/mimetype/@v/v1.4.16.mod",
+		"GoVersion": "1.24",
+		"Sum": "h1:5izNFuvA37st1dDRAcA7TtmngBmRgiIPDmTtiEvjx1E=",
+		"GoModSum": "h1:3oFFwxX8kTklZwzIl2aQEDZT0lKY8xH92ST88bAwba4="
+	},
+	"Imports": [
+		"bytes",
+		"github.com/gabriel-vasile/mimetype/internal/scan"
+	]
+}
+{
+	"ImportPath": "github.com/gabriel-vasile/mimetype/internal/json",
+	"Module": {
+		"Path": "github.com/gabriel-vasile/mimetype",
+		"Version": "v1.4.16",
+		"Time": "2026-10-17T10:11:07Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/gabriel-vasile/mimetype@v1.4.16",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/gabriel-vasile/mimetype/@v/v1.4.16.mod",
+		"GoVersion": "1.24",
+		"Sum": "h1:5izNFuvA37st1dDRAcA7TtmngBmRgiIPDmTtiEvjx1E=",
+		"GoModSum": "h1:3oFFwxX8kTklZwzIl2aQEDZT0lKY8xH92ST88bAwba4="
+	},
+	"Imports": [
+		"bytes",
+		"sync"
+	]
+}
+{
+	"ImportPath": "github.com/gabriel-vasile/mimetype/internal/mp3",
+	"Module": {
+		"Path": "github.com/gabriel-vasile/mimetype",
+		"Version": "v1.4.16",
+		"Time": "2026-10-17T10:11:07Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/gabriel-vasile/mimetype@v1.4.16",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/gabriel-vasile/mimetype/@v/v1.4.16.mod",
+		"GoVersion": "1.24",
+		"Sum": "h1:5izNFuvA37st1dDRAcA7TtmngBmRgiIPDmTtiEvjx1E=",
+		"GoModSum": "h1:3oFFwxX8kTklZwzIl2aQEDZT0lKY8xH92ST88bAwba4="
+	},
+	"Imports": [
+		"bytes"
+	]
+}
+{
+	"ImportPath": "github.com/gabriel-vasile/mimetype/internal/magic",
+	"Module": {
+		"Path": "github.com/gabriel-vasile/mimetype",
+		"Version": "v1.4.16",
+		"Time": "2026-10-17T10:11:07Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/gabriel-vasile/mimetype@v1.4.16",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/gabriel-vasile/mimetype/@v/v1.4.16.mod",
+		"GoVersion": "1.24",
+		"Sum": "h1:5izNFuvA37st1dDRAcA7TtmngBmRgiIPDmTtiEvjx1E=",
+		"GoModSum": "h1:3oFFwxX8kTklZwzIl2aQEDZT0lKY8xH92ST88bAwba4="
+	},
+	"Imports": [
+		"bytes",
+		"debug/macho",
+		"encoding/binary",
+		"github.com/gabriel-vasile/mimetype/internal/cdf",
+		"github.com/gabriel-vasile/mimetype/internal/charset",
+		"github.com/gabriel-vasile/mimetype/internal/csv",
+		"github.com/gabriel-vasile/mimetype/internal/json",
+		"github.com/gabriel-vasile/mimetype/internal/markup",
+		"github.com/gabriel-vasile/mimetype/internal/mp3",
+		"github.com/gabriel-vasile/mimetype/internal/scan",
+		"slices",
+		"strconv",
+		"time"
+	]
+}
+{
+	"ImportPath": "mime",
+	"Standard": true,
+	"Imports": [
+		"bufio",
+		"bytes",
+		"encoding/base64",
+		"errors",
+		"fmt",
+		"io",
+		"maps",
+		"os",
+		"slices",
+		"strings",
+		"sync",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "github.com/gabriel-vasile/mimetype",
+	"Module": {
+		"Path": "github.com/gabriel-vasile/mimetype",
+		"Version": "v1.4.16",
+		"Time": "2026-10-17T10:11:07Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/gabriel-vasile/mimetype@v1.4.16",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/gabriel-vasile/mimetype/@v/v1.4.16.mod",
+		"GoVersion": "1.24",
+		"Sum": "h1:5izNFuvA37st1dDRAcA7TtmngBmRgiIPDmTtiEvjx1E=",
+		"GoModSum": "h1:3oFFwxX8kTklZwzIl2aQEDZT0lKY8xH92ST88bAwba4="
+	},
+	"Imports": [
+		"github.com/gabriel-vasile/mimetype/internal/charset",
+		"github.com/gabriel-vasile/mimetype/internal/magic",
+		"io",
+		"mime",
+		"os",
+		"slices",
+		"strings",
+		"sync",
+		"sync/atomic"
+	]
+}
+{
+	"ImportPath": "github.com/go-playground/locales/currency",
+	"Module": {
+		"Path": "github.com/go-playground/locales",
+		"Version": "v0.14.2",
+		"Time": "2026-09-28T02:30:05Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/go-playground/locales@v0.14.2",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/go-playground/locales/@v/v0.14.2.mod",
+		"GoVersion": "1.17",
+		"Sum": "h1:d8UmcrM6Nip0hfGZKLGpAvZH37XB4TS0xzK9B56YNCY=",
+		"GoModSum": "h1:hxrqLVvrK65+Rwrd5Fc6F2O76J/NuW9t0sjnWqG1slY="
+	}
+}
+{
+	"ImportPath": "github.com/go-playground/locales",
+	"Module": {
+		"Path": "github.com/go-playground/locales",
+		"Version": "v0.14.2",
+		"Time": "2026-09-28T02:30:05Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/go-playground/locales@v0.14.2",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/go-playground/locales/@v/v0.14.2.mod",
+		"GoVersion": "1.17",
+		"Sum": "h1:d8UmcrM6Nip0hfGZKLGpAvZH37XB4TS0xzK9B56YNCY=",
+		"GoModSum": "h1:hxrqLVvrK65+Rwrd5Fc6F2O76J/NuW9t0sjnWqG1slY="
+	},
+	"Imports": [
+		"github.com/go-playground/locales/currency",
+		"strconv",
+		"time"
+	]
+}
+{
+	"ImportPath": "github.com/go-playground/universal-translator",
+	"Module": {
+		"Path": "github.com/go-playground/universal-translator",
+		"Version": "v0.18.2",
+		"Time": "2026-09-20T19:06:25Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/go-playground/universal-translator@v0.18.2",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/go-playground/universal-translator/@v/v0.18.2.mod",
+		"GoVersion": "1.26",
+		"Sum": "h1:LCsMLC9RzmbUMNUPVYD15dmcjwYAJhmX8mPZRW4rAVU=",
+		"GoModSum": "h1:67VZIMp5lQpDWlnStOct22q1bkdJGJqHghbOtmkawxk="
+	},
+	"Imports": [
+		"encoding/json",
+		"errors",
+		"fmt",
+		"github.com/go-playground/locales",
+		"io",
+		"os",
+		"path/filepath",
+		"strconv",
+		"strings"
+	]
+}
+{
+	"ImportPath": "github.com/leodido/go-urn/scim/schema",
+	"Module": {
+		"Path": "github.com/leodido/go-urn",
+		"Version": "v1.5.0",
+		"Time": "2026-07-22T17:39:29Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/leodido/go-urn@v1.5.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/leodido/go-urn/@v/v1.5.0.mod",
+		"GoVersion": "1.24.0",
+		"Sum": "h1:pLqT2kq1zpHW/1D18QMjMpdtX7cekxqtJJjg5ANyWw0=",
+		"GoModSum": "h1:9BORnCDhdPBJNDEX+w1bJisa8yOKYi116VeO96s4ifE="
+	}
+}
+{
+	"ImportPath": "github.com/leodido/go-urn",
+	"Module": {
+		"Path": "github.com/leodido/go-urn",
+		"Version": "v1.5.0",
+		"Time": "2026-07-22T17:39:29Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/leodido/go-urn@v1.5.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/leodido/go-urn/@v/v1.5.0.mod",
+		"GoVersion": "1.24.0",
+		"Sum": "h1:pLqT2kq1zpHW/1D18QMjMpdtX7cekxqtJJjg5ANyWw0=",
+		"GoModSum": "h1:9BORnCDhdPBJNDEX+w1bJisa8yOKYi116VeO96s4ifE="
+	},
+	"Imports": [
+		"encoding/json",
+		"fmt",
+		"github.com/leodido/go-urn/scim/schema",
+		"strings"
+	]
+}
+{
+	"ImportPath": "crypto/sha3",
+	"Standard": true,
+	"Imports": [
+		"crypto",
+		"crypto/internal/fips140/sha3",
+		"hash",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "golang.org/x/sys/cpu",
+	"Module": {
+		"Path": "golang.org/x/sys",
+		"Version": "v0.50.0",
+		"Time": "2026-11-06T19:57:40Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/golang.org/x/sys@v0.50.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/golang.org/x/sys/@v/v0.50.0.mod",
+		"GoVersion": "1.26.0",
+		"Sum": "h1:dkKZEFTEKaLr1sjhs0WiKqoi8Jj5nHbS3Njmx1UoMJs=",
+		"GoModSum": "h1:hNLxWAXmnKAxqDtdwIYC4bM9oQPEecfsnNMuSxOs3og="
+	},
+	"Imports": [
+		"errors",
+		"io",
+		"os",
+		"runtime",
+		"strconv",
+		"strings",
+		"syscall",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "golang.org/x/crypto/sha3",
+	"Module": {
+		"Path": "golang.org/x/crypto",
+		"Version": "v0.58.0",
+		"Time": "2026-10-09T16:24:17Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/golang.org/x/crypto@v0.58.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/golang.org/x/crypto/@v/v0.58.0.mod",
+		"GoVersion": "1.26.0",
+		"Sum": "h1:COkYLr4k7nDI4r6QtMML2AfzeIswWHAJthLS6K/M/54=",
+		"GoModSum": "h1:Xh+kl5A+M0gMiWDytH2Hhr5Z7WbNCpv/eB/EFgfSk+w="
+	},
+	"Imports": [
+		"crypto/sha3",
+		"crypto/subtle",
+		"encoding/binary",
+		"errors",
+		"golang.org/x/sys/cpu",
+		"hash",
+		"io",
+		"math/bits",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "golang.org/x/text/internal/tag",
+	"Module": {
+		"Path": "golang.org/x/text",
+		"Version": "v0.43.0",
+		"Time": "2026-10-09T15:18:32Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/golang.org/x/text@v0.43.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/golang.org/x/text/@v/v0.43.0.mod",
+		"GoVersion": "1.26.0",
+		"Sum": "h1:1QivrlhwAsnMOcqgOdl9my7s9OyZl8O5/UGUTJVXoWc=",
+		"GoModSum": "h1:hbSIYA/amXcRXTFSZqh8tWHEoqRvvbKPJ2uz/KU+a+s="
+	},
+	"Imports": [
+		"sort"
+	]
+}
+{
+	"ImportPath": "golang.org/x/text/internal/language",
+	"Module": {
+		"Path": "golang.org/x/text",
+		"Version": "v0.43.0",
+		"Time": "2026-10-09T15:18:32Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/golang.org/x/text@v0.43.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/golang.org/x/text/@v/v0.43.0.mod",
+		"GoVersion": "1.26.0",
+		"Sum": "h1:1QivrlhwAsnMOcqgOdl9my7s9OyZl8O5/UGUTJVXoWc=",
+		"GoModSum": "h1:hbSIYA/amXcRXTFSZqh8tWHEoqRvvbKPJ2uz/KU+a+s="
+	},
+	"Imports": [
+		"bytes",
+		"errors",
+		"fmt",
+		"golang.org/x/text/internal/tag",
+		"sort",
+		"strconv",
+		"strings"
+	]
+}
+{
+	"ImportPath": "golang.org/x/text/internal/language/compact",
+	"Module": {
+		"Path": "golang.org/x/text",
+		"Version": "v0.43.0",
+		"Time": "2026-10-09T15:18:32Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/golang.org/x/text@v0.43.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/golang.org/x/text/@v/v0.43.0.mod",
+		"GoVersion": "1.26.0",
+		"Sum": "h1:1QivrlhwAsnMOcqgOdl9my7s9OyZl8O5/UGUTJVXoWc=",
+		"GoModSum": "h1:hbSIYA/amXcRXTFSZqh8tWHEoqRvvbKPJ2uz/KU+a+s="
+	},
+	"Imports": [
+		"golang.org/x/text/internal/language",
+		"sort",
+		"strings"
+	]
+}
+{
+	"ImportPath": "golang.org/x/text/language",
+	"Module": {
+		"Path": "golang.org/x/text",
+		"Version": "v0.43.0",
+		"Time": "2026-10-09T15:18:32Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/golang.org/x/text@v0.43.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/golang.org/x/text/@v/v0.43.0.mod",
+		"GoVersion": "1.26.0",
+		"Sum": "h1:1QivrlhwAsnMOcqgOdl9my7s9OyZl8O5/UGUTJVXoWc=",
+		"GoModSum": "h1:hbSIYA/amXcRXTFSZqh8tWHEoqRvvbKPJ2uz/KU+a+s="
+	},
+	"Imports": [
+		"errors",
+		"fmt",
+		"golang.org/x/text/internal/language",
+		"golang.org/x/text/internal/language/compact",
+		"sort",
+		"strconv",
+		"strings"
+	]
+}
+{
+	"ImportPath": "vendor/golang.org/x/net/dns/dnsmessage",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"slices"
+	]
+}
+{
+	"ImportPath": "internal/nettrace",
+	"Standard": true
+}
+{
+	"ImportPath": "internal/singleflight",
+	"Standard": true,
+	"Imports": [
+		"sync"
+	]
+}
+{
+	"ImportPath": "weak",
+	"Standard": true,
+	"Imports": [
+		"internal/abi",
+		"runtime",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "unique",
+	"Standard": true,
+	"Imports": [
+		"internal/abi",
+		"internal/goarch",
+		"internal/stringslite",
+		"internal/sync",
+		"runtime",
+		"sync",
+		"sync/atomic",
+		"unsafe",
+		"weak"
+	]
+}
+{
+	"ImportPath": "net/netip",
+	"Standard": true,
+	"Imports": [
+		"cmp",
+		"errors",
+		"internal/bytealg",
+		"internal/byteorder",
+		"math",
+		"math/bits",
+		"strconv",
+		"unique"
+	]
+}
+{
+	"ImportPath": "runtime/cgo",
+	"Standard": true,
+	"Imports": [
+		"C",
+		"internal/runtime/sys",
+		"sync",
+		"sync/atomic",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "net",
+	"Standard": true,
+	"Imports": [
+		"C",
+		"cmp",
+		"context",
+		"errors",
+		"vendor/golang.org/x/net/dns/dnsmessage",
+		"internal/bytealg",
+		"internal/godebug",
+		"internal/nettrace",
+		"internal/poll",
+		"internal/singleflight",
+		"internal/strconv",
+		"internal/stringslite",
+		"internal/syscall/unix",
+		"io",
+		"io/fs",
+		"net/netip",
+		"os",
+		"runtime",
+		"slices",
+		"sync",
+		"sync/atomic",
+		"syscall",
+		"time",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "net/textproto",
+	"Standard": true,
+	"Imports": [
+		"bufio",
+		"bytes",
+		"errors",
+		"fmt",
+		"io",
+		"math",
+		"net",
+		"strconv",
+		"strings",
+		"sync",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "net/mail",
+	"Standard": true,
+	"Imports": [
+		"bufio",
+		"errors",
+		"fmt",
+		"io",
+		"log",
+		"mime",
+		"net",
+		"net/textproto",
+		"strings",
+		"sync",
+		"time",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "net/url",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"errors",
+		"fmt",
+		"internal/godebug",
+		"net/netip",
+		"path",
+		"slices",
+		"strconv",
+		"strings",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "regexp/syntax",
+	"Standard": true,
+	"Imports": [
+		"slices",
+		"sort",
+		"strconv",
+		"strings",
+		"sync",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "regexp",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"io",
+		"iter",
+		"regexp/syntax",
+		"slices",
+		"strconv",
+		"strings",
+		"sync",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "github.com/go-playground/validator/v10",
+	"Module": {
+		"Path": "github.com/go-playground/validator/v10",
+		"Version": "v10.30.6",
+		"Time": "2026-10-29T22:49:01Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/go-playground/validator/v10@v10.30.6",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/go-playground/validator/v10/@v/v10.30.6.mod",
+		"GoVersion": "1.26.0",
+		"Sum": "h1:E+mymlPNRzAMNz1FShrRvLeGWcprF5w305eLLgWieuo=",
+		"GoModSum": "h1:jPLL8SKCXGe/g87QmEyNw3NO28nmGt5GCnZnufm7rj4="
+	},
+	"Imports": [
+		"bufio",
+		"bytes",
+		"cmp",
+		"context",
+		"crypto/sha256",
+		"encoding/hex",
+		"encoding/json",
+		"errors",
+		"fmt",
+		"github.com/gabriel-vasile/mimetype",
+		"github.com/go-playground/universal-translator",
+		"github.com/leodido/go-urn",
+		"golang.org/x/crypto/sha3",
+		"golang.org/x/text/language",
+		"io/fs",
+		"net",
+		"net/mail",
+		"net/url",
+		"os",
+		"reflect",
+		"regexp",
+		"runtime",
+		"slices",
+		"strconv",
+		"strings",
+		"sync",
+		"sync/atomic",
+		"syscall",
+		"time",
+		"unicode/utf8",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "github.com/retr0h/gilt/v2/pkg/config",
+	"Module": {
+		"Path": "github.com/retr0h/gilt/v2",
+		"Main": true,
+		"Dir": "/tmp/real/gilt",
+		"GoMod": "/tmp/real/gilt/go.mod",
+		"GoVersion": "1.27.4"
+	},
+	"Imports": [
+		"github.com/go-playground/validator/v10"
+	]
+}
+{
+	"ImportPath": "math/rand",
+	"Standard": true,
+	"Imports": [
+		"internal/godebug",
+		"math",
+		"sync",
+		"sync/atomic",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "github.com/avfs/avfs",
+	"Module": {
+		"Path": "github.com/avfs/avfs",
+		"Version": "v0.35.0",
+		"Time": "2024-11-10T18:33:28Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/avfs/avfs@v0.35.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/avfs/avfs/@v/v0.35.0.mod",
+		"GoVersion": "1.22",
+		"Sum": "h1:dc0noSyEoVDtAUQlhHX0uRYBfI2aFbI8nF0XPtV/Ozw=",
+		"GoModSum": "h1:LnzrUO5acMU5NCkohHcUN15YrnkxiJ/lRLQOZSp39ow="
+	},
+	"Imports": [
+		"errors",
+		"fmt",
+		"hash",
+		"io",
+		"io/fs",
+		"math",
+		"math/rand",
+		"os",
+		"path/filepath",
+		"reflect",
+		"runtime",
+		"sort",
+		"strconv",
+		"strings",
+		"sync",
+		"sync/atomic",
+		"syscall",
+		"time",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "os/exec",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"context",
+		"errors",
+		"internal/godebug",
+		"internal/syscall/execenv",
+		"internal/syscall/unix",
+		"io",
+		"io/fs",
+		"os",
+		"path/filepath",
+		"runtime",
+		"strconv",
+		"strings",
+		"sync/atomic",
+		"syscall",
+		"time"
+	]
+}
+{
+	"ImportPath": "github.com/avfs/avfs/idm/osidm",
+	"Module": {
+		"Path": "github.com/avfs/avfs",
+		"Version": "v0.35.0",
+		"Time": "2024-11-10T18:33:28Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/avfs/avfs@v0.35.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/avfs/avfs/@v/v0.35.0.mod",
+		"GoVersion": "1.22",
+		"Sum": "h1:dc0noSyEoVDtAUQlhHX0uRYBfI2aFbI8nF0XPtV/Ozw=",
+		"GoModSum": "h1:LnzrUO5acMU5NCkohHcUN15YrnkxiJ/lRLQOZSp39ow="
+	},
+	"Imports": [
+		"bytes",
+		"fmt",
+		"github.com/avfs/avfs",
+		"math",
+		"os",
+		"os/exec",
+		"runtime",
+		"strconv",
+		"strings",
+		"syscall"
+	]
+}
+{
+	"ImportPath": "github.com/avfs/avfs/vfs/osfs",
+	"Module": {
+		"Path": "github.com/avfs/avfs",
+		"Version": "v0.35.0",
+		"Time": "2024-11-10T18:33:28Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/avfs/avfs@v0.35.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/avfs/avfs/@v/v0.35.0.mod",
+		"GoVersion": "1.22",
+		"Sum": "h1:dc0noSyEoVDtAUQlhHX0uRYBfI2aFbI8nF0XPtV/Ozw=",
+		"GoModSum": "h1:LnzrUO5acMU5NCkohHcUN15YrnkxiJ/lRLQOZSp39ow="
+	},
+	"Imports": [
+		"github.com/avfs/avfs",
+		"github.com/avfs/avfs/idm/osidm",
+		"io/fs",
+		"os",
+		"path/filepath",
+		"syscall",
+		"time"
+	]
+}
+{
+	"ImportPath": "golang.org/x/sys/unix",
+	"Module": {
+		"Path": "golang.org/x/sys",
+		"Version": "v0.50.0",
+		"Time": "2026-11-06T19:57:40Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/golang.org/x/sys@v0.50.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/golang.org/x/sys/@v/v0.50.0.mod",
+		"GoVersion": "1.26.0",
+		"Sum": "h1:dkKZEFTEKaLr1sjhs0WiKqoi8Jj5nHbS3Njmx1UoMJs=",
+		"GoModSum": "h1:hNLxWAXmnKAxqDtdwIYC4bM9oQPEecfsnNMuSxOs3og="
+	},
+	"Imports": [
+		"bytes",
+		"encoding/binary",
+		"math/bits",
+		"runtime",
+		"slices",
+		"sort",
+		"strconv",
+		"strings",
+		"sync",
+		"syscall",
+		"time",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "github.com/danjacques/gofslock/fslock",
+	"Module": {
+		"Path": "github.com/danjacques/gofslock",
+		"Version": "v0.0.0-20240212154529-d899e02bfe22",
+		"Time": "2024-02-12T15:45:29Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/danjacques/gofslock@v0.0.0-20240212154529-d899e02bfe22",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/danjacques/gofslock/@v/v0.0.0-20240212154529-d899e02bfe22.mod",
+		"GoVersion": "1.14",
+		"Sum": "h1:m+Fkk9QEMuV6Z1ithqqYogOHV7Pl6rMKe34NBTJTS/c=",
+		"GoModSum": "h1:jXqs4TJbb7Xtl0FwUgBaOXty8edb/61H37U4D9E5EQE="
+	},
+	"Imports": [
+		"errors",
+		"fmt",
+		"golang.org/x/sys/unix",
+		"os",
+		"sync",
+		"syscall"
+	]
+}
+{
+	"ImportPath": "github.com/retr0h/gilt/v2/internal",
+	"Module": {
+		"Path": "github.com/retr0h/gilt/v2",
+		"Main": true,
+		"Dir": "/tmp/real/gilt",
+		"GoMod": "/tmp/real/gilt/go.mod",
+		"GoVersion": "1.27.4"
+	},
+	"Imports": [
+		"github.com/retr0h/gilt/v2/pkg/config"
+	]
+}
+{
+	"ImportPath": "github.com/retr0h/gilt/v2/internal/exec",
+	"Module": {
+		"Path": "github.com/retr0h/gilt/v2",
+		"Main": true,
+		"Dir": "/tmp/real/gilt",
+		"GoMod": "/tmp/real/gilt/go.mod",
+		"GoVersion": "1.27.4"
+	},
+	"Imports": [
+		"github.com/avfs/avfs",
+		"log/slog",
+		"os/exec",
+		"strings"
+	]
+}
+{
+	"ImportPath": "github.com/retr0h/gilt/v2/internal/git",
+	"Module": {
+		"Path": "github.com/retr0h/gilt/v2",
+		"Main": true,
+		"Dir": "/tmp/real/gilt",
+		"GoMod": "/tmp/real/gilt/go.mod",
+		"GoVersion": "1.27.4"
+	},
+	"Imports": [
+		"github.com/avfs/avfs",
+		"github.com/retr0h/gilt/v2/internal",
+		"log/slog"
+	]
+}
+{
+	"ImportPath": "os/user",
+	"Standard": true,
+	"Imports": [
+		"C",
+		"fmt",
+		"runtime",
+		"strconv",
+		"strings",
+		"sync",
+		"syscall",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "github.com/retr0h/gilt/v2/internal/path",
+	"Module": {
+		"Path": "github.com/retr0h/gilt/v2",
+		"Main": true,
+		"Dir": "/tmp/real/gilt",
+		"GoMod": "/tmp/real/gilt/go.mod",
+		"GoVersion": "1.27.4"
+	},
+	"Imports": [
+		"os/user",
+		"strings"
+	]
+}
+{
+	"ImportPath": "github.com/retr0h/gilt/v2/internal/repositories",
+	"Module": {
+		"Path": "github.com/retr0h/gilt/v2",
+		"Main": true,
+		"Dir": "/tmp/real/gilt",
+		"GoMod": "/tmp/real/gilt/go.mod",
+		"GoVersion": "1.27.4"
+	},
+	"Imports": [
+		"github.com/avfs/avfs",
+		"github.com/retr0h/gilt/v2/internal",
+		"github.com/retr0h/gilt/v2/internal/path",
+		"github.com/retr0h/gilt/v2/pkg/config",
+		"log/slog",
+		"runtime",
+		"strings",
+		"sync"
+	]
+}
+{
+	"ImportPath": "github.com/retr0h/gilt/v2/internal/repository",
+	"Module": {
+		"Path": "github.com/retr0h/gilt/v2",
+		"Main": true,
+		"Dir": "/tmp/real/gilt",
+		"GoMod": "/tmp/real/gilt/go.mod",
+		"GoVersion": "1.27.4"
+	},
+	"Imports": [
+		"errors",
+		"fmt",
+		"github.com/avfs/avfs",
+		"github.com/retr0h/gilt/v2/internal",
+		"github.com/retr0h/gilt/v2/pkg/config",
+		"io",
+		"log/slog",
+		"os",
+		"strings"
+	]
+}
+{
+	"ImportPath": "github.com/retr0h/gilt/v2/pkg/repositories",
+	"Module": {
+		"Path": "github.com/retr0h/gilt/v2",
+		"Main": true,
+		"Dir": "/tmp/real/gilt",
+		"GoMod": "/tmp/real/gilt/go.mod",
+		"GoVersion": "1.27.4"
+	},
+	"Imports": [
+		"errors",
+		"fmt",
+		"github.com/avfs/avfs",
+		"github.com/avfs/avfs/vfs/osfs",
+		"github.com/danjacques/gofslock/fslock",
+		"github.com/retr0h/gilt/v2/internal",
+		"github.com/retr0h/gilt/v2/internal/exec",
+		"github.com/retr0h/gilt/v2/internal/git",
+		"github.com/retr0h/gilt/v2/internal/path",
+		"github.com/retr0h/gilt/v2/internal/repositories",
+		"github.com/retr0h/gilt/v2/internal/repository",
+		"github.com/retr0h/gilt/v2/pkg/config",
+		"log/slog",
+		"strconv",
+		"time"
+	]
+}
+{
+	"ImportPath": "encoding/csv",
+	"Standard": true,
+	"Imports": [
+		"bufio",
+		"bytes",
+		"errors",
+		"fmt",
+		"io",
+		"strings",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "flag",
+	"Standard": true,
+	"Imports": [
+		"encoding",
+		"errors",
+		"fmt",
+		"io",
+		"os",
+		"reflect",
+		"runtime",
+		"slices",
+		"strconv",
+		"strings",
+		"time"
+	]
+}
+{
+	"ImportPath": "github.com/spf13/pflag",
+	"Module": {
+		"Path": "github.com/spf13/pflag",
+		"Version": "v1.0.10",
+		"Time": "2025-09-02T06:08:29Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/spf13/pflag@v1.0.10",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/spf13/pflag/@v/v1.0.10.mod",
+		"GoVersion": "1.12",
+		"Sum": "h1:4EBh2KAYBwaONj6b2Ye1GiHfwjqyROoF4RwYO+vPwFk=",
+		"GoModSum": "h1:McXfInJRrz4CZXVZOBLb0bTZqETkiAhM9Iw0y3An2Bg="
+	},
+	"Imports": [
+		"bytes",
+		"encoding",
+		"encoding/base64",
+		"encoding/csv",
+		"encoding/hex",
+		"errors",
+		"flag",
+		"fmt",
+		"io",
+		"net",
+		"os",
+		"reflect",
+		"sort",
+		"strconv",
+		"strings",
+		"time"
+	]
+}
+{
+	"ImportPath": "text/template/parse",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"fmt",
+		"runtime",
+		"strconv",
+		"strings",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "text/template",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"fmt",
+		"internal/fmtsort",
+		"io",
+		"io/fs",
+		"maps",
+		"net/url",
+		"os",
+		"path",
+		"path/filepath",
+		"reflect",
+		"runtime",
+		"strings",
+		"sync",
+		"text/template/parse",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "github.com/spf13/cobra",
+	"Module": {
+		"Path": "github.com/spf13/cobra",
+		"Version": "v1.10.2",
+		"Time": "2025-12-03T23:51:15Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/spf13/cobra@v1.10.2",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/spf13/cobra/@v/v1.10.2.mod",
+		"GoVersion": "1.15",
+		"Sum": "h1:DMTTonx5m65Ic0GOoRY2c16WCbHxOOw6xxezuLaBpcU=",
+		"GoModSum": "h1:7C1pvHqHw5A4vrJfjNwvOdzYu0Gml16OCs2GRiTUUS4="
+	},
+	"Imports": [
+		"bytes",
+		"context",
+		"errors",
+		"fmt",
+		"github.com/spf13/pflag",
+		"io",
+		"os",
+		"path/filepath",
+		"reflect",
+		"regexp",
+		"sort",
+		"strconv",
+		"strings",
+		"sync",
+		"text/template",
+		"time",
+		"unicode"
+	]
+}
+{
+	"ImportPath": "github.com/fsnotify/fsnotify/internal",
+	"Module": {
+		"Path": "github.com/fsnotify/fsnotify",
+		"Version": "v1.10.1",
+		"Time": "2026-05-04T10:39:17Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/fsnotify/fsnotify@v1.10.1",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/fsnotify/fsnotify/@v/v1.10.1.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:b0/UzAf9yR5rhf3RPm9gf3ehBPpf0oZKIjtpKrx59Ho=",
+		"GoModSum": "h1:TLheqan6HD6GBK6PrDWyDPBaEV8LspOxvPSjC+bVfgo="
+	},
+	"Imports": [
+		"fmt",
+		"golang.org/x/sys/unix",
+		"os",
+		"strings",
+		"syscall",
+		"time"
+	]
+}
+{
+	"ImportPath": "github.com/fsnotify/fsnotify",
+	"Module": {
+		"Path": "github.com/fsnotify/fsnotify",
+		"Version": "v1.10.1",
+		"Time": "2026-05-04T10:39:17Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/fsnotify/fsnotify@v1.10.1",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/fsnotify/fsnotify/@v/v1.10.1.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:b0/UzAf9yR5rhf3RPm9gf3ehBPpf0oZKIjtpKrx59Ho=",
+		"GoModSum": "h1:TLheqan6HD6GBK6PrDWyDPBaEV8LspOxvPSjC+bVfgo="
+	},
+	"Imports": [
+		"errors",
+		"fmt",
+		"github.com/fsnotify/fsnotify/internal",
+		"golang.org/x/sys/unix",
+		"io",
+		"io/fs",
+		"os",
+		"path/filepath",
+		"strings",
+		"sync",
+		"time",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "github.com/go-viper/mapstructure/v2/internal/errors",
+	"Module": {
+		"Path": "github.com/go-viper/mapstructure/v2",
+		"Version": "v2.5.0",
+		"Time": "2026-01-12T17:24:26Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/go-viper/mapstructure/v2@v2.5.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/go-viper/mapstructure/v2/@v/v2.5.0.mod",
+		"GoVersion": "1.18",
+		"Sum": "h1:vM5IJoUAy3d7zRSVtIwQgBj7BiWtMPfmPEgAXnvj1Ro=",
+		"GoModSum": "h1:oJDH3BJKyqBA2TXFhDsKDGDTlndYOZ6rGS0BRZIxGhM="
+	},
+	"Imports": [
+		"errors"
+	]
+}
+{
+	"ImportPath": "github.com/go-viper/mapstructure/v2",
+	"Module": {
+		"Path": "github.com/go-viper/mapstructure/v2",
+		"Version": "v2.5.0",
+		"Time": "2026-01-12T17:24:26Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/go-viper/mapstructure/v2@v2.5.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/go-viper/mapstructure/v2/@v/v2.5.0.mod",
+		"GoVersion": "1.18",
+		"Sum": "h1:vM5IJoUAy3d7zRSVtIwQgBj7BiWtMPfmPEgAXnvj1Ro=",
+		"GoModSum": "h1:oJDH3BJKyqBA2TXFhDsKDGDTlndYOZ6rGS0BRZIxGhM="
+	},
+	"Imports": [
+		"encoding",
+		"encoding/json",
+		"errors",
+		"fmt",
+		"github.com/go-viper/mapstructure/v2/internal/errors",
+		"net",
+		"net/netip",
+		"net/url",
+		"reflect",
+		"sort",
+		"strconv",
+		"strings",
+		"time"
+	]
+}
+{
+	"ImportPath": "github.com/sagikazarmark/locafero/internal/queue",
+	"Module": {
+		"Path": "github.com/sagikazarmark/locafero",
+		"Version": "v0.12.0",
+		"Time": "2025-09-19T21:20:27Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/sagikazarmark/locafero@v0.12.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/sagikazarmark/locafero/@v/v0.12.0.mod",
+		"GoVersion": "1.23.0",
+		"Sum": "h1:/NQhBAkUb4+fH1jivKHWusDYFjMOOKU88eegjfxfHb4=",
+		"GoModSum": "h1:sZh36u/YSZ918v0Io+U9ogLYQJ9tLLBmM4eneO6WwsI="
+	},
+	"Imports": [
+		"sync"
+	]
+}
+{
+	"ImportPath": "github.com/spf13/afero/internal/common",
+	"Module": {
+		"Path": "github.com/spf13/afero",
+		"Version": "v1.15.0",
+		"Time": "2025-09-08T16:25:29Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/spf13/afero@v1.15.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/spf13/afero/@v/v1.15.0.mod",
+		"GoVersion": "1.23.0",
+		"Sum": "h1:b/YBCLWAJdFWJTN9cLhiXXcD7mzKn9Dm86dNnfyQw1I=",
+		"GoModSum": "h1:NC2ByUVxtQs4b3sIUphxK0NioZnmxgyCrfzeuq8lxMg="
+	},
+	"Imports": [
+		"io/fs"
+	]
+}
+{
+	"ImportPath": "github.com/spf13/afero/mem",
+	"Module": {
+		"Path": "github.com/spf13/afero",
+		"Version": "v1.15.0",
+		"Time": "2025-09-08T16:25:29Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/spf13/afero@v1.15.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/spf13/afero/@v/v1.15.0.mod",
+		"GoVersion": "1.23.0",
+		"Sum": "h1:b/YBCLWAJdFWJTN9cLhiXXcD7mzKn9Dm86dNnfyQw1I=",
+		"GoModSum": "h1:NC2ByUVxtQs4b3sIUphxK0NioZnmxgyCrfzeuq8lxMg="
+	},
+	"Imports": [
+		"bytes",
+		"errors",
+		"github.com/spf13/afero/internal/common",
+		"io",
+		"io/fs",
+		"os",
+		"path/filepath",
+		"sort",
+		"sync",
+		"sync/atomic",
+		"time"
+	]
+}
+{
+	"ImportPath": "golang.org/x/text/transform",
+	"Module": {
+		"Path": "golang.org/x/text",
+		"Version": "v0.43.0",
+		"Time": "2026-10-09T15:18:32Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/golang.org/x/text@v0.43.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/golang.org/x/text/@v/v0.43.0.mod",
+		"GoVersion": "1.26.0",
+		"Sum": "h1:1QivrlhwAsnMOcqgOdl9my7s9OyZl8O5/UGUTJVXoWc=",
+		"GoModSum": "h1:hbSIYA/amXcRXTFSZqh8tWHEoqRvvbKPJ2uz/KU+a+s="
+	},
+	"Imports": [
+		"bytes",
+		"errors",
+		"io",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "golang.org/x/text/runes",
+	"Module": {
+		"Path": "golang.org/x/text",
+		"Version": "v0.43.0",
+		"Time": "2026-10-09T15:18:32Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/golang.org/x/text@v0.43.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/golang.org/x/text/@v/v0.43.0.mod",
+		"GoVersion": "1.26.0",
+		"Sum": "h1:1QivrlhwAsnMOcqgOdl9my7s9OyZl8O5/UGUTJVXoWc=",
+		"GoModSum": "h1:hbSIYA/amXcRXTFSZqh8tWHEoqRvvbKPJ2uz/KU+a+s="
+	},
+	"Imports": [
+		"golang.org/x/text/transform",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "golang.org/x/text/unicode/norm",
+	"Module": {
+		"Path": "golang.org/x/text",
+		"Version": "v0.43.0",
+		"Time": "2026-10-09T15:18:32Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/golang.org/x/text@v0.43.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/golang.org/x/text/@v/v0.43.0.mod",
+		"GoVersion": "1.26.0",
+		"Sum": "h1:1QivrlhwAsnMOcqgOdl9my7s9OyZl8O5/UGUTJVXoWc=",
+		"GoModSum": "h1:hbSIYA/amXcRXTFSZqh8tWHEoqRvvbKPJ2uz/KU+a+s="
+	},
+	"Imports": [
+		"encoding/binary",
+		"fmt",
+		"golang.org/x/text/transform",
+		"io",
+		"sync",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "hash/crc32",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"hash",
+		"internal/byteorder",
+		"internal/cpu",
+		"sync",
+		"sync/atomic"
+	]
+}
+{
+	"ImportPath": "compress/gzip",
+	"Standard": true,
+	"Imports": [
+		"bufio",
+		"compress/flate",
+		"encoding/binary",
+		"errors",
+		"fmt",
+		"hash/crc32",
+		"io",
+		"time"
+	]
+}
+{
+	"ImportPath": "container/list",
+	"Standard": true
+}
+{
+	"ImportPath": "crypto/aes",
+	"Standard": true,
+	"Imports": [
+		"crypto/cipher",
+		"crypto/internal/boring",
+		"crypto/internal/fips140/aes",
+		"strconv"
+	]
+}
+{
+	"ImportPath": "crypto/des",
+	"Standard": true,
+	"Imports": [
+		"crypto/cipher",
+		"crypto/internal/fips140/alias",
+		"crypto/internal/fips140only",
+		"errors",
+		"internal/byteorder",
+		"strconv",
+		"sync"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/nistec/fiat",
+	"Standard": true,
+	"Imports": [
+		"crypto/internal/fips140/check",
+		"crypto/internal/fips140/subtle",
+		"errors",
+		"math/bits"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/nistec",
+	"Standard": true,
+	"Imports": [
+		"crypto/internal/constanttime",
+		"crypto/internal/fips140/check",
+		"crypto/internal/fips140/nistec/fiat",
+		"crypto/internal/fips140deps/byteorder",
+		"errors",
+		"math/bits",
+		"runtime",
+		"sync",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/ecdh",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"crypto/internal/fips140",
+		"crypto/internal/fips140/check",
+		"crypto/internal/fips140/drbg",
+		"crypto/internal/fips140/nistec",
+		"crypto/internal/fips140deps/byteorder",
+		"errors",
+		"io",
+		"math/bits",
+		"sync"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/edwards25519/field",
+	"Standard": true,
+	"Imports": [
+		"crypto/internal/fips140/check",
+		"crypto/internal/fips140/subtle",
+		"crypto/internal/fips140deps/byteorder",
+		"errors",
+		"math/bits"
+	]
+}
+{
+	"ImportPath": "math/rand/v2",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/byteorder",
+		"internal/chacha8rand",
+		"math",
+		"math/bits",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "crypto/internal/randutil",
+	"Standard": true,
+	"Imports": [
+		"io",
+		"math/rand/v2"
+	]
+}
+{
+	"ImportPath": "crypto/internal/rand",
+	"Standard": true,
+	"Imports": [
+		"crypto/internal/boring",
+		"crypto/internal/fips140/drbg",
+		"crypto/internal/randutil",
+		"internal/godebug",
+		"io",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "crypto/ecdh",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"crypto",
+		"crypto/internal/boring",
+		"crypto/internal/fips140/ecdh",
+		"crypto/internal/fips140/edwards25519/field",
+		"crypto/internal/fips140only",
+		"crypto/internal/rand",
+		"crypto/subtle",
+		"errors",
+		"io"
+	]
+}
+{
+	"ImportPath": "math/big",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"errors",
+		"fmt",
+		"internal/byteorder",
+		"io",
+		"math",
+		"math/bits",
+		"math/rand",
+		"slices",
+		"strconv",
+		"strings",
+		"sync",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "crypto/elliptic",
+	"Standard": true,
+	"Imports": [
+		"crypto/internal/fips140/nistec",
+		"errors",
+		"io",
+		"math/big",
+		"sync"
+	]
+}
+{
+	"ImportPath": "crypto/internal/boring/bbig",
+	"Standard": true,
+	"Imports": [
+		"crypto/internal/boring",
+		"math/big",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/bigmod",
+	"Standard": true,
+	"Imports": [
+		"crypto/internal/fips140/check",
+		"crypto/internal/fips140deps/byteorder",
+		"crypto/internal/fips140deps/cpu",
+		"crypto/internal/impl",
+		"errors",
+		"math/bits"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/ecdsa",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"crypto/internal/fips140",
+		"crypto/internal/fips140/bigmod",
+		"crypto/internal/fips140/check",
+		"crypto/internal/fips140/drbg",
+		"crypto/internal/fips140/hmac",
+		"crypto/internal/fips140/nistec",
+		"crypto/internal/fips140/sha512",
+		"errors",
+		"hash",
+		"io",
+		"math/bits",
+		"sync"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140cache",
+	"Standard": true,
+	"Imports": [
+		"runtime",
+		"sync",
+		"weak"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140hash",
+	"Standard": true,
+	"Imports": [
+		"crypto/internal/fips140/sha3",
+		"crypto/sha3",
+		"hash",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "crypto/sha512",
+	"Standard": true,
+	"Imports": [
+		"crypto",
+		"crypto/internal/boring",
+		"crypto/internal/fips140/sha512",
+		"hash"
+	]
+}
+{
+	"ImportPath": "encoding/asn1",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"errors",
+		"fmt",
+		"internal/saferio",
+		"math",
+		"math/big",
+		"reflect",
+		"runtime",
+		"slices",
+		"strconv",
+		"strings",
+		"time",
+		"unicode/utf16",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "vendor/golang.org/x/crypto/cryptobyte/asn1",
+	"Standard": true
+}
+{
+	"ImportPath": "vendor/golang.org/x/crypto/cryptobyte",
+	"Standard": true,
+	"Imports": [
+		"encoding/asn1",
+		"errors",
+		"fmt",
+		"vendor/golang.org/x/crypto/cryptobyte/asn1",
+		"math/big",
+		"reflect",
+		"time"
+	]
+}
+{
+	"ImportPath": "crypto/ecdsa",
+	"Standard": true,
+	"Imports": [
+		"crypto",
+		"crypto/ecdh",
+		"crypto/elliptic",
+		"crypto/internal/boring",
+		"crypto/internal/boring/bbig",
+		"crypto/internal/fips140/ecdsa",
+		"crypto/internal/fips140/nistec",
+		"crypto/internal/fips140cache",
+		"crypto/internal/fips140hash",
+		"crypto/internal/fips140only",
+		"crypto/internal/rand",
+		"crypto/sha512",
+		"crypto/subtle",
+		"errors",
+		"vendor/golang.org/x/crypto/cryptobyte",
+		"vendor/golang.org/x/crypto/cryptobyte/asn1",
+		"io",
+		"math/big",
+		"math/rand/v2"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/edwards25519",
+	"Standard": true,
+	"Imports": [
+		"crypto/internal/constanttime",
+		"crypto/internal/fips140/check",
+		"crypto/internal/fips140/edwards25519/field",
+		"crypto/internal/fips140deps/byteorder",
+		"errors",
+		"math/bits",
+		"sync"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/ed25519",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"crypto/internal/fips140",
+		"crypto/internal/fips140/check",
+		"crypto/internal/fips140/drbg",
+		"crypto/internal/fips140/edwards25519",
+		"crypto/internal/fips140/sha512",
+		"errors",
+		"strconv",
+		"sync"
+	]
+}
+{
+	"ImportPath": "crypto/rand",
+	"Standard": true,
+	"Imports": [
+		"crypto/internal/boring",
+		"crypto/internal/fips140/drbg",
+		"crypto/internal/fips140only",
+		"crypto/internal/rand",
+		"errors",
+		"io",
+		"math/big",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "crypto/ed25519",
+	"Standard": true,
+	"Imports": [
+		"crypto",
+		"crypto/internal/fips140/ed25519",
+		"crypto/internal/fips140cache",
+		"crypto/internal/fips140only",
+		"crypto/internal/rand",
+		"crypto/rand",
+		"crypto/subtle",
+		"errors",
+		"internal/godebug",
+		"io",
+		"strconv"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/hkdf",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"crypto/internal/fips140",
+		"crypto/internal/fips140/check",
+		"crypto/internal/fips140/hmac",
+		"crypto/internal/fips140/sha256",
+		"errors",
+		"hash"
+	]
+}
+{
+	"ImportPath": "crypto/hkdf",
+	"Standard": true,
+	"Imports": [
+		"crypto/internal/fips140/hkdf",
+		"crypto/internal/fips140hash",
+		"crypto/internal/fips140only",
+		"errors",
+		"hash"
+	]
+}
+{
+	"ImportPath": "crypto/hmac",
+	"Standard": true,
+	"Imports": [
+		"crypto/internal/boring",
+		"crypto/internal/fips140/hmac",
+		"crypto/internal/fips140hash",
+		"crypto/internal/fips140only",
+		"crypto/subtle",
+		"hash"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/mlkem",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"crypto/internal/fips140",
+		"crypto/internal/fips140/check",
+		"crypto/internal/fips140/drbg",
+		"crypto/internal/fips140/sha256",
+		"crypto/internal/fips140/sha3",
+		"crypto/internal/fips140/subtle",
+		"crypto/internal/fips140deps/byteorder",
+		"errors",
+		"sync"
+	]
+}
+{
+	"ImportPath": "crypto/mlkem",
+	"Standard": true,
+	"Imports": [
+		"crypto",
+		"crypto/internal/fips140/mlkem"
+	]
+}
+{
+	"ImportPath": "vendor/golang.org/x/crypto/internal/alias",
+	"Standard": true,
+	"Imports": [
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "vendor/golang.org/x/crypto/chacha20",
+	"Standard": true,
+	"Imports": [
+		"crypto/cipher",
+		"encoding/binary",
+		"errors",
+		"vendor/golang.org/x/crypto/internal/alias",
+		"math/bits",
+		"runtime"
+	]
+}
+{
+	"ImportPath": "vendor/golang.org/x/crypto/internal/poly1305",
+	"Standard": true,
+	"Imports": [
+		"crypto/subtle",
+		"encoding/binary",
+		"math/bits"
+	]
+}
+{
+	"ImportPath": "vendor/golang.org/x/crypto/chacha20poly1305",
+	"Standard": true,
+	"Imports": [
+		"crypto/cipher",
+		"crypto/fips140",
+		"encoding/binary",
+		"errors",
+		"vendor/golang.org/x/crypto/chacha20",
+		"vendor/golang.org/x/crypto/internal/alias",
+		"vendor/golang.org/x/crypto/internal/poly1305"
+	]
+}
+{
+	"ImportPath": "crypto/hpke",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"crypto",
+		"crypto/cipher",
+		"crypto/ecdh",
+		"crypto/fips140",
+		"crypto/hkdf",
+		"crypto/internal/fips140/aes",
+		"crypto/internal/fips140/aes/gcm",
+		"crypto/internal/fips140/drbg",
+		"crypto/internal/rand",
+		"crypto/mlkem",
+		"crypto/sha256",
+		"crypto/sha3",
+		"crypto/sha512",
+		"errors",
+		"fmt",
+		"vendor/golang.org/x/crypto/chacha20poly1305",
+		"hash",
+		"internal/byteorder",
+		"slices"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/tls12",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"crypto/internal/fips140",
+		"crypto/internal/fips140/check",
+		"crypto/internal/fips140/hmac",
+		"crypto/internal/fips140/sha256",
+		"crypto/internal/fips140/sha512",
+		"errors",
+		"hash"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/tls13",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"crypto/internal/fips140",
+		"crypto/internal/fips140/check",
+		"crypto/internal/fips140/hkdf",
+		"crypto/internal/fips140/sha256",
+		"crypto/internal/fips140deps/byteorder",
+		"errors",
+		"hash"
+	]
+}
+{
+	"ImportPath": "crypto/md5",
+	"Standard": true,
+	"Imports": [
+		"crypto",
+		"crypto/internal/fips140only",
+		"errors",
+		"hash",
+		"internal/byteorder",
+		"math/bits"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/mldsa",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"crypto/internal/constanttime",
+		"crypto/internal/fips140",
+		"crypto/internal/fips140/check",
+		"crypto/internal/fips140/drbg",
+		"crypto/internal/fips140/sha256",
+		"crypto/internal/fips140/sha3",
+		"crypto/internal/fips140/subtle",
+		"crypto/internal/fips140deps/byteorder",
+		"errors",
+		"math/bits",
+		"sync"
+	]
+}
+{
+	"ImportPath": "crypto/mldsa",
+	"Standard": true,
+	"Imports": [
+		"crypto",
+		"crypto/internal/fips140/mldsa",
+		"errors",
+		"io"
+	]
+}
+{
+	"ImportPath": "crypto/rc4",
+	"Standard": true,
+	"Imports": [
+		"crypto/internal/fips140/alias",
+		"crypto/internal/fips140only",
+		"errors",
+		"strconv"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/rsa",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"crypto/internal/constanttime",
+		"crypto/internal/fips140",
+		"crypto/internal/fips140/bigmod",
+		"crypto/internal/fips140/check",
+		"crypto/internal/fips140/drbg",
+		"crypto/internal/fips140/sha256",
+		"crypto/internal/fips140/sha3",
+		"crypto/internal/fips140/sha512",
+		"crypto/internal/fips140/subtle",
+		"errors",
+		"hash",
+		"io",
+		"sync"
+	]
+}
+{
+	"ImportPath": "crypto/rsa",
+	"Standard": true,
+	"Imports": [
+		"crypto",
+		"crypto/internal/boring",
+		"crypto/internal/boring/bbig",
+		"crypto/internal/fips140/bigmod",
+		"crypto/internal/fips140/rsa",
+		"crypto/internal/fips140hash",
+		"crypto/internal/fips140only",
+		"crypto/internal/rand",
+		"crypto/rand",
+		"crypto/subtle",
+		"errors",
+		"fmt",
+		"hash",
+		"internal/godebug",
+		"io",
+		"math",
+		"math/big"
+	]
+}
+{
+	"ImportPath": "crypto/sha1",
+	"Standard": true,
+	"Imports": [
+		"crypto",
+		"crypto/internal/boring",
+		"crypto/internal/fips140only",
+		"crypto/internal/impl",
+		"errors",
+		"hash",
+		"internal/byteorder",
+		"internal/cpu",
+		"math/bits"
+	]
+}
+{
+	"ImportPath": "crypto/tls/internal/fips140tls",
+	"Standard": true,
+	"Imports": [
+		"crypto/fips140",
+		"sync/atomic"
+	]
+}
+{
+	"ImportPath": "crypto/dsa",
+	"Standard": true,
+	"Imports": [
+		"crypto/internal/fips140only",
+		"crypto/internal/rand",
+		"errors",
+		"io",
+		"math/big"
+	]
+}
+{
+	"ImportPath": "crypto/x509/pkix",
+	"Standard": true,
+	"Imports": [
+		"encoding/asn1",
+		"encoding/hex",
+		"fmt",
+		"math/big",
+		"strings",
+		"time"
+	]
+}
+{
+	"ImportPath": "encoding/pem",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"encoding/base64",
+		"errors",
+		"io",
+		"slices",
+		"strings"
+	]
+}
+{
+	"ImportPath": "crypto/x509",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"crypto",
+		"crypto/aes",
+		"crypto/cipher",
+		"crypto/des",
+		"crypto/dsa",
+		"crypto/ecdh",
+		"crypto/ecdsa",
+		"crypto/ed25519",
+		"crypto/elliptic",
+		"crypto/fips140",
+		"crypto/md5",
+		"crypto/mldsa",
+		"crypto/rsa",
+		"crypto/sha1",
+		"crypto/sha256",
+		"crypto/sha512",
+		"crypto/x509/pkix",
+		"encoding/asn1",
+		"encoding/hex",
+		"encoding/pem",
+		"errors",
+		"fmt",
+		"vendor/golang.org/x/crypto/cryptobyte",
+		"vendor/golang.org/x/crypto/cryptobyte/asn1",
+		"internal/godebug",
+		"internal/goos",
+		"io",
+		"io/fs",
+		"iter",
+		"maps",
+		"math",
+		"math/big",
+		"math/bits",
+		"net",
+		"net/netip",
+		"net/url",
+		"os",
+		"path/filepath",
+		"runtime",
+		"slices",
+		"strconv",
+		"strings",
+		"sync",
+		"time",
+		"unicode",
+		"unicode/utf16",
+		"unicode/utf8",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "crypto/tls",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"container/list",
+		"context",
+		"crypto",
+		"crypto/aes",
+		"crypto/cipher",
+		"crypto/des",
+		"crypto/ecdh",
+		"crypto/ecdsa",
+		"crypto/ed25519",
+		"crypto/elliptic",
+		"crypto/fips140",
+		"crypto/hkdf",
+		"crypto/hmac",
+		"crypto/hpke",
+		"crypto/internal/boring",
+		"crypto/internal/fips140/aes",
+		"crypto/internal/fips140/aes/gcm",
+		"crypto/internal/fips140/tls12",
+		"crypto/internal/fips140/tls13",
+		"crypto/md5",
+		"crypto/mldsa",
+		"crypto/mlkem",
+		"crypto/rand",
+		"crypto/rc4",
+		"crypto/rsa",
+		"crypto/sha1",
+		"crypto/sha256",
+		"crypto/sha512",
+		"crypto/subtle",
+		"crypto/tls/internal/fips140tls",
+		"crypto/x509",
+		"encoding/pem",
+		"errors",
+		"fmt",
+		"vendor/golang.org/x/crypto/chacha20poly1305",
+		"vendor/golang.org/x/crypto/cryptobyte",
+		"hash",
+		"internal/byteorder",
+		"internal/cpu",
+		"internal/godebug",
+		"io",
+		"net",
+		"os",
+		"runtime",
+		"slices",
+		"sort",
+		"strconv",
+		"strings",
+		"sync",
+		"sync/atomic",
+		"time",
+		"unsafe",
+		"weak"
+	]
+}
+{
+	"ImportPath": "vendor/golang.org/x/text/transform",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"errors",
+		"io",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "vendor/golang.org/x/text/unicode/bidi",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"container/list",
+		"fmt",
+		"log",
+		"sort",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "vendor/golang.org/x/text/secure/bidirule",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"vendor/golang.org/x/text/transform",
+		"vendor/golang.org/x/text/unicode/bidi",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "vendor/golang.org/x/text/unicode/norm",
+	"Standard": true,
+	"Imports": [
+		"encoding/binary",
+		"fmt",
+		"vendor/golang.org/x/text/transform",
+		"io",
+		"sync",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "vendor/golang.org/x/net/idna",
+	"Standard": true,
+	"Imports": [
+		"fmt",
+		"vendor/golang.org/x/text/secure/bidirule",
+		"vendor/golang.org/x/text/unicode/bidi",
+		"vendor/golang.org/x/text/unicode/norm",
+		"math",
+		"strings",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "vendor/golang.org/x/net/http/httpguts",
+	"Standard": true,
+	"Imports": [
+		"vendor/golang.org/x/net/idna",
+		"net",
+		"net/textproto",
+		"strings",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "vendor/golang.org/x/net/http/httpproxy",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"fmt",
+		"vendor/golang.org/x/net/idna",
+		"net",
+		"net/netip",
+		"net/url",
+		"os",
+		"strings",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "mime/quotedprintable",
+	"Standard": true,
+	"Imports": [
+		"bufio",
+		"bytes",
+		"fmt",
+		"io"
+	]
+}
+{
+	"ImportPath": "mime/multipart",
+	"Standard": true,
+	"Imports": [
+		"bufio",
+		"bytes",
+		"crypto/rand",
+		"errors",
+		"fmt",
+		"internal/godebug",
+		"io",
+		"maps",
+		"math",
+		"mime",
+		"mime/quotedprintable",
+		"net/textproto",
+		"os",
+		"path/filepath",
+		"slices",
+		"strconv",
+		"strings",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "net/http/httptrace",
+	"Standard": true,
+	"Imports": [
+		"context",
+		"crypto/tls",
+		"internal/nettrace",
+		"net",
+		"net/textproto",
+		"time"
+	]
+}
+{
+	"ImportPath": "net/http/internal",
+	"Standard": true,
+	"Imports": [
+		"bufio",
+		"bytes",
+		"encoding/binary",
+		"errors",
+		"fmt",
+		"io"
+	]
+}
+{
+	"ImportPath": "net/http/internal/ascii",
+	"Standard": true,
+	"Imports": [
+		"strings",
+		"unicode"
+	]
+}
+{
+	"ImportPath": "vendor/golang.org/x/net/http2/hpack",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"errors",
+		"fmt",
+		"io",
+		"sync"
+	]
+}
+{
+	"ImportPath": "net/http/internal/httpcommon",
+	"Standard": true,
+	"Imports": [
+		"context",
+		"errors",
+		"fmt",
+		"vendor/golang.org/x/net/http/httpguts",
+		"vendor/golang.org/x/net/http2/hpack",
+		"net/http/httptrace",
+		"net/textproto",
+		"net/url",
+		"sort",
+		"strconv",
+		"strings",
+		"sync"
+	]
+}
+{
+	"ImportPath": "net/http/internal/httpsfv",
+	"Standard": true,
+	"Imports": [
+		"slices",
+		"strconv",
+		"strings",
+		"time",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "net/http/internal/http2",
+	"Standard": true,
+	"Imports": [
+		"bufio",
+		"bytes",
+		"compress/flate",
+		"compress/gzip",
+		"context",
+		"crypto/rand",
+		"crypto/tls",
+		"encoding/binary",
+		"errors",
+		"fmt",
+		"vendor/golang.org/x/net/http/httpguts",
+		"vendor/golang.org/x/net/http2/hpack",
+		"vendor/golang.org/x/net/idna",
+		"io",
+		"io/fs",
+		"log",
+		"math",
+		"math/bits",
+		"math/rand",
+		"mime/multipart",
+		"net",
+		"net/http/httptrace",
+		"net/http/internal",
+		"net/http/internal/httpcommon",
+		"net/http/internal/httpsfv",
+		"net/textproto",
+		"net/url",
+		"os",
+		"reflect",
+		"runtime",
+		"slices",
+		"strconv",
+		"strings",
+		"sync",
+		"sync/atomic",
+		"time"
+	]
+}
+{
+	"ImportPath": "net/http",
+	"Standard": true,
+	"Imports": [
+		"bufio",
+		"bytes",
+		"compress/flate",
+		"compress/gzip",
+		"container/list",
+		"context",
+		"crypto/tls",
+		"encoding/base64",
+		"errors",
+		"fmt",
+		"vendor/golang.org/x/net/http/httpguts",
+		"vendor/golang.org/x/net/http/httpproxy",
+		"vendor/golang.org/x/net/idna",
+		"internal/godebug",
+		"io",
+		"io/fs",
+		"log",
+		"maps",
+		"math",
+		"math/rand/v2",
+		"mime",
+		"mime/multipart",
+		"net",
+		"net/http/httptrace",
+		"net/http/internal",
+		"net/http/internal/ascii",
+		"net/http/internal/http2",
+		"net/textproto",
+		"net/url",
+		"os",
+		"path",
+		"path/filepath",
+		"reflect",
+		"runtime",
+		"slices",
+		"sort",
+		"strconv",
+		"strings",
+		"sync",
+		"sync/atomic",
+		"time",
+		"unicode",
+		"unicode/utf8",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "github.com/spf13/afero",
+	"Module": {
+		"Path": "github.com/spf13/afero",
+		"Version": "v1.15.0",
+		"Time": "2025-09-08T16:25:29Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/spf13/afero@v1.15.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/spf13/afero/@v/v1.15.0.mod",
+		"GoVersion": "1.23.0",
+		"Sum": "h1:b/YBCLWAJdFWJTN9cLhiXXcD7mzKn9Dm86dNnfyQw1I=",
+		"GoModSum": "h1:NC2ByUVxtQs4b3sIUphxK0NioZnmxgyCrfzeuq8lxMg="
+	},
+	"Imports": [
+		"bytes",
+		"errors",
+		"fmt",
+		"github.com/spf13/afero/internal/common",
+		"github.com/spf13/afero/mem",
+		"golang.org/x/text/runes",
+		"golang.org/x/text/transform",
+		"golang.org/x/text/unicode/norm",
+		"io",
+		"io/fs",
+		"log",
+		"net/http",
+		"os",
+		"path",
+		"path/filepath",
+		"regexp",
+		"runtime",
+		"sort",
+		"strconv",
+		"strings",
+		"sync",
+		"syscall",
+		"time",
+		"unicode"
+	]
+}
+{
+	"ImportPath": "github.com/sagikazarmark/locafero",
+	"Module": {
+		"Path": "github.com/sagikazarmark/locafero",
+		"Version": "v0.12.0",
+		"Time": "2025-09-19T21:20:27Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/sagikazarmark/locafero@v0.12.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/sagikazarmark/locafero/@v/v0.12.0.mod",
+		"GoVersion": "1.23.0",
+		"Sum": "h1:/NQhBAkUb4+fH1jivKHWusDYFjMOOKU88eegjfxfHb4=",
+		"GoModSum": "h1:sZh36u/YSZ918v0Io+U9ogLYQJ9tLLBmM4eneO6WwsI="
+	},
+	"Imports": [
+		"errors",
+		"fmt",
+		"github.com/sagikazarmark/locafero/internal/queue",
+		"github.com/spf13/afero",
+		"io/fs",
+		"path/filepath",
+		"strings"
+	]
+}
+{
+	"ImportPath": "github.com/spf13/cast/internal",
+	"Module": {
+		"Path": "github.com/spf13/cast",
+		"Version": "v1.10.0",
+		"Time": "2025-09-08T16:45:31Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/spf13/cast@v1.10.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/spf13/cast/@v/v1.10.0.mod",
+		"GoVersion": "1.21.0",
+		"Sum": "h1:h2x0u2shc1QuLHfxi+cTJvs30+ZAHOGRic8uyGTDWxY=",
+		"GoModSum": "h1:jNfB8QC9IA6ZuY2ZjDp0KtFO2LZZlg4S/7bzP6qqeHo="
+	},
+	"Imports": [
+		"fmt",
+		"strconv",
+		"time"
+	]
+}
+{
+	"ImportPath": "html",
+	"Standard": true,
+	"Imports": [
+		"strings",
+		"sync",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "html/template",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"encoding/json",
+		"fmt",
+		"html",
+		"internal/godebug",
+		"io",
+		"io/fs",
+		"maps",
+		"os",
+		"path",
+		"path/filepath",
+		"reflect",
+		"regexp",
+		"slices",
+		"strconv",
+		"strings",
+		"sync",
+		"text/template",
+		"text/template/parse",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "github.com/spf13/cast",
+	"Module": {
+		"Path": "github.com/spf13/cast",
+		"Version": "v1.10.0",
+		"Time": "2025-09-08T16:45:31Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/spf13/cast@v1.10.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/spf13/cast/@v/v1.10.0.mod",
+		"GoVersion": "1.21.0",
+		"Sum": "h1:h2x0u2shc1QuLHfxi+cTJvs30+ZAHOGRic8uyGTDWxY=",
+		"GoModSum": "h1:jNfB8QC9IA6ZuY2ZjDp0KtFO2LZZlg4S/7bzP6qqeHo="
+	},
+	"Imports": [
+		"encoding/json",
+		"errors",
+		"fmt",
+		"github.com/spf13/cast/internal",
+		"html/template",
+		"reflect",
+		"regexp",
+		"slices",
+		"strconv",
+		"strings",
+		"time"
+	]
+}
+{
+	"ImportPath": "golang.org/x/text/encoding/internal/identifier",
+	"Module": {
+		"Path": "golang.org/x/text",
+		"Version": "v0.43.0",
+		"Time": "2026-10-09T15:18:32Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/golang.org/x/text@v0.43.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/golang.org/x/text/@v/v0.43.0.mod",
+		"GoVersion": "1.26.0",
+		"Sum": "h1:1QivrlhwAsnMOcqgOdl9my7s9OyZl8O5/UGUTJVXoWc=",
+		"GoModSum": "h1:hbSIYA/amXcRXTFSZqh8tWHEoqRvvbKPJ2uz/KU+a+s="
+	}
+}
+{
+	"ImportPath": "golang.org/x/text/encoding",
+	"Module": {
+		"Path": "golang.org/x/text",
+		"Version": "v0.43.0",
+		"Time": "2026-10-09T15:18:32Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/golang.org/x/text@v0.43.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/golang.org/x/text/@v/v0.43.0.mod",
+		"GoVersion": "1.26.0",
+		"Sum": "h1:1QivrlhwAsnMOcqgOdl9my7s9OyZl8O5/UGUTJVXoWc=",
+		"GoModSum": "h1:hbSIYA/amXcRXTFSZqh8tWHEoqRvvbKPJ2uz/KU+a+s="
+	},
+	"Imports": [
+		"errors",
+		"golang.org/x/text/encoding/internal/identifier",
+		"golang.org/x/text/transform",
+		"io",
+		"strconv",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "golang.org/x/text/encoding/internal",
+	"Module": {
+		"Path": "golang.org/x/text",
+		"Version": "v0.43.0",
+		"Time": "2026-10-09T15:18:32Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/golang.org/x/text@v0.43.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/golang.org/x/text/@v/v0.43.0.mod",
+		"GoVersion": "1.26.0",
+		"Sum": "h1:1QivrlhwAsnMOcqgOdl9my7s9OyZl8O5/UGUTJVXoWc=",
+		"GoModSum": "h1:hbSIYA/amXcRXTFSZqh8tWHEoqRvvbKPJ2uz/KU+a+s="
+	},
+	"Imports": [
+		"golang.org/x/text/encoding",
+		"golang.org/x/text/encoding/internal/identifier",
+		"golang.org/x/text/transform"
+	]
+}
+{
+	"ImportPath": "golang.org/x/text/internal/utf8internal",
+	"Module": {
+		"Path": "golang.org/x/text",
+		"Version": "v0.43.0",
+		"Time": "2026-10-09T15:18:32Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/golang.org/x/text@v0.43.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/golang.org/x/text/@v/v0.43.0.mod",
+		"GoVersion": "1.26.0",
+		"Sum": "h1:1QivrlhwAsnMOcqgOdl9my7s9OyZl8O5/UGUTJVXoWc=",
+		"GoModSum": "h1:hbSIYA/amXcRXTFSZqh8tWHEoqRvvbKPJ2uz/KU+a+s="
+	}
+}
+{
+	"ImportPath": "golang.org/x/text/encoding/unicode",
+	"Module": {
+		"Path": "golang.org/x/text",
+		"Version": "v0.43.0",
+		"Time": "2026-10-09T15:18:32Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/golang.org/x/text@v0.43.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/golang.org/x/text/@v/v0.43.0.mod",
+		"GoVersion": "1.26.0",
+		"Sum": "h1:1QivrlhwAsnMOcqgOdl9my7s9OyZl8O5/UGUTJVXoWc=",
+		"GoModSum": "h1:hbSIYA/amXcRXTFSZqh8tWHEoqRvvbKPJ2uz/KU+a+s="
+	},
+	"Imports": [
+		"bytes",
+		"errors",
+		"golang.org/x/text/encoding",
+		"golang.org/x/text/encoding/internal",
+		"golang.org/x/text/encoding/internal/identifier",
+		"golang.org/x/text/internal/utf8internal",
+		"golang.org/x/text/runes",
+		"golang.org/x/text/transform",
+		"unicode/utf16",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "github.com/subosito/gotenv",
+	"Module": {
+		"Path": "github.com/subosito/gotenv",
+		"Version": "v1.6.0",
+		"Time": "2023-08-15T12:05:45Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/subosito/gotenv@v1.6.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/subosito/gotenv/@v/v1.6.0.mod",
+		"GoVersion": "1.18",
+		"Sum": "h1:9NlTDc1FTs4qu0DDq7AEtTPNw6SVm7uBMsUCUjABIf8=",
+		"GoModSum": "h1:Dk4QP5c2W3ibzajGcXpNraDfq2IrhjMIvMSWPKKo0FU="
+	},
+	"Imports": [
+		"bufio",
+		"bytes",
+		"fmt",
+		"golang.org/x/text/encoding/unicode",
+		"golang.org/x/text/transform",
+		"io",
+		"os",
+		"path/filepath",
+		"regexp",
+		"sort",
+		"strconv",
+		"strings"
+	]
+}
+{
+	"ImportPath": "github.com/spf13/viper/internal/encoding/dotenv",
+	"Module": {
+		"Path": "github.com/spf13/viper",
+		"Version": "v1.21.0",
+		"Time": "2025-09-08T16:56:14Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/spf13/viper@v1.21.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/spf13/viper/@v/v1.21.0.mod",
+		"GoVersion": "1.23.0",
+		"Sum": "h1:x5S+0EU27Lbphp4UKm1C+1oQO+rKx36vfCoaVebLFSU=",
+		"GoModSum": "h1:P0lhsswPGWD/1lZJ9ny3fYnVqxiegrlNrEmgLjbTCAY="
+	},
+	"Imports": [
+		"bytes",
+		"fmt",
+		"github.com/spf13/cast",
+		"github.com/subosito/gotenv",
+		"sort",
+		"strings"
+	]
+}
+{
+	"ImportPath": "github.com/spf13/viper/internal/encoding/json",
+	"Module": {
+		"Path": "github.com/spf13/viper",
+		"Version": "v1.21.0",
+		"Time": "2025-09-08T16:56:14Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/spf13/viper@v1.21.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/spf13/viper/@v/v1.21.0.mod",
+		"GoVersion": "1.23.0",
+		"Sum": "h1:x5S+0EU27Lbphp4UKm1C+1oQO+rKx36vfCoaVebLFSU=",
+		"GoModSum": "h1:P0lhsswPGWD/1lZJ9ny3fYnVqxiegrlNrEmgLjbTCAY="
+	},
+	"Imports": [
+		"encoding/json"
+	]
+}
+{
+	"ImportPath": "github.com/pelletier/go-toml/v2/internal/parserbridge",
+	"Module": {
+		"Path": "github.com/pelletier/go-toml/v2",
+		"Version": "v2.4.3",
+		"Time": "2026-07-05T02:25:11Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/pelletier/go-toml/v2@v2.4.3",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/pelletier/go-toml/v2/@v/v2.4.3.mod",
+		"GoVersion": "1.21.0",
+		"Sum": "h1:GTRvJQutkOSftxIFD5xw9aepkYNuPWmVJpffdDPYVpY=",
+		"GoModSum": "h1:2gIqNv+qfxSVS7cM2xJQKtLSTLUE9V8t9Stt+h56mCY="
+	}
+}
+{
+	"ImportPath": "github.com/pelletier/go-toml/v2/unstable",
+	"Module": {
+		"Path": "github.com/pelletier/go-toml/v2",
+		"Version": "v2.4.3",
+		"Time": "2026-07-05T02:25:11Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/pelletier/go-toml/v2@v2.4.3",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/pelletier/go-toml/v2/@v/v2.4.3.mod",
+		"GoVersion": "1.21.0",
+		"Sum": "h1:GTRvJQutkOSftxIFD5xw9aepkYNuPWmVJpffdDPYVpY=",
+		"GoModSum": "h1:2gIqNv+qfxSVS7cM2xJQKtLSTLUE9V8t9Stt+h56mCY="
+	},
+	"Imports": [
+		"bytes",
+		"encoding/binary",
+		"errors",
+		"fmt",
+		"github.com/pelletier/go-toml/v2/internal/parserbridge",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "github.com/pelletier/go-toml/v2/internal/tracker",
+	"Module": {
+		"Path": "github.com/pelletier/go-toml/v2",
+		"Version": "v2.4.3",
+		"Time": "2026-07-05T02:25:11Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/pelletier/go-toml/v2@v2.4.3",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/pelletier/go-toml/v2/@v/v2.4.3.mod",
+		"GoVersion": "1.21.0",
+		"Sum": "h1:GTRvJQutkOSftxIFD5xw9aepkYNuPWmVJpffdDPYVpY=",
+		"GoModSum": "h1:2gIqNv+qfxSVS7cM2xJQKtLSTLUE9V8t9Stt+h56mCY="
+	},
+	"Imports": [
+		"bytes",
+		"fmt",
+		"github.com/pelletier/go-toml/v2/unstable"
+	]
+}
+{
+	"ImportPath": "github.com/pelletier/go-toml/v2",
+	"Module": {
+		"Path": "github.com/pelletier/go-toml/v2",
+		"Version": "v2.4.3",
+		"Time": "2026-07-05T02:25:11Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/github.com/pelletier/go-toml/v2@v2.4.3",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/pelletier/go-toml/v2/@v/v2.4.3.mod",
+		"GoVersion": "1.21.0",
+		"Sum": "h1:GTRvJQutkOSftxIFD5xw9aepkYNuPWmVJpffdDPYVpY=",
+		"GoModSum": "h1:2gIqNv+qfxSVS7cM2xJQKtLSTLUE9V8t9Stt+h56mCY="
+	},
+	"Imports": [
+		"bytes",
+		"encoding",
+		"encoding/json",
+		"errors",
+		"fmt",
+		"github.com/pelletier/go-toml/v2/internal/parserbridge",
+		"github.com/pelletier/go-toml/v2/internal/tracker",
+		"github.com/pelletier/go-toml/v2/unstable",
+		"io",
+		"math",
+		"reflect",
+		"slices",
+		"strconv",
+		"strings",
+		"sync",
+		"time",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "github.com/spf13/viper/internal/encoding/toml",
+	"Module": {
+		"Path": "github.com/spf13/viper",
+		"Version": "v1.21.0",
+		"Time": "2025-09-08T16:56:14Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/spf13/viper@v1.21.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/spf13/viper/@v/v1.21.0.mod",
+		"GoVersion": "1.23.0",
+		"Sum": "h1:x5S+0EU27Lbphp4UKm1C+1oQO+rKx36vfCoaVebLFSU=",
+		"GoModSum": "h1:P0lhsswPGWD/1lZJ9ny3fYnVqxiegrlNrEmgLjbTCAY="
+	},
+	"Imports": [
+		"github.com/pelletier/go-toml/v2"
+	]
+}
+{
+	"ImportPath": "go.yaml.in/yaml/v3",
+	"Module": {
+		"Path": "go.yaml.in/yaml/v3",
+		"Version": "v3.0.5",
+		"Time": "2026-07-26T14:51:55Z",
+		"Indirect": true,
+		"Dir": "/home/builder/go/pkg/mod/go.yaml.in/yaml/v3@v3.0.5",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/go.yaml.in/yaml/v3/@v/v3.0.5.mod",
+		"GoVersion": "1.16",
+		"Sum": "h1:N6y/pJk8buWs9NY5ERU2HSMfm+IuD/OtfdAnq6kESPw=",
+		"GoModSum": "h1:HVTZu1O7/Vkt2N+BFy8Zza+lnLsABggaTM2ZpNIGuKg="
+	},
+	"Imports": [
+		"bytes",
+		"encoding",
+		"encoding/base64",
+		"errors",
+		"fmt",
+		"io",
+		"math",
+		"reflect",
+		"regexp",
+		"sort",
+		"strconv",
+		"strings",
+		"sync",
+		"time",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "github.com/spf13/viper/internal/encoding/yaml",
+	"Module": {
+		"Path": "github.com/spf13/viper",
+		"Version": "v1.21.0",
+		"Time": "2025-09-08T16:56:14Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/spf13/viper@v1.21.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/spf13/viper/@v/v1.21.0.mod",
+		"GoVersion": "1.23.0",
+		"Sum": "h1:x5S+0EU27Lbphp4UKm1C+1oQO+rKx36vfCoaVebLFSU=",
+		"GoModSum": "h1:P0lhsswPGWD/1lZJ9ny3fYnVqxiegrlNrEmgLjbTCAY="
+	},
+	"Imports": [
+		"go.yaml.in/yaml/v3"
+	]
+}
+{
+	"ImportPath": "github.com/spf13/viper/internal/features",
+	"Module": {
+		"Path": "github.com/spf13/viper",
+		"Version": "v1.21.0",
+		"Time": "2025-09-08T16:56:14Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/spf13/viper@v1.21.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/spf13/viper/@v/v1.21.0.mod",
+		"GoVersion": "1.23.0",
+		"Sum": "h1:x5S+0EU27Lbphp4UKm1C+1oQO+rKx36vfCoaVebLFSU=",
+		"GoModSum": "h1:P0lhsswPGWD/1lZJ9ny3fYnVqxiegrlNrEmgLjbTCAY="
+	}
+}
+{
+	"ImportPath": "github.com/spf13/viper",
+	"Module": {
+		"Path": "github.com/spf13/viper",
+		"Version": "v1.21.0",
+		"Time": "2025-09-08T16:56:14Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/spf13/viper@v1.21.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/spf13/viper/@v/v1.21.0.mod",
+		"GoVersion": "1.23.0",
+		"Sum": "h1:x5S+0EU27Lbphp4UKm1C+1oQO+rKx36vfCoaVebLFSU=",
+		"GoModSum": "h1:P0lhsswPGWD/1lZJ9ny3fYnVqxiegrlNrEmgLjbTCAY="
+	},
+	"Imports": [
+		"bytes",
+		"context",
+		"encoding/csv",
+		"errors",
+		"fmt",
+		"github.com/fsnotify/fsnotify",
+		"github.com/go-viper/mapstructure/v2",
+		"github.com/sagikazarmark/locafero",
+		"github.com/spf13/afero",
+		"github.com/spf13/cast",
+		"github.com/spf13/pflag",
+		"github.com/spf13/viper/internal/encoding/dotenv",
+		"github.com/spf13/viper/internal/encoding/json",
+		"github.com/spf13/viper/internal/encoding/toml",
+		"github.com/spf13/viper/internal/encoding/yaml",
+		"github.com/spf13/viper/internal/features",
+		"io",
+		"log/slog",
+		"os",
+		"path/filepath",
+		"reflect",
+		"runtime",
+		"slices",
+		"strconv",
+		"strings",
+		"sync",
+		"time",
+		"unicode"
+	]
+}
+{
+	"ImportPath": "golang.org/x/term",
+	"Module": {
+		"Path": "golang.org/x/term",
+		"Version": "v0.48.0",
+		"Time": "2026-11-09T16:29:12Z",
+		"Dir": "/home/builder/go/pkg/mod/golang.org/x/term@v0.48.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/golang.org/x/term/@v/v0.48.0.mod",
+		"GoVersion": "1.26.0",
+		"Sum": "h1:G6UU1eiSB8nl3DzeUGt7Mg+2SctI8tPS6Z5/mBt6cOk=",
+		"GoModSum": "h1:BRDLHCZr2SUjIeBHHpRyQeC9xzSAVbzY2rvKgafnHf4="
+	},
+	"Imports": [
+		"bytes",
+		"fmt",
+		"golang.org/x/sys/unix",
+		"io",
+		"runtime",
+		"strconv",
+		"sync",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "github.com/retr0h/gilt/v2/cmd",
+	"Module": {
+		"Path": "github.com/retr0h/gilt/v2",
+		"Main": true,
+		"Dir": "/tmp/real/gilt",
+		"GoMod": "/tmp/real/gilt/go.mod",
+		"GoVersion": "1.27.4"
+	},
+	"Imports": [
+		"bytes",
+		"embed",
+		"fmt",
+		"github.com/caarlos0/go-version",
+		"github.com/goccy/go-yaml",
+		"github.com/lmittmann/tint",
+		"github.com/retr0h/gilt/v2/pkg/config",
+		"github.com/retr0h/gilt/v2/pkg/repositories",
+		"github.com/spf13/cobra",
+		"github.com/spf13/viper",
+		"golang.org/x/term",
+		"log/slog",
+		"os",
+		"strings",
+		"time"
+	]
+}
+{
+	"ImportPath": "github.com/retr0h/gilt/v2",
+	"Module": {
+		"Path": "github.com/retr0h/gilt/v2",
+		"Main": true,
+		"Dir": "/tmp/real/gilt",
+		"GoMod": "/tmp/real/gilt/go.mod",
+		"GoVersion": "1.27.4"
+	},
+	"Imports": [
+		"github.com/retr0h/gilt/v2/cmd"
+	]
+}
+{
+	"ImportPath": "github.com/retr0h/gilt/v2/internal/mocks",
+	"Module": {
+		"Path": "github.com/retr0h/gilt/v2",
+		"Main": true,
+		"Dir": "/tmp/real/gilt",
+		"GoMod": "/tmp/real/gilt/go.mod",
+		"GoVersion": "1.27.4"
+	},
+	"Imports": [
+		"github.com/retr0h/gilt/v2/pkg/config"
+	]
+}
+{
+	"ImportPath": "go.uber.org/mock/gomock",
+	"Module": {
+		"Path": "go.uber.org/mock",
+		"Version": "v0.6.0",
+		"Time": "2025-08-18T14:58:04Z",
+		"Dir": "/home/builder/go/pkg/mod/go.uber.org/mock@v0.6.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/go.uber.org/mock/@v/v0.6.0.mod",
+		"GoVersion": "1.23.0",
+		"Sum": "h1:hyF9dfmbgIX5EfOdasqLsWD6xqpNZlXblLB/Dbnwv3Y=",
+		"GoModSum": "h1:KiVJ4BqZJaMj4svdfmHM0AUx4NJYO8ZNpPnZn1Z+BBU="
+	},
+	"Imports": [
+		"bytes",
+		"context",
+		"errors",
+		"fmt",
+		"reflect",
+		"regexp",
+		"runtime",
+		"strconv",
+		"strings",
+		"sync"
+	]
+}
+{
+	"ImportPath": "github.com/retr0h/gilt/v2/internal/mocks/exec",
+	"Module": {
+		"Path": "github.com/retr0h/gilt/v2",
+		"Main": true,
+		"Dir": "/tmp/real/gilt",
+		"GoMod": "/tmp/real/gilt/go.mod",
+		"GoVersion": "1.27.4"
+	},
+	"Imports": [
+		"go.uber.org/mock/gomock",
+		"reflect"
+	]
+}
+{
+	"ImportPath": "github.com/retr0h/gilt/v2/internal/mocks/git",
+	"Module": {
+		"Path": "github.com/retr0h/gilt/v2",
+		"Main": true,
+		"Dir": "/tmp/real/gilt",
+		"GoMod": "/tmp/real/gilt/go.mod",
+		"GoVersion": "1.27.4"
+	},
+	"Imports": [
+		"go.uber.org/mock/gomock",
+		"reflect"
+	]
+}
+{
+	"ImportPath": "github.com/retr0h/gilt/v2/internal/mocks/repository",
+	"Module": {
+		"Path": "github.com/retr0h/gilt/v2",
+		"Main": true,
+		"Dir": "/tmp/real/gilt",
+		"GoMod": "/tmp/real/gilt/go.mod",
+		"GoVersion": "1.27.4"
+	},
+	"Imports": [
+		"github.com/retr0h/gilt/v2/pkg/config",
+		"go.uber.org/mock/gomock",
+		"reflect"
+	]
+}
+{
+	"ImportPath": "github.com/retr0h/gilt/v2/pkg",
+	"Module": {
+		"Path": "github.com/retr0h/gilt/v2",
+		"Main": true,
+		"Dir": "/tmp/real/gilt",
+		"GoMod": "/tmp/real/gilt/go.mod",
+		"GoVersion": "1.27.4"
+	}
+}
+{
+	"ImportPath": "internal/sysinfo",
+	"Standard": true,
+	"Imports": [
+		"bufio",
+		"bytes",
+		"internal/cpu",
+		"io",
+		"os",
+		"strings",
+		"sync"
+	]
+}
+{
+	"ImportPath": "runtime/trace",
+	"Standard": true,
+	"Imports": [
+		"context",
+		"errors",
+		"fmt",
+		"internal/trace/tracev2",
+		"io",
+		"runtime",
+		"slices",
+		"sync",
+		"sync/atomic",
+		"time",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "testing",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"context",
+		"errors",
+		"flag",
+		"fmt",
+		"internal/race",
+		"internal/sysinfo",
+		"io",
+		"math",
+		"math/rand",
+		"os",
+		"path/filepath",
+		"reflect",
+		"runtime",
+		"runtime/debug",
+		"runtime/trace",
+		"slices",
+		"strconv",
+		"strings",
+		"sync",
+		"sync/atomic",
+		"time",
+		"unicode",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "go/token",
+	"Standard": true,
+	"Imports": [
+		"cmp",
+		"fmt",
+		"iter",
+		"slices",
+		"strconv",
+		"sync",
+		"sync/atomic",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "go/scanner",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"fmt",
+		"go/token",
+		"io",
+		"path/filepath",
+		"sort",
+		"strconv",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "go/ast",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"cmp",
+		"fmt",
+		"go/scanner",
+		"go/token",
+		"io",
+		"iter",
+		"os",
+		"reflect",
+		"slices",
+		"strconv",
+		"strings",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "go/build/constraint",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"strconv",
+		"strings",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "go/parser",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"errors",
+		"fmt",
+		"go/ast",
+		"go/build/constraint",
+		"go/scanner",
+		"go/token",
+		"io",
+		"io/fs",
+		"os",
+		"path/filepath",
+		"strings"
+	]
+}
+{
+	"ImportPath": "internal/fuzz",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"context",
+		"crypto/sha256",
+		"encoding/binary",
+		"encoding/json",
+		"errors",
+		"fmt",
+		"go/ast",
+		"go/parser",
+		"go/token",
+		"internal/godebug",
+		"io",
+		"math",
+		"math/bits",
+		"os",
+		"os/exec",
+		"path/filepath",
+		"reflect",
+		"runtime",
+		"strconv",
+		"strings",
+		"sync",
+		"sync/atomic",
+		"syscall",
+		"time",
+		"unicode/utf8",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "os/signal",
+	"Standard": true,
+	"Imports": [
+		"context",
+		"os",
+		"slices",
+		"sync",
+		"syscall"
+	]
+}
+{
+	"ImportPath": "runtime/pprof",
+	"Standard": true,
+	"Imports": [
+		"bufio",
+		"bytes",
+		"cmp",
+		"compress/gzip",
+		"context",
+		"encoding/binary",
+		"errors",
+		"fmt",
+		"internal/abi",
+		"internal/profilerecord",
+		"internal/runtime/pprof/label",
+		"io",
+		"math",
+		"os",
+		"runtime",
+		"slices",
+		"sort",
+		"strconv",
+		"strings",
+		"sync",
+		"syscall",
+		"text/tabwriter",
+		"time",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "testing/internal/testdeps",
+	"Standard": true,
+	"Imports": [
+		"bufio",
+		"context",
+		"internal/fuzz",
+		"internal/testlog",
+		"io",
+		"os",
+		"os/signal",
+		"reflect",
+		"regexp",
+		"runtime/pprof",
+		"strings",
+		"sync",
+		"time"
+	]
+}
+{
+	"ImportPath": "github.com/avfs/avfs/idm/memidm",
+	"Module": {
+		"Path": "github.com/avfs/avfs",
+		"Version": "v0.35.0",
+		"Time": "2024-11-10T18:33:28Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/avfs/avfs@v0.35.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/avfs/avfs/@v/v0.35.0.mod",
+		"GoVersion": "1.22",
+		"Sum": "h1:dc0noSyEoVDtAUQlhHX0uRYBfI2aFbI8nF0XPtV/Ozw=",
+		"GoModSum": "h1:LnzrUO5acMU5NCkohHcUN15YrnkxiJ/lRLQOZSp39ow="
+	},
+	"Imports": [
+		"github.com/avfs/avfs",
+		"sync"
+	]
+}
+{
+	"ImportPath": "github.com/avfs/avfs/vfs/memfs",
+	"Module": {
+		"Path": "github.com/avfs/avfs",
+		"Version": "v0.35.0",
+		"Time": "2024-11-10T18:33:28Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/avfs/avfs@v0.35.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/avfs/avfs/@v/v0.35.0.mod",
+		"GoVersion": "1.22",
+		"Sum": "h1:dc0noSyEoVDtAUQlhHX0uRYBfI2aFbI8nF0XPtV/Ozw=",
+		"GoModSum": "h1:LnzrUO5acMU5NCkohHcUN15YrnkxiJ/lRLQOZSp39ow="
+	},
+	"Imports": [
+		"bytes",
+		"github.com/avfs/avfs",
+		"github.com/avfs/avfs/idm/memidm",
+		"io",
+		"io/fs",
+		"os",
+		"sort",
+		"sync",
+		"sync/atomic",
+		"time"
+	]
+}
+{
+	"ImportPath": "github.com/stretchr/testify/assert/yaml",
+	"Module": {
+		"Path": "github.com/stretchr/testify",
+		"Version": "v1.12.1",
+		"Time": "2026-08-17T08:24:05Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/stretchr/testify@v1.12.1",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/stretchr/testify/@v/v1.12.1.mod",
+		"GoVersion": "1.17",
+		"Sum": "h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=",
+		"GoModSum": "h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg="
+	},
+	"Imports": [
+		"go.yaml.in/yaml/v3"
+	]
+}
+{
+	"ImportPath": "github.com/stretchr/testify/internal/difflib",
+	"Module": {
+		"Path": "github.com/stretchr/testify",
+		"Version": "v1.12.1",
+		"Time": "2026-08-17T08:24:05Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/stretchr/testify@v1.12.1",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/stretchr/testify/@v/v1.12.1.mod",
+		"GoVersion": "1.17",
+		"Sum": "h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=",
+		"GoModSum": "h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg="
+	},
+	"Imports": [
+		"bufio",
+		"bytes",
+		"fmt",
+		"io",
+		"strings"
+	]
+}
+{
+	"ImportPath": "github.com/stretchr/testify/internal/spew",
+	"Module": {
+		"Path": "github.com/stretchr/testify",
+		"Version": "v1.12.1",
+		"Time": "2026-08-17T08:24:05Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/stretchr/testify@v1.12.1",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/stretchr/testify/@v/v1.12.1.mod",
+		"GoVersion": "1.17",
+		"Sum": "h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=",
+		"GoModSum": "h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg="
+	},
+	"Imports": [
+		"bytes",
+		"encoding/hex",
+		"fmt",
+		"io",
+		"os",
+		"reflect",
+		"regexp",
+		"sort",
+		"strconv",
+		"strings",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/gate",
+	"Standard": true,
+	"Imports": [
+		"context"
+	]
+}
+{
+	"ImportPath": "internal/nettest",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"context",
+		"errors",
+		"internal/gate",
+		"io",
+		"math",
+		"net",
+		"net/netip",
+		"os",
+		"slices",
+		"sync",
+		"time"
+	]
+}
+{
+	"ImportPath": "net/http/internal/testcert",
+	"Standard": true,
+	"Imports": [
+		"strings"
+	]
+}
+{
+	"ImportPath": "net/http/httptest",
+	"Standard": true,
+	"Imports": [
+		"bufio",
+		"bytes",
+		"context",
+		"crypto/tls",
+		"crypto/x509",
+		"flag",
+		"fmt",
+		"vendor/golang.org/x/net/http/httpguts",
+		"internal/nettest",
+		"io",
+		"log",
+		"net",
+		"net/http",
+		"net/http/internal/testcert",
+		"net/textproto",
+		"os",
+		"runtime",
+		"strconv",
+		"strings",
+		"sync",
+		"testing",
+		"time",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "github.com/stretchr/testify/assert",
+	"Module": {
+		"Path": "github.com/stretchr/testify",
+		"Version": "v1.12.1",
+		"Time": "2026-08-17T08:24:05Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/stretchr/testify@v1.12.1",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/stretchr/testify/@v/v1.12.1.mod",
+		"GoVersion": "1.17",
+		"Sum": "h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=",
+		"GoModSum": "h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg="
+	},
+	"Imports": [
+		"bufio",
+		"bytes",
+		"encoding/json",
+		"errors",
+		"fmt",
+		"github.com/stretchr/testify/assert/yaml",
+		"github.com/stretchr/testify/internal/difflib",
+		"github.com/stretchr/testify/internal/spew",
+		"math",
+		"net/http",
+		"net/http/httptest",
+		"net/url",
+		"os",
+		"reflect",
+		"regexp",
+		"runtime",
+		"runtime/debug",
+		"strings",
+		"time",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "github.com/stretchr/testify/require",
+	"Module": {
+		"Path": "github.com/stretchr/testify",
+		"Version": "v1.12.1",
+		"Time": "2026-08-17T08:24:05Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/stretchr/testify@v1.12.1",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/stretchr/testify/@v/v1.12.1.mod",
+		"GoVersion": "1.17",
+		"Sum": "h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=",
+		"GoModSum": "h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg="
+	},
+	"Imports": [
+		"github.com/stretchr/testify/assert",
+		"net/http",
+		"net/url",
+		"time"
+	]
+}
+{
+	"ImportPath": "github.com/stretchr/testify/suite",
+	"Module": {
+		"Path": "github.com/stretchr/testify",
+		"Version": "v1.12.1",
+		"Time": "2026-08-17T08:24:05Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/stretchr/testify@v1.12.1",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/stretchr/testify/@v/v1.12.1.mod",
+		"GoVersion": "1.17",
+		"Sum": "h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=",
+		"GoModSum": "h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg="
+	},
+	"Imports": [
+		"flag",
+		"fmt",
+		"github.com/stretchr/testify/assert",
+		"github.com/stretchr/testify/require",
+		"os",
+		"reflect",
+		"regexp",
+		"runtime/debug",
+		"strings",
+		"sync",
+		"testing",
+		"time"
+	]
+}
+{
+	"ImportPath": "github.com/retr0h/gilt/v2/internal/exec_test [github.com/retr0h/gilt/v2/internal/exec.test]",
+	"Module": {
+		"Path": "github.com/retr0h/gilt/v2",
+		"Main": true,
+		"Dir": "/tmp/real/gilt",
+		"GoMod": "/tmp/real/gilt/go.mod",
+		"GoVersion": "1.27.4"
+	},
+	"Imports": [
+		"github.com/avfs/avfs/vfs/memfs",
+		"github.com/retr0h/gilt/v2/internal",
+		"github.com/retr0h/gilt/v2/internal/exec",
+		"github.com/stretchr/testify/assert",
+		"github.com/stretchr/testify/suite",
+		"log/slog",
+		"os",
+		"testing"
+	]
+}
+{
+	"ImportPath": "github.com/retr0h/gilt/v2/internal/exec.test",
+	"Module": {
+		"Path": "github.com/retr0h/gilt/v2",
+		"Main": true,
+		"Dir": "/tmp/real/gilt",
+		"GoMod": "/tmp/real/gilt/go.mod",
+		"GoVersion": "1.27.4"
+	},
+	"Imports": [
+		"github.com/retr0h/gilt/v2/internal/exec",
+		"github.com/retr0h/gilt/v2/internal/exec_test [github.com/retr0h/gilt/v2/internal/exec.test]",
+		"os",
+		"reflect",
+		"testing",
+		"testing/internal/testdeps"
+	]
+}
+{
+	"ImportPath": "github.com/avfs/avfs/vfs/failfs",
+	"Module": {
+		"Path": "github.com/avfs/avfs",
+		"Version": "v0.35.0",
+		"Time": "2024-11-10T18:33:28Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/avfs/avfs@v0.35.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/avfs/avfs/@v/v0.35.0.mod",
+		"GoVersion": "1.22",
+		"Sum": "h1:dc0noSyEoVDtAUQlhHX0uRYBfI2aFbI8nF0XPtV/Ozw=",
+		"GoModSum": "h1:LnzrUO5acMU5NCkohHcUN15YrnkxiJ/lRLQOZSp39ow="
+	},
+	"Imports": [
+		"github.com/avfs/avfs",
+		"io/fs",
+		"os",
+		"reflect",
+		"time"
+	]
+}
+{
+	"ImportPath": "github.com/retr0h/gilt/v2/internal/git_test [github.com/retr0h/gilt/v2/internal/git.test]",
+	"Module": {
+		"Path": "github.com/retr0h/gilt/v2",
+		"Main": true,
+		"Dir": "/tmp/real/gilt",
+		"GoMod": "/tmp/real/gilt/go.mod",
+		"GoVersion": "1.27.4"
+	},
+	"Imports": [
+		"errors",
+		"github.com/avfs/avfs",
+		"github.com/avfs/avfs/vfs/failfs",
+		"github.com/avfs/avfs/vfs/memfs",
+		"github.com/retr0h/gilt/v2/internal",
+		"github.com/retr0h/gilt/v2/internal/git",
+		"github.com/retr0h/gilt/v2/internal/mocks/exec",
+		"github.com/stretchr/testify/assert",
+		"github.com/stretchr/testify/suite",
+		"go.uber.org/mock/gomock",
+		"log/slog",
+		"os",
+		"testing"
+	]
+}
+{
+	"ImportPath": "github.com/retr0h/gilt/v2/internal/git.test",
+	"Module": {
+		"Path": "github.com/retr0h/gilt/v2",
+		"Main": true,
+		"Dir": "/tmp/real/gilt",
+		"GoMod": "/tmp/real/gilt/go.mod",
+		"GoVersion": "1.27.4"
+	},
+	"Imports": [
+		"github.com/retr0h/gilt/v2/internal/git",
+		"github.com/retr0h/gilt/v2/internal/git_test [github.com/retr0h/gilt/v2/internal/git.test]",
+		"os",
+		"reflect",
+		"testing",
+		"testing/internal/testdeps"
+	]
+}
+{
+	"ImportPath": "github.com/retr0h/gilt/v2/internal/path_test [github.com/retr0h/gilt/v2/internal/path.test]",
+	"Module": {
+		"Path": "github.com/retr0h/gilt/v2",
+		"Main": true,
+		"Dir": "/tmp/real/gilt",
+		"GoMod": "/tmp/real/gilt/go.mod",
+		"GoVersion": "1.27.4"
+	},
+	"Imports": [
+		"fmt",
+		"github.com/retr0h/gilt/v2/internal/path",
+		"github.com/stretchr/testify/assert",
+		"github.com/stretchr/testify/suite",
+		"os/user",
+		"testing"
+	]
+}
+{
+	"ImportPath": "github.com/retr0h/gilt/v2/internal/path.test",
+	"Module": {
+		"Path": "github.com/retr0h/gilt/v2",
+		"Main": true,
+		"Dir": "/tmp/real/gilt",
+		"GoMod": "/tmp/real/gilt/go.mod",
+		"GoVersion": "1.27.4"
+	},
+	"Imports": [
+		"github.com/retr0h/gilt/v2/internal/path",
+		"github.com/retr0h/gilt/v2/internal/path_test [github.com/retr0h/gilt/v2/internal/path.test]",
+		"os",
+		"reflect",
+		"testing",
+		"testing/internal/testdeps"
+	]
+}
+{
+	"ImportPath": "github.com/avfs/avfs/vfs/rofs",
+	"Module": {
+		"Path": "github.com/avfs/avfs",
+		"Version": "v0.35.0",
+		"Time": "2024-11-10T18:33:28Z",
+		"Dir": "/home/builder/go/pkg/mod/github.com/avfs/avfs@v0.35.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/github.com/avfs/avfs/@v/v0.35.0.mod",
+		"GoVersion": "1.22",
+		"Sum": "h1:dc0noSyEoVDtAUQlhHX0uRYBfI2aFbI8nF0XPtV/Ozw=",
+		"GoModSum": "h1:LnzrUO5acMU5NCkohHcUN15YrnkxiJ/lRLQOZSp39ow="
+	},
+	"Imports": [
+		"github.com/avfs/avfs",
+		"io/fs",
+		"os",
+		"reflect",
+		"time"
+	]
+}
+{
+	"ImportPath": "github.com/retr0h/gilt/v2/internal/repositories [github.com/retr0h/gilt/v2/internal/repositories.test]",
+	"Module": {
+		"Path": "github.com/retr0h/gilt/v2",
+		"Main": true,
+		"Dir": "/tmp/real/gilt",
+		"GoMod": "/tmp/real/gilt/go.mod",
+		"GoVersion": "1.27.4"
+	},
+	"Imports": [
+		"fmt",
+		"github.com/avfs/avfs",
+		"github.com/avfs/avfs/vfs/memfs",
+		"github.com/avfs/avfs/vfs/rofs",
+		"github.com/retr0h/gilt/v2/internal/mocks/exec",
+		"github.com/retr0h/gilt/v2/internal/mocks/repository",
+		"github.com/retr0h/gilt/v2/internal/path",
+		"github.com/retr0h/gilt/v2/pkg/config",
+		"github.com/stretchr/testify/assert",
+		"github.com/stretchr/testify/suite",
+		"go.uber.org/mock/gomock",
+		"log/slog",
+		"os",
+		"os/user",
+		"testing",
+		"github.com/avfs/avfs",
+		"github.com/retr0h/gilt/v2/internal",
+		"github.com/retr0h/gilt/v2/internal/path",
+		"github.com/retr0h/gilt/v2/pkg/config",
+		"log/slog",
+		"runtime",
+		"strings",
+		"sync"
+	]
+}
+{
+	"ImportPath": "github.com/retr0h/gilt/v2/internal/repositories_test [github.com/retr0h/gilt/v2/internal/repositories.test]",
+	"Module": {
+		"Path": "github.com/retr0h/gilt/v2",
+		"Main": true,
+		"Dir": "/tmp/real/gilt",
+		"GoMod": "/tmp/real/gilt/go.mod",
+		"GoVersion": "1.27.4"
+	},
+	"Imports": [
+		"errors",
+		"github.com/avfs/avfs",
+		"github.com/avfs/avfs/vfs/memfs",
+		"github.com/avfs/avfs/vfs/rofs",
+		"github.com/retr0h/gilt/v2/internal",
+		"github.com/retr0h/gilt/v2/internal/mocks/exec",
+		"github.com/retr0h/gilt/v2/internal/mocks/repository",
+		"github.com/retr0h/gilt/v2/internal/repositories [github.com/retr0h/gilt/v2/internal/repositories.test]",
+		"github.com/retr0h/gilt/v2/pkg/config",
+		"github.com/stretchr/testify/assert",
+		"github.com/stretchr/testify/suite",
+		"go.uber.org/mock/gomock",
+		"log/slog",
+		"os",
+		"testing"
+	]
+}
+{
+	"ImportPath": "github.com/retr0h/gilt/v2/internal/repositories.test",
+	"Module": {
+		"Path": "github.com/retr0h/gilt/v2",
+		"Main": true,
+		"Dir": "/tmp/real/gilt",
+		"GoMod": "/tmp/real/gilt/go.mod",
+		"GoVersion": "1.27.4"
+	},
+	"Imports": [
+		"github.com/retr0h/gilt/v2/internal/repositories [github.com/retr0h/gilt/v2/internal/repositories.test]",
+		"github.com/retr0h/gilt/v2/internal/repositories_test [github.com/retr0h/gilt/v2/internal/repositories.test]",
+		"os",
+		"reflect",
+		"testing",
+		"testing/internal/testdeps"
+	]
+}
+{
+	"ImportPath": "github.com/retr0h/gilt/v2/internal/repository_test [github.com/retr0h/gilt/v2/internal/repository.test]",
+	"Module": {
+		"Path": "github.com/retr0h/gilt/v2",
+		"Main": true,
+		"Dir": "/tmp/real/gilt",
+		"GoMod": "/tmp/real/gilt/go.mod",
+		"GoVersion": "1.27.4"
+	},
+	"Imports": [
+		"errors",
+		"github.com/avfs/avfs",
+		"github.com/avfs/avfs/vfs/failfs",
+		"github.com/avfs/avfs/vfs/memfs",
+		"github.com/avfs/avfs/vfs/rofs",
+		"github.com/retr0h/gilt/v2/internal/mocks",
+		"github.com/retr0h/gilt/v2/internal/mocks/git",
+		"github.com/retr0h/gilt/v2/internal/mocks/repository",
+		"github.com/retr0h/gilt/v2/internal/repository",
+		"github.com/retr0h/gilt/v2/pkg/config",
+		"github.com/stretchr/testify/assert",
+		"github.com/stretchr/testify/suite",
+		"go.uber.org/mock/gomock",
+		"io/fs",
+		"log/slog",
+		"os",
+		"testing"
+	]
+}
+{
+	"ImportPath": "github.com/retr0h/gilt/v2/internal/repository.test",
+	"Module": {
+		"Path": "github.com/retr0h/gilt/v2",
+		"Main": true,
+		"Dir": "/tmp/real/gilt",
+		"GoMod": "/tmp/real/gilt/go.mod",
+		"GoVersion": "1.27.4"
+	},
+	"Imports": [
+		"github.com/retr0h/gilt/v2/internal/repository",
+		"github.com/retr0h/gilt/v2/internal/repository_test [github.com/retr0h/gilt/v2/internal/repository.test]",
+		"os",
+		"reflect",
+		"testing",
+		"testing/internal/testdeps"
+	]
+}
+{
+	"ImportPath": "github.com/retr0h/gilt/v2/pkg/config [github.com/retr0h/gilt/v2/pkg/config.test]",
+	"Module": {
+		"Path": "github.com/retr0h/gilt/v2",
+		"Main": true,
+		"Dir": "/tmp/real/gilt",
+		"GoMod": "/tmp/real/gilt/go.mod",
+		"GoVersion": "1.27.4"
+	},
+	"Imports": [
+		"fmt",
+		"github.com/go-playground/validator/v10",
+		"github.com/stretchr/testify/assert",
+		"github.com/stretchr/testify/suite",
+		"testing",
+		"github.com/go-playground/validator/v10"
+	]
+}
+{
+	"ImportPath": "github.com/retr0h/gilt/v2/pkg/config.test",
+	"Module": {
+		"Path": "github.com/retr0h/gilt/v2",
+		"Main": true,
+		"Dir": "/tmp/real/gilt",
+		"GoMod": "/tmp/real/gilt/go.mod",
+		"GoVersion": "1.27.4"
+	},
+	"Imports": [
+		"github.com/retr0h/gilt/v2/pkg/config [github.com/retr0h/gilt/v2/pkg/config.test]",
+		"os",
+		"reflect",
+		"testing",
+		"testing/internal/testdeps"
+	]
+}

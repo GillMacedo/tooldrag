@@ -1,0 +1,2412 @@
+{
+	"ImportPath": "internal/goarch",
+	"Standard": true
+}
+{
+	"ImportPath": "unsafe",
+	"Standard": true
+}
+{
+	"ImportPath": "internal/abi",
+	"Standard": true,
+	"Imports": [
+		"internal/goarch",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/unsafeheader",
+	"Standard": true,
+	"Imports": [
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/cpu",
+	"Standard": true,
+	"Imports": [
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/bytealg",
+	"Standard": true,
+	"Imports": [
+		"internal/cpu",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/byteorder",
+	"Standard": true
+}
+{
+	"ImportPath": "internal/chacha8rand",
+	"Standard": true,
+	"Imports": [
+		"internal/byteorder",
+		"internal/cpu",
+		"internal/goarch",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/coverage/rtcov",
+	"Standard": true,
+	"Imports": [
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/godebugs",
+	"Standard": true
+}
+{
+	"ImportPath": "internal/goexperiment",
+	"Standard": true
+}
+{
+	"ImportPath": "internal/goos",
+	"Standard": true
+}
+{
+	"ImportPath": "internal/profilerecord",
+	"Standard": true
+}
+{
+	"ImportPath": "internal/runtime/atomic",
+	"Standard": true,
+	"Imports": [
+		"internal/cpu",
+		"internal/goarch",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/runtime/syscall/linux",
+	"Standard": true,
+	"Imports": [
+		"internal/goarch",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "math/bits",
+	"Standard": true,
+	"Imports": [
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/strconv",
+	"Standard": true,
+	"Imports": [
+		"math/bits",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/runtime/cgroup",
+	"Standard": true,
+	"Imports": [
+		"internal/bytealg",
+		"internal/runtime/syscall/linux",
+		"internal/strconv",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/runtime/exithook",
+	"Standard": true,
+	"Imports": [
+		"internal/runtime/atomic",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/runtime/gc",
+	"Standard": true,
+	"Imports": [
+		"internal/goarch"
+	]
+}
+{
+	"ImportPath": "internal/runtime/sys",
+	"Standard": true,
+	"Imports": [
+		"internal/cpu",
+		"internal/goarch",
+		"internal/goos",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/runtime/gc/scan",
+	"Standard": true,
+	"Imports": [
+		"internal/goarch",
+		"internal/runtime/gc",
+		"internal/runtime/sys",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/asan",
+	"Standard": true,
+	"Imports": [
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/msan",
+	"Standard": true,
+	"Imports": [
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/race",
+	"Standard": true,
+	"Imports": [
+		"internal/abi",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/runtime/math",
+	"Standard": true,
+	"Imports": [
+		"internal/goarch"
+	]
+}
+{
+	"ImportPath": "internal/runtime/maps",
+	"Standard": true,
+	"Imports": [
+		"internal/abi",
+		"internal/asan",
+		"internal/byteorder",
+		"internal/cpu",
+		"internal/goarch",
+		"internal/goexperiment",
+		"internal/msan",
+		"internal/race",
+		"internal/runtime/math",
+		"internal/runtime/sys",
+		"math/bits",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/runtime/pprof/label",
+	"Standard": true
+}
+{
+	"ImportPath": "internal/stringslite",
+	"Standard": true,
+	"Imports": [
+		"internal/bytealg",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/trace/tracev2",
+	"Standard": true
+}
+{
+	"ImportPath": "runtime",
+	"Standard": true,
+	"Imports": [
+		"internal/abi",
+		"internal/bytealg",
+		"internal/byteorder",
+		"internal/chacha8rand",
+		"internal/coverage/rtcov",
+		"internal/cpu",
+		"internal/goarch",
+		"internal/godebugs",
+		"internal/goexperiment",
+		"internal/goos",
+		"internal/profilerecord",
+		"internal/runtime/atomic",
+		"internal/runtime/cgroup",
+		"internal/runtime/exithook",
+		"internal/runtime/gc",
+		"internal/runtime/gc/scan",
+		"internal/runtime/maps",
+		"internal/runtime/math",
+		"internal/runtime/pprof/label",
+		"internal/runtime/sys",
+		"internal/runtime/syscall/linux",
+		"internal/strconv",
+		"internal/stringslite",
+		"internal/trace/tracev2",
+		"math/bits",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/reflectlite",
+	"Standard": true,
+	"Imports": [
+		"internal/abi",
+		"internal/goarch",
+		"internal/unsafeheader",
+		"runtime",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "errors",
+	"Standard": true,
+	"Imports": [
+		"internal/reflectlite",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "sync/atomic",
+	"Standard": true,
+	"Imports": [
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/sync",
+	"Standard": true,
+	"Imports": [
+		"internal/abi",
+		"internal/goarch",
+		"internal/race",
+		"sync/atomic",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/synctest",
+	"Standard": true,
+	"Imports": [
+		"internal/abi",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "sync",
+	"Standard": true,
+	"Imports": [
+		"internal/race",
+		"internal/runtime/atomic",
+		"internal/sync",
+		"internal/synctest",
+		"runtime",
+		"sync/atomic",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "io",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"sync"
+	]
+}
+{
+	"ImportPath": "iter",
+	"Standard": true,
+	"Imports": [
+		"internal/race",
+		"runtime",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "unicode",
+	"Standard": true
+}
+{
+	"ImportPath": "unicode/utf8",
+	"Standard": true
+}
+{
+	"ImportPath": "bytes",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/bytealg",
+		"io",
+		"iter",
+		"math/bits",
+		"unicode",
+		"unicode/utf8",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "cmp",
+	"Standard": true
+}
+{
+	"ImportPath": "math",
+	"Standard": true,
+	"Imports": [
+		"math/bits",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "strconv",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/bytealg",
+		"internal/strconv",
+		"internal/stringslite",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "reflect",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/abi",
+		"internal/bytealg",
+		"internal/goarch",
+		"internal/goexperiment",
+		"internal/race",
+		"internal/runtime/maps",
+		"internal/runtime/sys",
+		"internal/strconv",
+		"internal/unsafeheader",
+		"iter",
+		"math",
+		"runtime",
+		"strconv",
+		"sync",
+		"unicode",
+		"unicode/utf8",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "slices",
+	"Standard": true,
+	"Imports": [
+		"cmp",
+		"iter",
+		"math/bits",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/fmtsort",
+	"Standard": true,
+	"Imports": [
+		"cmp",
+		"reflect",
+		"slices"
+	]
+}
+{
+	"ImportPath": "internal/oserror",
+	"Standard": true,
+	"Imports": [
+		"errors"
+	]
+}
+{
+	"ImportPath": "path",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/bytealg",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "syscall",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/asan",
+		"internal/bytealg",
+		"internal/byteorder",
+		"internal/goarch",
+		"internal/msan",
+		"internal/oserror",
+		"internal/race",
+		"internal/runtime/syscall/linux",
+		"internal/strconv",
+		"runtime",
+		"slices",
+		"sync",
+		"sync/atomic",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "time",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/bytealg",
+		"internal/stringslite",
+		"math/bits",
+		"runtime",
+		"sync",
+		"syscall",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "io/fs",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/bytealg",
+		"internal/oserror",
+		"io",
+		"path",
+		"slices",
+		"time",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "internal/filepathlite",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/bytealg",
+		"internal/stringslite",
+		"io/fs",
+		"slices"
+	]
+}
+{
+	"ImportPath": "internal/syscall/unix",
+	"Standard": true,
+	"Imports": [
+		"internal/strconv",
+		"runtime",
+		"sync/atomic",
+		"syscall",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/poll",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/strconv",
+		"internal/syscall/unix",
+		"io",
+		"runtime",
+		"sync",
+		"sync/atomic",
+		"syscall",
+		"time",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/syscall/execenv",
+	"Standard": true,
+	"Imports": [
+		"syscall"
+	]
+}
+{
+	"ImportPath": "internal/testlog",
+	"Standard": true,
+	"Imports": [
+		"sync",
+		"sync/atomic",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "os",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/bytealg",
+		"internal/byteorder",
+		"internal/filepathlite",
+		"internal/goarch",
+		"internal/poll",
+		"internal/strconv",
+		"internal/stringslite",
+		"internal/syscall/execenv",
+		"internal/syscall/unix",
+		"internal/testlog",
+		"io",
+		"io/fs",
+		"runtime",
+		"slices",
+		"sync",
+		"sync/atomic",
+		"syscall",
+		"time",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "fmt",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/fmtsort",
+		"internal/stringslite",
+		"io",
+		"math",
+		"os",
+		"reflect",
+		"slices",
+		"strconv",
+		"sync",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "strings",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/abi",
+		"internal/bytealg",
+		"internal/stringslite",
+		"io",
+		"iter",
+		"math/bits",
+		"sync",
+		"unicode",
+		"unicode/utf8",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "go.temporal.io/api/internal/strcase",
+	"Module": {
+		"Path": "go.temporal.io/api",
+		"Version": "v1.64.5-0.20261202033814-ea8b6f743b4e",
+		"Time": "2026-12-02T03:38:14Z",
+		"Dir": "/home/builder/go/pkg/mod/go.temporal.io/api@v1.64.5-0.20261202033814-ea8b6f743b4e",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/go.temporal.io/api/@v/v1.64.5-0.20261202033814-ea8b6f743b4e.mod",
+		"GoVersion": "1.25.4",
+		"Sum": "h1:4VNnpSaY5dlPr+JH5oJA3MxoSc6/OY+NJRE2ZLwD3U0=",
+		"GoModSum": "h1:acM0I9WPuYg8W3Pd9jOZvEgi7mRUttUQ4+e7fowKVnM="
+	},
+	"Imports": [
+		"strings"
+	]
+}
+{
+	"ImportPath": "go/token",
+	"Standard": true,
+	"Imports": [
+		"cmp",
+		"fmt",
+		"iter",
+		"slices",
+		"strconv",
+		"sync",
+		"sync/atomic",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "path/filepath",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/bytealg",
+		"internal/filepathlite",
+		"io/fs",
+		"os",
+		"runtime",
+		"slices",
+		"strings",
+		"syscall",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "sort",
+	"Standard": true,
+	"Imports": [
+		"internal/reflectlite",
+		"math/bits",
+		"slices"
+	]
+}
+{
+	"ImportPath": "go/scanner",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"fmt",
+		"go/token",
+		"io",
+		"path/filepath",
+		"sort",
+		"strconv",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "go/ast",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"cmp",
+		"fmt",
+		"go/scanner",
+		"go/token",
+		"io",
+		"iter",
+		"os",
+		"reflect",
+		"slices",
+		"strconv",
+		"strings",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "go/build/constraint",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"strconv",
+		"strings",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "go/parser",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"errors",
+		"fmt",
+		"go/ast",
+		"go/build/constraint",
+		"go/scanner",
+		"go/token",
+		"io",
+		"io/fs",
+		"os",
+		"path/filepath",
+		"strings"
+	]
+}
+{
+	"ImportPath": "go/doc/comment",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"fmt",
+		"slices",
+		"sort",
+		"strconv",
+		"strings",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "text/tabwriter",
+	"Standard": true,
+	"Imports": [
+		"fmt",
+		"io",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "go/printer",
+	"Standard": true,
+	"Imports": [
+		"fmt",
+		"go/ast",
+		"go/build/constraint",
+		"go/doc/comment",
+		"go/token",
+		"io",
+		"math",
+		"os",
+		"slices",
+		"strconv",
+		"strings",
+		"sync",
+		"text/tabwriter",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "go/format",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"fmt",
+		"go/ast",
+		"go/parser",
+		"go/printer",
+		"go/token",
+		"io",
+		"strings"
+	]
+}
+{
+	"ImportPath": "bufio",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"errors",
+		"io",
+		"strings",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "container/heap",
+	"Standard": true,
+	"Imports": [
+		"sort"
+	]
+}
+{
+	"ImportPath": "internal/bisect",
+	"Standard": true,
+	"Imports": [
+		"runtime",
+		"sync",
+		"sync/atomic"
+	]
+}
+{
+	"ImportPath": "internal/godebug",
+	"Standard": true,
+	"Imports": [
+		"internal/bisect",
+		"internal/godebugs",
+		"sync",
+		"sync/atomic",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "math/rand",
+	"Standard": true,
+	"Imports": [
+		"internal/godebug",
+		"math",
+		"sync",
+		"sync/atomic",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "math/big",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"errors",
+		"fmt",
+		"internal/byteorder",
+		"io",
+		"math",
+		"math/bits",
+		"math/rand",
+		"slices",
+		"strconv",
+		"strings",
+		"sync",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "go/constant",
+	"Standard": true,
+	"Imports": [
+		"fmt",
+		"go/token",
+		"math",
+		"math/big",
+		"math/bits",
+		"strconv",
+		"strings",
+		"sync",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "internal/gover",
+	"Standard": true,
+	"Imports": [
+		"cmp"
+	]
+}
+{
+	"ImportPath": "go/version",
+	"Standard": true,
+	"Imports": [
+		"internal/gover",
+		"strings"
+	]
+}
+{
+	"ImportPath": "hash",
+	"Standard": true,
+	"Imports": [
+		"io"
+	]
+}
+{
+	"ImportPath": "hash/maphash",
+	"Standard": true,
+	"Imports": [
+		"hash",
+		"internal/abi",
+		"internal/runtime/maps",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/goversion",
+	"Standard": true
+}
+{
+	"ImportPath": "internal/types/errors",
+	"Standard": true,
+	"Imports": [
+		"strconv"
+	]
+}
+{
+	"ImportPath": "go/types",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"cmp",
+		"container/heap",
+		"errors",
+		"fmt",
+		"go/ast",
+		"go/constant",
+		"go/parser",
+		"go/token",
+		"go/version",
+		"hash/maphash",
+		"internal/goversion",
+		"internal/types/errors",
+		"io",
+		"iter",
+		"math",
+		"os",
+		"path/filepath",
+		"runtime",
+		"slices",
+		"sort",
+		"strconv",
+		"strings",
+		"sync",
+		"sync/atomic",
+		"unicode",
+		"unicode/utf8",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "encoding/binary",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"io",
+		"math",
+		"reflect",
+		"slices",
+		"sync"
+	]
+}
+{
+	"ImportPath": "hash/fnv",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"hash",
+		"internal/byteorder",
+		"math/bits"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/internal/detrand",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"encoding/binary",
+		"hash/fnv",
+		"os"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/internal/errors",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"errors",
+		"fmt",
+		"google.golang.org/protobuf/internal/detrand"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/encoding/protowire",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"google.golang.org/protobuf/internal/errors",
+		"io",
+		"math",
+		"math/bits"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/internal/pragma",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"sync"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/reflect/protoreflect",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"bytes",
+		"fmt",
+		"google.golang.org/protobuf/encoding/protowire",
+		"google.golang.org/protobuf/internal/pragma",
+		"math",
+		"reflect",
+		"strconv",
+		"strings",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/internal/encoding/messageset",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"google.golang.org/protobuf/encoding/protowire",
+		"google.golang.org/protobuf/internal/errors",
+		"google.golang.org/protobuf/reflect/protoreflect",
+		"math"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/internal/flags",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	}
+}
+{
+	"ImportPath": "google.golang.org/protobuf/internal/strs",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"go/token",
+		"google.golang.org/protobuf/internal/flags",
+		"google.golang.org/protobuf/reflect/protoreflect",
+		"strings",
+		"unicode",
+		"unicode/utf8",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "unicode/utf16",
+	"Standard": true
+}
+{
+	"ImportPath": "google.golang.org/protobuf/internal/encoding/text",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"bytes",
+		"fmt",
+		"google.golang.org/protobuf/internal/detrand",
+		"google.golang.org/protobuf/internal/errors",
+		"google.golang.org/protobuf/internal/flags",
+		"google.golang.org/protobuf/internal/strs",
+		"io",
+		"math",
+		"math/bits",
+		"strconv",
+		"strings",
+		"unicode",
+		"unicode/utf16",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/internal/genid",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"google.golang.org/protobuf/reflect/protoreflect"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/internal/order",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"google.golang.org/protobuf/reflect/protoreflect",
+		"sort",
+		"sync"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/internal/set",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"math/bits"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/reflect/protoregistry",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"fmt",
+		"google.golang.org/protobuf/internal/encoding/messageset",
+		"google.golang.org/protobuf/internal/errors",
+		"google.golang.org/protobuf/internal/flags",
+		"google.golang.org/protobuf/reflect/protoreflect",
+		"os",
+		"strings",
+		"sync"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/runtime/protoiface",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"google.golang.org/protobuf/internal/pragma",
+		"google.golang.org/protobuf/reflect/protoreflect"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/proto",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"errors",
+		"fmt",
+		"google.golang.org/protobuf/encoding/protowire",
+		"google.golang.org/protobuf/internal/encoding/messageset",
+		"google.golang.org/protobuf/internal/errors",
+		"google.golang.org/protobuf/internal/flags",
+		"google.golang.org/protobuf/internal/genid",
+		"google.golang.org/protobuf/internal/order",
+		"google.golang.org/protobuf/internal/pragma",
+		"google.golang.org/protobuf/internal/strs",
+		"google.golang.org/protobuf/reflect/protoreflect",
+		"google.golang.org/protobuf/reflect/protoregistry",
+		"google.golang.org/protobuf/runtime/protoiface",
+		"math",
+		"reflect",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/encoding/prototext",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"fmt",
+		"google.golang.org/protobuf/encoding/protowire",
+		"google.golang.org/protobuf/internal/encoding/messageset",
+		"google.golang.org/protobuf/internal/encoding/text",
+		"google.golang.org/protobuf/internal/errors",
+		"google.golang.org/protobuf/internal/flags",
+		"google.golang.org/protobuf/internal/genid",
+		"google.golang.org/protobuf/internal/order",
+		"google.golang.org/protobuf/internal/pragma",
+		"google.golang.org/protobuf/internal/set",
+		"google.golang.org/protobuf/internal/strs",
+		"google.golang.org/protobuf/proto",
+		"google.golang.org/protobuf/reflect/protoreflect",
+		"google.golang.org/protobuf/reflect/protoregistry",
+		"strconv",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "embed",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/bytealg",
+		"internal/stringslite",
+		"io",
+		"io/fs",
+		"time"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/internal/editiondefaults",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"embed"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/internal/descfmt",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"fmt",
+		"google.golang.org/protobuf/internal/detrand",
+		"google.golang.org/protobuf/internal/pragma",
+		"google.golang.org/protobuf/reflect/protoreflect",
+		"io",
+		"reflect",
+		"strconv",
+		"strings"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/internal/descopts",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"google.golang.org/protobuf/reflect/protoreflect"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/internal/encoding/defval",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"fmt",
+		"google.golang.org/protobuf/internal/encoding/text",
+		"google.golang.org/protobuf/internal/errors",
+		"google.golang.org/protobuf/reflect/protoreflect",
+		"math",
+		"strconv"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/internal/filedesc",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"bytes",
+		"fmt",
+		"google.golang.org/protobuf/encoding/protowire",
+		"google.golang.org/protobuf/internal/descfmt",
+		"google.golang.org/protobuf/internal/descopts",
+		"google.golang.org/protobuf/internal/editiondefaults",
+		"google.golang.org/protobuf/internal/encoding/defval",
+		"google.golang.org/protobuf/internal/encoding/messageset",
+		"google.golang.org/protobuf/internal/errors",
+		"google.golang.org/protobuf/internal/genid",
+		"google.golang.org/protobuf/internal/pragma",
+		"google.golang.org/protobuf/internal/strs",
+		"google.golang.org/protobuf/proto",
+		"google.golang.org/protobuf/reflect/protoreflect",
+		"google.golang.org/protobuf/reflect/protoregistry",
+		"math",
+		"reflect",
+		"sort",
+		"strings",
+		"sync",
+		"sync/atomic"
+	]
+}
+{
+	"ImportPath": "compress/flate",
+	"Standard": true,
+	"Imports": [
+		"bufio",
+		"errors",
+		"fmt",
+		"io",
+		"math",
+		"math/bits",
+		"slices",
+		"strconv",
+		"sync"
+	]
+}
+{
+	"ImportPath": "hash/crc32",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"hash",
+		"internal/byteorder",
+		"internal/cpu",
+		"sync",
+		"sync/atomic"
+	]
+}
+{
+	"ImportPath": "compress/gzip",
+	"Standard": true,
+	"Imports": [
+		"bufio",
+		"compress/flate",
+		"encoding/binary",
+		"errors",
+		"fmt",
+		"hash/crc32",
+		"io",
+		"time"
+	]
+}
+{
+	"ImportPath": "encoding",
+	"Standard": true
+}
+{
+	"ImportPath": "encoding/json/internal",
+	"Standard": true,
+	"Imports": [
+		"errors"
+	]
+}
+{
+	"ImportPath": "encoding/json/internal/jsonflags",
+	"Standard": true,
+	"Imports": [
+		"encoding/json/internal"
+	]
+}
+{
+	"ImportPath": "encoding/json/internal/jsonopts",
+	"Standard": true,
+	"Imports": [
+		"encoding/json/internal",
+		"encoding/json/internal/jsonflags"
+	]
+}
+{
+	"ImportPath": "encoding/json/internal/jsonwire",
+	"Standard": true,
+	"Imports": [
+		"cmp",
+		"encoding/json/internal/jsonflags",
+		"errors",
+		"io",
+		"math",
+		"slices",
+		"strconv",
+		"strings",
+		"unicode",
+		"unicode/utf16",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "encoding/json/jsontext",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"encoding/json/internal",
+		"encoding/json/internal/jsonflags",
+		"encoding/json/internal/jsonopts",
+		"encoding/json/internal/jsonwire",
+		"errors",
+		"io",
+		"iter",
+		"math",
+		"math/bits",
+		"slices",
+		"strconv",
+		"strings",
+		"sync",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "encoding/base32",
+	"Standard": true,
+	"Imports": [
+		"io",
+		"slices",
+		"strconv"
+	]
+}
+{
+	"ImportPath": "encoding/base64",
+	"Standard": true,
+	"Imports": [
+		"internal/byteorder",
+		"io",
+		"slices",
+		"strconv"
+	]
+}
+{
+	"ImportPath": "encoding/hex",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"fmt",
+		"io",
+		"slices",
+		"strings"
+	]
+}
+{
+	"ImportPath": "encoding/json/v2",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"cmp",
+		"encoding",
+		"encoding/base32",
+		"encoding/base64",
+		"encoding/binary",
+		"encoding/hex",
+		"encoding/json/internal",
+		"encoding/json/internal/jsonflags",
+		"encoding/json/internal/jsonopts",
+		"encoding/json/internal/jsonwire",
+		"encoding/json/jsontext",
+		"errors",
+		"fmt",
+		"io",
+		"math",
+		"math/bits",
+		"reflect",
+		"slices",
+		"strconv",
+		"strings",
+		"sync",
+		"time",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "encoding/json",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"cmp",
+		"encoding",
+		"encoding/json/internal",
+		"encoding/json/internal/jsonflags",
+		"encoding/json/internal/jsonopts",
+		"encoding/json/internal/jsonwire",
+		"encoding/json/jsontext",
+		"encoding/json/v2",
+		"errors",
+		"fmt",
+		"io",
+		"reflect",
+		"strconv",
+		"strings"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/internal/encoding/tag",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"google.golang.org/protobuf/internal/encoding/defval",
+		"google.golang.org/protobuf/internal/filedesc",
+		"google.golang.org/protobuf/internal/strs",
+		"google.golang.org/protobuf/reflect/protoreflect",
+		"reflect",
+		"strconv",
+		"strings"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/internal/protolazy",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"errors",
+		"fmt",
+		"google.golang.org/protobuf/encoding/protowire",
+		"google.golang.org/protobuf/runtime/protoiface",
+		"io",
+		"sort",
+		"sync/atomic",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/internal/impl",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"bytes",
+		"compress/gzip",
+		"encoding/binary",
+		"encoding/json",
+		"fmt",
+		"google.golang.org/protobuf/encoding/prototext",
+		"google.golang.org/protobuf/encoding/protowire",
+		"google.golang.org/protobuf/internal/descopts",
+		"google.golang.org/protobuf/internal/detrand",
+		"google.golang.org/protobuf/internal/encoding/messageset",
+		"google.golang.org/protobuf/internal/encoding/tag",
+		"google.golang.org/protobuf/internal/errors",
+		"google.golang.org/protobuf/internal/filedesc",
+		"google.golang.org/protobuf/internal/flags",
+		"google.golang.org/protobuf/internal/genid",
+		"google.golang.org/protobuf/internal/order",
+		"google.golang.org/protobuf/internal/pragma",
+		"google.golang.org/protobuf/internal/protolazy",
+		"google.golang.org/protobuf/internal/strs",
+		"google.golang.org/protobuf/proto",
+		"google.golang.org/protobuf/reflect/protoreflect",
+		"google.golang.org/protobuf/reflect/protoregistry",
+		"google.golang.org/protobuf/runtime/protoiface",
+		"hash/crc32",
+		"io",
+		"math",
+		"math/bits",
+		"os",
+		"reflect",
+		"sort",
+		"strconv",
+		"strings",
+		"sync",
+		"sync/atomic",
+		"unicode/utf8",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/internal/filetype",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"google.golang.org/protobuf/internal/descopts",
+		"google.golang.org/protobuf/internal/filedesc",
+		"google.golang.org/protobuf/internal/impl",
+		"google.golang.org/protobuf/reflect/protoreflect",
+		"google.golang.org/protobuf/reflect/protoregistry",
+		"reflect"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/internal/version",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"fmt",
+		"strings"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/runtime/protoimpl",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"google.golang.org/protobuf/internal/filedesc",
+		"google.golang.org/protobuf/internal/filetype",
+		"google.golang.org/protobuf/internal/impl",
+		"google.golang.org/protobuf/internal/protolazy",
+		"google.golang.org/protobuf/internal/version"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/types/descriptorpb",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"google.golang.org/protobuf/reflect/protoreflect",
+		"google.golang.org/protobuf/runtime/protoimpl",
+		"reflect",
+		"sync",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/internal/editionssupport",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"google.golang.org/protobuf/types/descriptorpb"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/types/gofeaturespb",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"google.golang.org/protobuf/reflect/protoreflect",
+		"google.golang.org/protobuf/runtime/protoimpl",
+		"google.golang.org/protobuf/types/descriptorpb",
+		"reflect",
+		"sync",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/reflect/protodesc",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"fmt",
+		"google.golang.org/protobuf/encoding/protowire",
+		"google.golang.org/protobuf/internal/editiondefaults",
+		"google.golang.org/protobuf/internal/editionssupport",
+		"google.golang.org/protobuf/internal/encoding/defval",
+		"google.golang.org/protobuf/internal/errors",
+		"google.golang.org/protobuf/internal/filedesc",
+		"google.golang.org/protobuf/internal/flags",
+		"google.golang.org/protobuf/internal/genid",
+		"google.golang.org/protobuf/internal/pragma",
+		"google.golang.org/protobuf/internal/strs",
+		"google.golang.org/protobuf/proto",
+		"google.golang.org/protobuf/reflect/protoreflect",
+		"google.golang.org/protobuf/reflect/protoregistry",
+		"google.golang.org/protobuf/types/descriptorpb",
+		"google.golang.org/protobuf/types/gofeaturespb",
+		"os",
+		"strings",
+		"sync",
+		"unicode"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/types/dynamicpb",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"fmt",
+		"google.golang.org/protobuf/internal/errors",
+		"google.golang.org/protobuf/reflect/protoreflect",
+		"google.golang.org/protobuf/reflect/protoregistry",
+		"google.golang.org/protobuf/runtime/protoiface",
+		"google.golang.org/protobuf/runtime/protoimpl",
+		"math",
+		"strings",
+		"sync",
+		"sync/atomic"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/types/pluginpb",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"google.golang.org/protobuf/reflect/protoreflect",
+		"google.golang.org/protobuf/runtime/protoimpl",
+		"google.golang.org/protobuf/types/descriptorpb",
+		"reflect",
+		"sync",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "google.golang.org/protobuf/compiler/protogen",
+	"Module": {
+		"Path": "google.golang.org/protobuf",
+		"Version": "v1.36.12",
+		"Time": "2026-08-10T13:29:45Z",
+		"Dir": "/home/builder/go/pkg/mod/google.golang.org/protobuf@v1.36.12",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/google.golang.org/protobuf/@v/v1.36.12.mod",
+		"GoVersion": "1.23",
+		"Sum": "h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=",
+		"GoModSum": "h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco="
+	},
+	"Imports": [
+		"bufio",
+		"bytes",
+		"fmt",
+		"go/ast",
+		"go/parser",
+		"go/printer",
+		"go/token",
+		"go/types",
+		"google.golang.org/protobuf/encoding/prototext",
+		"google.golang.org/protobuf/internal/editiondefaults",
+		"google.golang.org/protobuf/internal/filedesc",
+		"google.golang.org/protobuf/internal/genid",
+		"google.golang.org/protobuf/internal/strs",
+		"google.golang.org/protobuf/proto",
+		"google.golang.org/protobuf/reflect/protodesc",
+		"google.golang.org/protobuf/reflect/protoreflect",
+		"google.golang.org/protobuf/reflect/protoregistry",
+		"google.golang.org/protobuf/types/descriptorpb",
+		"google.golang.org/protobuf/types/dynamicpb",
+		"google.golang.org/protobuf/types/gofeaturespb",
+		"google.golang.org/protobuf/types/pluginpb",
+		"io",
+		"os",
+		"path",
+		"path/filepath",
+		"sort",
+		"strconv",
+		"strings"
+	]
+}
+{
+	"ImportPath": "maps",
+	"Standard": true,
+	"Imports": [
+		"iter",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "weak",
+	"Standard": true,
+	"Imports": [
+		"internal/abi",
+		"runtime",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "unique",
+	"Standard": true,
+	"Imports": [
+		"internal/abi",
+		"internal/goarch",
+		"internal/stringslite",
+		"internal/sync",
+		"runtime",
+		"sync",
+		"sync/atomic",
+		"unsafe",
+		"weak"
+	]
+}
+{
+	"ImportPath": "net/netip",
+	"Standard": true,
+	"Imports": [
+		"cmp",
+		"errors",
+		"internal/bytealg",
+		"internal/byteorder",
+		"math",
+		"math/bits",
+		"strconv",
+		"unique"
+	]
+}
+{
+	"ImportPath": "net/url",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"errors",
+		"fmt",
+		"internal/godebug",
+		"net/netip",
+		"path",
+		"slices",
+		"strconv",
+		"strings",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "text/template/parse",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"fmt",
+		"runtime",
+		"strconv",
+		"strings",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "text/template",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"fmt",
+		"internal/fmtsort",
+		"io",
+		"io/fs",
+		"maps",
+		"net/url",
+		"os",
+		"path",
+		"path/filepath",
+		"reflect",
+		"runtime",
+		"strings",
+		"sync",
+		"text/template/parse",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "go.temporal.io/api/cmd/protoc-gen-go-helpers",
+	"Module": {
+		"Path": "go.temporal.io/api",
+		"Version": "v1.64.5-0.20261202033814-ea8b6f743b4e",
+		"Time": "2026-12-02T03:38:14Z",
+		"Dir": "/home/builder/go/pkg/mod/go.temporal.io/api@v1.64.5-0.20261202033814-ea8b6f743b4e",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/go.temporal.io/api/@v/v1.64.5-0.20261202033814-ea8b6f743b4e.mod",
+		"GoVersion": "1.25.4",
+		"Sum": "h1:4VNnpSaY5dlPr+JH5oJA3MxoSc6/OY+NJRE2ZLwD3U0=",
+		"GoModSum": "h1:acM0I9WPuYg8W3Pd9jOZvEgi7mRUttUQ4+e7fowKVnM="
+	},
+	"Imports": [
+		"bytes",
+		"fmt",
+		"go.temporal.io/api/internal/strcase",
+		"go/format",
+		"google.golang.org/protobuf/compiler/protogen",
+		"io",
+		"strings",
+		"text/template"
+	]
+}
+{
+	"ImportPath": "context",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/reflectlite",
+		"sync",
+		"sync/atomic",
+		"time"
+	]
+}
+{
+	"ImportPath": "flag",
+	"Standard": true,
+	"Imports": [
+		"encoding",
+		"errors",
+		"fmt",
+		"io",
+		"os",
+		"reflect",
+		"runtime",
+		"slices",
+		"strconv",
+		"strings",
+		"time"
+	]
+}
+{
+	"ImportPath": "os/exec",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"context",
+		"errors",
+		"internal/godebug",
+		"internal/syscall/execenv",
+		"internal/syscall/unix",
+		"io",
+		"io/fs",
+		"os",
+		"path/filepath",
+		"runtime",
+		"strconv",
+		"strings",
+		"sync/atomic",
+		"syscall",
+		"time"
+	]
+}
+{
+	"ImportPath": "os/signal",
+	"Standard": true,
+	"Imports": [
+		"context",
+		"os",
+		"slices",
+		"sync",
+		"syscall"
+	]
+}
+{
+	"ImportPath": "regexp/syntax",
+	"Standard": true,
+	"Imports": [
+		"slices",
+		"sort",
+		"strconv",
+		"strings",
+		"sync",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "regexp",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"io",
+		"iter",
+		"regexp/syntax",
+		"slices",
+		"strconv",
+		"strings",
+		"sync",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "go.temporal.io/api/cmd/protogen",
+	"Module": {
+		"Path": "go.temporal.io/api",
+		"Version": "v1.64.5-0.20261202033814-ea8b6f743b4e",
+		"Time": "2026-12-02T03:38:14Z",
+		"Dir": "/home/builder/go/pkg/mod/go.temporal.io/api@v1.64.5-0.20261202033814-ea8b6f743b4e",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/go.temporal.io/api/@v/v1.64.5-0.20261202033814-ea8b6f743b4e.mod",
+		"GoVersion": "1.25.4",
+		"Sum": "h1:4VNnpSaY5dlPr+JH5oJA3MxoSc6/OY+NJRE2ZLwD3U0=",
+		"GoModSum": "h1:acM0I9WPuYg8W3Pd9jOZvEgi7mRUttUQ4+e7fowKVnM="
+	},
+	"Imports": [
+		"bytes",
+		"context",
+		"errors",
+		"flag",
+		"fmt",
+		"go.temporal.io/api/internal/strcase",
+		"go/ast",
+		"go/format",
+		"go/parser",
+		"go/token",
+		"io/fs",
+		"os",
+		"os/exec",
+		"os/signal",
+		"path/filepath",
+		"regexp",
+		"slices",
+		"strings"
+	]
+}
+{
+	"ImportPath": "go.temporal.io/server/api/routing/v1",
+	"Module": {
+		"Path": "go.temporal.io/server",
+		"Main": true,
+		"Dir": "/tmp/real/temporal",
+		"GoMod": "/tmp/real/temporal/go.mod",
+		"GoVersion": "1.27.4"
+	},
+	"Imports": [
+		"google.golang.org/protobuf/proto",
+		"google.golang.org/protobuf/reflect/protoreflect",
+		"google.golang.org/protobuf/runtime/protoimpl",
+		"google.golang.org/protobuf/types/descriptorpb",
+		"reflect",
+		"sync",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "golang.org/x/text/internal/tag",
+	"Module": {
+		"Path": "golang.org/x/text",
+		"Version": "v0.43.0",
+		"Time": "2026-10-09T15:18:32Z",
+		"Dir": "/home/builder/go/pkg/mod/golang.org/x/text@v0.43.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/golang.org/x/text/@v/v0.43.0.mod",
+		"GoVersion": "1.26.0",
+		"Sum": "h1:1QivrlhwAsnMOcqgOdl9my7s9OyZl8O5/UGUTJVXoWc=",
+		"GoModSum": "h1:hbSIYA/amXcRXTFSZqh8tWHEoqRvvbKPJ2uz/KU+a+s="
+	},
+	"Imports": [
+		"sort"
+	]
+}
+{
+	"ImportPath": "golang.org/x/text/internal/language",
+	"Module": {
+		"Path": "golang.org/x/text",
+		"Version": "v0.43.0",
+		"Time": "2026-10-09T15:18:32Z",
+		"Dir": "/home/builder/go/pkg/mod/golang.org/x/text@v0.43.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/golang.org/x/text/@v/v0.43.0.mod",
+		"GoVersion": "1.26.0",
+		"Sum": "h1:1QivrlhwAsnMOcqgOdl9my7s9OyZl8O5/UGUTJVXoWc=",
+		"GoModSum": "h1:hbSIYA/amXcRXTFSZqh8tWHEoqRvvbKPJ2uz/KU+a+s="
+	},
+	"Imports": [
+		"bytes",
+		"errors",
+		"fmt",
+		"golang.org/x/text/internal/tag",
+		"sort",
+		"strconv",
+		"strings"
+	]
+}
+{
+	"ImportPath": "golang.org/x/text/internal/language/compact",
+	"Module": {
+		"Path": "golang.org/x/text",
+		"Version": "v0.43.0",
+		"Time": "2026-10-09T15:18:32Z",
+		"Dir": "/home/builder/go/pkg/mod/golang.org/x/text@v0.43.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/golang.org/x/text/@v/v0.43.0.mod",
+		"GoVersion": "1.26.0",
+		"Sum": "h1:1QivrlhwAsnMOcqgOdl9my7s9OyZl8O5/UGUTJVXoWc=",
+		"GoModSum": "h1:hbSIYA/amXcRXTFSZqh8tWHEoqRvvbKPJ2uz/KU+a+s="
+	},
+	"Imports": [
+		"golang.org/x/text/internal/language",
+		"sort",
+		"strings"
+	]
+}
+{
+	"ImportPath": "golang.org/x/text/language",
+	"Module": {
+		"Path": "golang.org/x/text",
+		"Version": "v0.43.0",
+		"Time": "2026-10-09T15:18:32Z",
+		"Dir": "/home/builder/go/pkg/mod/golang.org/x/text@v0.43.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/golang.org/x/text/@v/v0.43.0.mod",
+		"GoVersion": "1.26.0",
+		"Sum": "h1:1QivrlhwAsnMOcqgOdl9my7s9OyZl8O5/UGUTJVXoWc=",
+		"GoModSum": "h1:hbSIYA/amXcRXTFSZqh8tWHEoqRvvbKPJ2uz/KU+a+s="
+	},
+	"Imports": [
+		"errors",
+		"fmt",
+		"golang.org/x/text/internal/language",
+		"golang.org/x/text/internal/language/compact",
+		"sort",
+		"strconv",
+		"strings"
+	]
+}
+{
+	"ImportPath": "golang.org/x/text/internal",
+	"Module": {
+		"Path": "golang.org/x/text",
+		"Version": "v0.43.0",
+		"Time": "2026-10-09T15:18:32Z",
+		"Dir": "/home/builder/go/pkg/mod/golang.org/x/text@v0.43.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/golang.org/x/text/@v/v0.43.0.mod",
+		"GoVersion": "1.26.0",
+		"Sum": "h1:1QivrlhwAsnMOcqgOdl9my7s9OyZl8O5/UGUTJVXoWc=",
+		"GoModSum": "h1:hbSIYA/amXcRXTFSZqh8tWHEoqRvvbKPJ2uz/KU+a+s="
+	},
+	"Imports": [
+		"golang.org/x/text/language",
+		"sort"
+	]
+}
+{
+	"ImportPath": "golang.org/x/text/transform",
+	"Module": {
+		"Path": "golang.org/x/text",
+		"Version": "v0.43.0",
+		"Time": "2026-10-09T15:18:32Z",
+		"Dir": "/home/builder/go/pkg/mod/golang.org/x/text@v0.43.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/golang.org/x/text/@v/v0.43.0.mod",
+		"GoVersion": "1.26.0",
+		"Sum": "h1:1QivrlhwAsnMOcqgOdl9my7s9OyZl8O5/UGUTJVXoWc=",
+		"GoModSum": "h1:hbSIYA/amXcRXTFSZqh8tWHEoqRvvbKPJ2uz/KU+a+s="
+	},
+	"Imports": [
+		"bytes",
+		"errors",
+		"io",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "golang.org/x/text/unicode/norm",
+	"Module": {
+		"Path": "golang.org/x/text",
+		"Version": "v0.43.0",
+		"Time": "2026-10-09T15:18:32Z",
+		"Dir": "/home/builder/go/pkg/mod/golang.org/x/text@v0.43.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/golang.org/x/text/@v/v0.43.0.mod",
+		"GoVersion": "1.26.0",
+		"Sum": "h1:1QivrlhwAsnMOcqgOdl9my7s9OyZl8O5/UGUTJVXoWc=",
+		"GoModSum": "h1:hbSIYA/amXcRXTFSZqh8tWHEoqRvvbKPJ2uz/KU+a+s="
+	},
+	"Imports": [
+		"encoding/binary",
+		"fmt",
+		"golang.org/x/text/transform",
+		"io",
+		"sync",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "golang.org/x/text/cases",
+	"Module": {
+		"Path": "golang.org/x/text",
+		"Version": "v0.43.0",
+		"Time": "2026-10-09T15:18:32Z",
+		"Dir": "/home/builder/go/pkg/mod/golang.org/x/text@v0.43.0",
+		"GoMod": "/home/builder/go/pkg/mod/cache/download/golang.org/x/text/@v/v0.43.0.mod",
+		"GoVersion": "1.26.0",
+		"Sum": "h1:1QivrlhwAsnMOcqgOdl9my7s9OyZl8O5/UGUTJVXoWc=",
+		"GoModSum": "h1:hbSIYA/amXcRXTFSZqh8tWHEoqRvvbKPJ2uz/KU+a+s="
+	},
+	"Imports": [
+		"golang.org/x/text/internal",
+		"golang.org/x/text/language",
+		"golang.org/x/text/transform",
+		"golang.org/x/text/unicode/norm",
+		"strings",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "log/internal",
+	"Standard": true
+}
+{
+	"ImportPath": "log",
+	"Standard": true,
+	"Imports": [
+		"fmt",
+		"io",
+		"log/internal",
+		"os",
+		"runtime",
+		"sync",
+		"sync/atomic",
+		"time"
+	]
+}
+{
+	"ImportPath": "go.temporal.io/server/cmd/tools/codegen",
+	"Module": {
+		"Path": "go.temporal.io/server",
+		"Main": true,
+		"Dir": "/tmp/real/temporal",
+		"GoMod": "/tmp/real/temporal/go.mod",
+		"GoVersion": "1.27.4"
+	},
+	"Imports": [
+		"go/parser",
+		"go/token",
+		"golang.org/x/text/cases",
+		"golang.org/x/text/language",
+		"io",
+		"log",
+		"os",
+		"path/filepath",
+		"strings",
+		"text/template"
+	]
+}
+{
+	"ImportPath": "go.temporal.io/server/cmd/tools/protoc-gen-go-chasm",
+	"Module": {
+		"Path": "go.temporal.io/server",
+		"Main": true,
+		"Dir": "/tmp/real/temporal",
+		"GoMod": "/tmp/real/temporal/go.mod",
+		"GoVersion": "1.27.4"
+	},
+	"Imports": [
+		"errors",
+		"fmt",
+		"go.temporal.io/server/api/routing/v1",
+		"go.temporal.io/server/cmd/tools/codegen",
+		"google.golang.org/protobuf/compiler/protogen",
+		"google.golang.org/protobuf/proto",
+		"google.golang.org/protobuf/types/descriptorpb",
+		"google.golang.org/protobuf/types/pluginpb",
+		"io",
+		"slices",
+		"strings"
+	]
+}

@@ -1,0 +1,15 @@
+{
+	"tool": "tooldrag 0.1.0",
+	"module": "github.com/ory/hydra/v2",
+	"files": {
+		"build.json": "6b05685aca0bf7923ca2ca8e04a258b362e3f0b4d4186be32d866bc7097ba759",
+		"edit.json": "ba73ecee1f652c6da326eb98d197bf4a5f8f63ec68a3cbe04463c07568872b84",
+		"go.mod.txt": "ff3f80dc2fc7f720dd7505b9941f73368e828c4955d1534d5d2d66b66e3a368f",
+		"graph.txt": "be3c8a05c762ca46a4b7af95f4abac872345dbdab6f60ba1a0a873eff8be307b",
+		"imports.json": "6bb4879cdb4e633c1722ee63edf5a31acff31565d313bbc580a09da2f9a5aaee",
+		"list.json": "7c9c00e1e5601c4994a5c26ee2872c0cc18f3ac1c92ced60606f3a4bbc395bb1",
+		"roots.json": "ad6575484dc9f039d5fe164fcbb4840deff0ffc4b41a94ab013a7a27f710964e",
+		"test.json": "13a26ed98b09ddeb874988ba8e8dbdb0739156df6676336296fde3e4f0dcdfcf",
+		"tools.json": "b4b173f53b0e4a35b94c3f6580868e03ae20fc266cd268c82c791be8c325451c"
+	}
+}

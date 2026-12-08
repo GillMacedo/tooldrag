@@ -1,0 +1,15 @@
+{
+	"tool": "tooldrag 0.1.0",
+	"module": "go.temporal.io/server",
+	"files": {
+		"build.json": "428ab881b59f238f18b44f9cb8fc47ab10dbb672fb8df61671f761af5268378d",
+		"edit.json": "10c68eccadff7c219f283c0dbdfc1507118e70882403b98aba6f20f48fa01a9f",
+		"go.mod.txt": "b6862c73939c80d3deffda904013a516e193d70f2b75bcc07ac9c51379d87cb1",
+		"graph.txt": "3a5e54fa181e9f58c6a59293d42e10275fed073eab4a86a3c45e610c4f8a8fad",
+		"imports.json": "7395b8e74a30220a44b1775abf2b4188546a59b91765cace82cef41a6bf7c911",
+		"list.json": "5f01ecbf7fb622518b876161c63852c62beb73877f61737f2b3c30345bf746c3",
+		"roots.json": "b04ae7419d4d7ad62644b8f8c48f5f67a2b9f55aff6831ac4520e6269e145fd5",
+		"test.json": "82748915dd483ed8170c49c4d17fa8f90748ba47b92ecbf8dd7d495c68fc74cb",
+		"tools.json": "d8e37d9d1b58c80e31bb393b0ee21bc8e62151bb873d08a42b8089d51822ddf2"
+	}
+}

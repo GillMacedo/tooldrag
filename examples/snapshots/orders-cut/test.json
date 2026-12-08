@@ -1,0 +1,1610 @@
+{
+	"ImportPath": "example.com/clock",
+	"Module": {
+		"Path": "example.com/clock",
+		"Version": "v1.0.0",
+		"Time": "2026-01-01T00:00:00Z",
+		"Dir": "/tmp/exmodcache2/example.com/clock@v1.0.0",
+		"GoMod": "/tmp/exmodcache2/cache/download/example.com/clock/@v/v1.0.0.mod",
+		"GoVersion": "1.21",
+		"Sum": "h1:sT3g8lAQOsOREOST9AyTXqdgFwqTp5rT+PlyNI019eg=",
+		"GoModSum": "h1:giodeOPpKOEc3nLLw8P1w9g4RbmgcXzpY2tpkFo4BLI="
+	}
+}
+{
+	"ImportPath": "internal/goarch",
+	"Standard": true
+}
+{
+	"ImportPath": "unsafe",
+	"Standard": true
+}
+{
+	"ImportPath": "internal/abi",
+	"Standard": true,
+	"Imports": [
+		"internal/goarch",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/unsafeheader",
+	"Standard": true,
+	"Imports": [
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/cpu",
+	"Standard": true,
+	"Imports": [
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/bytealg",
+	"Standard": true,
+	"Imports": [
+		"internal/cpu",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/byteorder",
+	"Standard": true
+}
+{
+	"ImportPath": "internal/chacha8rand",
+	"Standard": true,
+	"Imports": [
+		"internal/byteorder",
+		"internal/cpu",
+		"internal/goarch",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/coverage/rtcov",
+	"Standard": true,
+	"Imports": [
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/godebugs",
+	"Standard": true
+}
+{
+	"ImportPath": "internal/goexperiment",
+	"Standard": true
+}
+{
+	"ImportPath": "internal/goos",
+	"Standard": true
+}
+{
+	"ImportPath": "internal/profilerecord",
+	"Standard": true
+}
+{
+	"ImportPath": "internal/runtime/atomic",
+	"Standard": true,
+	"Imports": [
+		"internal/cpu",
+		"internal/goarch",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/runtime/syscall/linux",
+	"Standard": true,
+	"Imports": [
+		"internal/goarch",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "math/bits",
+	"Standard": true,
+	"Imports": [
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/strconv",
+	"Standard": true,
+	"Imports": [
+		"math/bits",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/runtime/cgroup",
+	"Standard": true,
+	"Imports": [
+		"internal/bytealg",
+		"internal/runtime/syscall/linux",
+		"internal/strconv",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/runtime/exithook",
+	"Standard": true,
+	"Imports": [
+		"internal/runtime/atomic",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/runtime/gc",
+	"Standard": true,
+	"Imports": [
+		"internal/goarch"
+	]
+}
+{
+	"ImportPath": "internal/runtime/sys",
+	"Standard": true,
+	"Imports": [
+		"internal/cpu",
+		"internal/goarch",
+		"internal/goos",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/runtime/gc/scan",
+	"Standard": true,
+	"Imports": [
+		"internal/goarch",
+		"internal/runtime/gc",
+		"internal/runtime/sys",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/asan",
+	"Standard": true,
+	"Imports": [
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/msan",
+	"Standard": true,
+	"Imports": [
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/race",
+	"Standard": true,
+	"Imports": [
+		"internal/abi",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/runtime/math",
+	"Standard": true,
+	"Imports": [
+		"internal/goarch"
+	]
+}
+{
+	"ImportPath": "internal/runtime/maps",
+	"Standard": true,
+	"Imports": [
+		"internal/abi",
+		"internal/asan",
+		"internal/byteorder",
+		"internal/cpu",
+		"internal/goarch",
+		"internal/goexperiment",
+		"internal/msan",
+		"internal/race",
+		"internal/runtime/math",
+		"internal/runtime/sys",
+		"math/bits",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/runtime/pprof/label",
+	"Standard": true
+}
+{
+	"ImportPath": "internal/stringslite",
+	"Standard": true,
+	"Imports": [
+		"internal/bytealg",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/trace/tracev2",
+	"Standard": true
+}
+{
+	"ImportPath": "runtime",
+	"Standard": true,
+	"Imports": [
+		"internal/abi",
+		"internal/bytealg",
+		"internal/byteorder",
+		"internal/chacha8rand",
+		"internal/coverage/rtcov",
+		"internal/cpu",
+		"internal/goarch",
+		"internal/godebugs",
+		"internal/goexperiment",
+		"internal/goos",
+		"internal/profilerecord",
+		"internal/runtime/atomic",
+		"internal/runtime/cgroup",
+		"internal/runtime/exithook",
+		"internal/runtime/gc",
+		"internal/runtime/gc/scan",
+		"internal/runtime/maps",
+		"internal/runtime/math",
+		"internal/runtime/pprof/label",
+		"internal/runtime/sys",
+		"internal/runtime/syscall/linux",
+		"internal/strconv",
+		"internal/stringslite",
+		"internal/trace/tracev2",
+		"math/bits",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/reflectlite",
+	"Standard": true,
+	"Imports": [
+		"internal/abi",
+		"internal/goarch",
+		"internal/unsafeheader",
+		"runtime",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "errors",
+	"Standard": true,
+	"Imports": [
+		"internal/reflectlite",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "example.com/retry",
+	"Module": {
+		"Path": "example.com/retry",
+		"Version": "v1.4.0",
+		"Time": "2026-01-01T00:00:00Z",
+		"Dir": "/tmp/exmodcache2/example.com/retry@v1.4.0",
+		"GoMod": "/tmp/exmodcache2/cache/download/example.com/retry/@v/v1.4.0.mod",
+		"GoVersion": "1.21",
+		"Sum": "h1:xOE5kSizsJprA29V4Vo/WyJU0fpNWAVhzPXjO1tWjxo=",
+		"GoModSum": "h1:l2OtJRGSMbfFI4upuyw5wYBd89sQGFUtrAj+b56KSd0="
+	}
+}
+{
+	"ImportPath": "example.com/payclient",
+	"Module": {
+		"Path": "example.com/payclient",
+		"Version": "v1.0.0",
+		"Time": "2026-01-01T00:00:00Z",
+		"Dir": "/tmp/exmodcache2/example.com/payclient@v1.0.0",
+		"GoMod": "/tmp/exmodcache2/cache/download/example.com/payclient/@v/v1.0.0.mod",
+		"GoVersion": "1.21",
+		"Sum": "h1:TMGs9aq35f6/ixw+ZXqLLFGW2isxFglICc5gNZwBdqA=",
+		"GoModSum": "h1:rzZSFU6JpWPxpbmKtYOaRJpVK5vjrhOLp884LC3a/GI="
+	},
+	"Imports": [
+		"errors",
+		"example.com/retry"
+	]
+}
+{
+	"ImportPath": "cmp",
+	"Standard": true
+}
+{
+	"ImportPath": "iter",
+	"Standard": true,
+	"Imports": [
+		"internal/race",
+		"runtime",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "math",
+	"Standard": true,
+	"Imports": [
+		"math/bits",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "unicode/utf8",
+	"Standard": true
+}
+{
+	"ImportPath": "strconv",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/bytealg",
+		"internal/strconv",
+		"internal/stringslite",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "sync/atomic",
+	"Standard": true,
+	"Imports": [
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/sync",
+	"Standard": true,
+	"Imports": [
+		"internal/abi",
+		"internal/goarch",
+		"internal/race",
+		"sync/atomic",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/synctest",
+	"Standard": true,
+	"Imports": [
+		"internal/abi",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "sync",
+	"Standard": true,
+	"Imports": [
+		"internal/race",
+		"internal/runtime/atomic",
+		"internal/sync",
+		"internal/synctest",
+		"runtime",
+		"sync/atomic",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "unicode",
+	"Standard": true
+}
+{
+	"ImportPath": "reflect",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/abi",
+		"internal/bytealg",
+		"internal/goarch",
+		"internal/goexperiment",
+		"internal/race",
+		"internal/runtime/maps",
+		"internal/runtime/sys",
+		"internal/strconv",
+		"internal/unsafeheader",
+		"iter",
+		"math",
+		"runtime",
+		"strconv",
+		"sync",
+		"unicode",
+		"unicode/utf8",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "slices",
+	"Standard": true,
+	"Imports": [
+		"cmp",
+		"iter",
+		"math/bits",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/fmtsort",
+	"Standard": true,
+	"Imports": [
+		"cmp",
+		"reflect",
+		"slices"
+	]
+}
+{
+	"ImportPath": "io",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"sync"
+	]
+}
+{
+	"ImportPath": "internal/oserror",
+	"Standard": true,
+	"Imports": [
+		"errors"
+	]
+}
+{
+	"ImportPath": "path",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/bytealg",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "syscall",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/asan",
+		"internal/bytealg",
+		"internal/byteorder",
+		"internal/goarch",
+		"internal/msan",
+		"internal/oserror",
+		"internal/race",
+		"internal/runtime/syscall/linux",
+		"internal/strconv",
+		"runtime",
+		"slices",
+		"sync",
+		"sync/atomic",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "time",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/bytealg",
+		"internal/stringslite",
+		"math/bits",
+		"runtime",
+		"sync",
+		"syscall",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "io/fs",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/bytealg",
+		"internal/oserror",
+		"io",
+		"path",
+		"slices",
+		"time",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "internal/filepathlite",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/bytealg",
+		"internal/stringslite",
+		"io/fs",
+		"slices"
+	]
+}
+{
+	"ImportPath": "internal/syscall/unix",
+	"Standard": true,
+	"Imports": [
+		"internal/strconv",
+		"runtime",
+		"sync/atomic",
+		"syscall",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/poll",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/strconv",
+		"internal/syscall/unix",
+		"io",
+		"runtime",
+		"sync",
+		"sync/atomic",
+		"syscall",
+		"time",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "internal/syscall/execenv",
+	"Standard": true,
+	"Imports": [
+		"syscall"
+	]
+}
+{
+	"ImportPath": "internal/testlog",
+	"Standard": true,
+	"Imports": [
+		"sync",
+		"sync/atomic",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "os",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/bytealg",
+		"internal/byteorder",
+		"internal/filepathlite",
+		"internal/goarch",
+		"internal/poll",
+		"internal/strconv",
+		"internal/stringslite",
+		"internal/syscall/execenv",
+		"internal/syscall/unix",
+		"internal/testlog",
+		"io",
+		"io/fs",
+		"runtime",
+		"slices",
+		"sync",
+		"sync/atomic",
+		"syscall",
+		"time",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "fmt",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/fmtsort",
+		"internal/stringslite",
+		"io",
+		"math",
+		"os",
+		"reflect",
+		"slices",
+		"strconv",
+		"sync",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "example.com/orders",
+	"Module": {
+		"Path": "example.com/orders",
+		"Main": true,
+		"Dir": "/workspace/repo/examples/orders",
+		"GoMod": "/workspace/repo/examples/orders/go.mod",
+		"GoVersion": "1.24"
+	},
+	"Imports": [
+		"example.com/clock",
+		"example.com/payclient",
+		"example.com/retry",
+		"fmt"
+	]
+}
+{
+	"ImportPath": "bytes",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/bytealg",
+		"io",
+		"iter",
+		"math/bits",
+		"unicode",
+		"unicode/utf8",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "context",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/reflectlite",
+		"sync",
+		"sync/atomic",
+		"time"
+	]
+}
+{
+	"ImportPath": "encoding",
+	"Standard": true
+}
+{
+	"ImportPath": "strings",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/abi",
+		"internal/bytealg",
+		"internal/stringslite",
+		"io",
+		"iter",
+		"math/bits",
+		"sync",
+		"unicode",
+		"unicode/utf8",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "flag",
+	"Standard": true,
+	"Imports": [
+		"encoding",
+		"errors",
+		"fmt",
+		"io",
+		"os",
+		"reflect",
+		"runtime",
+		"slices",
+		"strconv",
+		"strings",
+		"time"
+	]
+}
+{
+	"ImportPath": "bufio",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"errors",
+		"io",
+		"strings",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "internal/sysinfo",
+	"Standard": true,
+	"Imports": [
+		"bufio",
+		"bytes",
+		"internal/cpu",
+		"io",
+		"os",
+		"strings",
+		"sync"
+	]
+}
+{
+	"ImportPath": "internal/bisect",
+	"Standard": true,
+	"Imports": [
+		"runtime",
+		"sync",
+		"sync/atomic"
+	]
+}
+{
+	"ImportPath": "internal/godebug",
+	"Standard": true,
+	"Imports": [
+		"internal/bisect",
+		"internal/godebugs",
+		"sync",
+		"sync/atomic",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "math/rand",
+	"Standard": true,
+	"Imports": [
+		"internal/godebug",
+		"math",
+		"sync",
+		"sync/atomic",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "path/filepath",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/bytealg",
+		"internal/filepathlite",
+		"io/fs",
+		"os",
+		"runtime",
+		"slices",
+		"strings",
+		"syscall",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "runtime/debug",
+	"Standard": true,
+	"Imports": [
+		"fmt",
+		"internal/poll",
+		"os",
+		"runtime",
+		"slices",
+		"strconv",
+		"strings",
+		"time",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "runtime/trace",
+	"Standard": true,
+	"Imports": [
+		"context",
+		"errors",
+		"fmt",
+		"internal/trace/tracev2",
+		"io",
+		"runtime",
+		"slices",
+		"sync",
+		"sync/atomic",
+		"time",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "testing",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"context",
+		"errors",
+		"flag",
+		"fmt",
+		"internal/race",
+		"internal/sysinfo",
+		"io",
+		"math",
+		"math/rand",
+		"os",
+		"path/filepath",
+		"reflect",
+		"runtime",
+		"runtime/debug",
+		"runtime/trace",
+		"slices",
+		"strconv",
+		"strings",
+		"sync",
+		"sync/atomic",
+		"time",
+		"unicode",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "hash",
+	"Standard": true,
+	"Imports": [
+		"io"
+	]
+}
+{
+	"ImportPath": "crypto",
+	"Standard": true,
+	"Imports": [
+		"hash",
+		"io",
+		"strconv"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140deps/godebug",
+	"Standard": true,
+	"Imports": [
+		"internal/godebug"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140",
+	"Standard": true,
+	"Imports": [
+		"crypto/internal/fips140deps/godebug",
+		"errors",
+		"runtime",
+		"strings",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/alias",
+	"Standard": true,
+	"Imports": [
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140deps/byteorder",
+	"Standard": true,
+	"Imports": [
+		"internal/byteorder"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140deps/cpu",
+	"Standard": true,
+	"Imports": [
+		"internal/cpu",
+		"internal/goarch"
+	]
+}
+{
+	"ImportPath": "crypto/internal/impl",
+	"Standard": true,
+	"Imports": [
+		"strings"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/sha256",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"crypto/internal/fips140",
+		"crypto/internal/fips140deps/byteorder",
+		"crypto/internal/fips140deps/cpu",
+		"crypto/internal/impl",
+		"errors",
+		"hash",
+		"math/bits"
+	]
+}
+{
+	"ImportPath": "crypto/internal/constanttime",
+	"Standard": true
+}
+{
+	"ImportPath": "crypto/internal/fips140/subtle",
+	"Standard": true,
+	"Imports": [
+		"crypto/internal/constanttime",
+		"crypto/internal/fips140/alias",
+		"crypto/internal/fips140deps/byteorder",
+		"math/bits"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/sha3",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"crypto/internal/fips140",
+		"crypto/internal/fips140/subtle",
+		"crypto/internal/fips140deps/byteorder",
+		"crypto/internal/fips140deps/cpu",
+		"crypto/internal/impl",
+		"errors",
+		"math/bits",
+		"runtime",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/sha512",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"crypto/internal/fips140",
+		"crypto/internal/fips140deps/byteorder",
+		"crypto/internal/fips140deps/cpu",
+		"crypto/internal/impl",
+		"errors",
+		"hash",
+		"math/bits"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/hmac",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"crypto/internal/fips140",
+		"crypto/internal/fips140/sha256",
+		"crypto/internal/fips140/sha3",
+		"crypto/internal/fips140/sha512",
+		"errors",
+		"hash"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/check",
+	"Standard": true,
+	"Imports": [
+		"crypto/internal/fips140",
+		"crypto/internal/fips140/hmac",
+		"crypto/internal/fips140/sha256",
+		"crypto/internal/fips140deps/byteorder",
+		"crypto/internal/fips140deps/godebug",
+		"io",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/aes",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"crypto/internal/fips140",
+		"crypto/internal/fips140/alias",
+		"crypto/internal/fips140/check",
+		"crypto/internal/fips140/subtle",
+		"crypto/internal/fips140deps/byteorder",
+		"crypto/internal/fips140deps/cpu",
+		"crypto/internal/fips140deps/godebug",
+		"crypto/internal/impl",
+		"errors",
+		"math/bits",
+		"strconv"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140deps/time",
+	"Standard": true,
+	"Imports": [
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "crypto/internal/entropy/v1.0.0",
+	"Standard": true,
+	"Imports": [
+		"crypto/internal/fips140deps/time",
+		"errors",
+		"math/bits",
+		"sync/atomic",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "crypto/internal/sysrand",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"internal/syscall/unix",
+		"math",
+		"os",
+		"runtime",
+		"sync",
+		"sync/atomic",
+		"syscall",
+		"time",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/drbg",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"crypto/internal/entropy/v1.0.0",
+		"crypto/internal/fips140",
+		"crypto/internal/fips140/aes",
+		"crypto/internal/fips140/check",
+		"crypto/internal/fips140/subtle",
+		"crypto/internal/fips140deps/byteorder",
+		"crypto/internal/sysrand",
+		"errors",
+		"io",
+		"math/bits",
+		"sync",
+		"sync/atomic"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140/aes/gcm",
+	"Standard": true,
+	"Imports": [
+		"crypto/internal/fips140",
+		"crypto/internal/fips140/aes",
+		"crypto/internal/fips140/alias",
+		"crypto/internal/fips140/check",
+		"crypto/internal/fips140/drbg",
+		"crypto/internal/fips140/subtle",
+		"crypto/internal/fips140deps/byteorder",
+		"crypto/internal/fips140deps/cpu",
+		"crypto/internal/impl",
+		"errors",
+		"math"
+	]
+}
+{
+	"ImportPath": "crypto/fips140",
+	"Standard": true,
+	"Imports": [
+		"crypto/internal/fips140",
+		"crypto/internal/fips140/check",
+		"internal/godebug",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "crypto/internal/fips140only",
+	"Standard": true,
+	"Imports": [
+		"crypto/fips140",
+		"crypto/internal/fips140/drbg",
+		"crypto/internal/fips140/sha256",
+		"crypto/internal/fips140/sha3",
+		"crypto/internal/fips140/sha512",
+		"hash",
+		"io"
+	]
+}
+{
+	"ImportPath": "crypto/subtle",
+	"Standard": true,
+	"Imports": [
+		"crypto/internal/constanttime",
+		"crypto/internal/fips140/subtle",
+		"internal/runtime/sys",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "crypto/cipher",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"crypto/internal/fips140/aes",
+		"crypto/internal/fips140/aes/gcm",
+		"crypto/internal/fips140/alias",
+		"crypto/internal/fips140only",
+		"crypto/subtle",
+		"errors",
+		"internal/byteorder",
+		"io"
+	]
+}
+{
+	"ImportPath": "crypto/internal/boring/sig",
+	"Standard": true
+}
+{
+	"ImportPath": "crypto/internal/boring",
+	"Standard": true,
+	"Imports": [
+		"crypto",
+		"crypto/cipher",
+		"crypto/internal/boring/sig",
+		"hash"
+	]
+}
+{
+	"ImportPath": "crypto/sha256",
+	"Standard": true,
+	"Imports": [
+		"crypto",
+		"crypto/internal/boring",
+		"crypto/internal/fips140/sha256",
+		"hash"
+	]
+}
+{
+	"ImportPath": "encoding/binary",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"io",
+		"math",
+		"reflect",
+		"slices",
+		"sync"
+	]
+}
+{
+	"ImportPath": "encoding/json/internal",
+	"Standard": true,
+	"Imports": [
+		"errors"
+	]
+}
+{
+	"ImportPath": "encoding/json/internal/jsonflags",
+	"Standard": true,
+	"Imports": [
+		"encoding/json/internal"
+	]
+}
+{
+	"ImportPath": "encoding/json/internal/jsonopts",
+	"Standard": true,
+	"Imports": [
+		"encoding/json/internal",
+		"encoding/json/internal/jsonflags"
+	]
+}
+{
+	"ImportPath": "unicode/utf16",
+	"Standard": true
+}
+{
+	"ImportPath": "encoding/json/internal/jsonwire",
+	"Standard": true,
+	"Imports": [
+		"cmp",
+		"encoding/json/internal/jsonflags",
+		"errors",
+		"io",
+		"math",
+		"slices",
+		"strconv",
+		"strings",
+		"unicode",
+		"unicode/utf16",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "encoding/json/jsontext",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"encoding/json/internal",
+		"encoding/json/internal/jsonflags",
+		"encoding/json/internal/jsonopts",
+		"encoding/json/internal/jsonwire",
+		"errors",
+		"io",
+		"iter",
+		"math",
+		"math/bits",
+		"slices",
+		"strconv",
+		"strings",
+		"sync",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "encoding/base32",
+	"Standard": true,
+	"Imports": [
+		"io",
+		"slices",
+		"strconv"
+	]
+}
+{
+	"ImportPath": "encoding/base64",
+	"Standard": true,
+	"Imports": [
+		"internal/byteorder",
+		"io",
+		"slices",
+		"strconv"
+	]
+}
+{
+	"ImportPath": "encoding/hex",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"fmt",
+		"io",
+		"slices",
+		"strings"
+	]
+}
+{
+	"ImportPath": "encoding/json/v2",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"cmp",
+		"encoding",
+		"encoding/base32",
+		"encoding/base64",
+		"encoding/binary",
+		"encoding/hex",
+		"encoding/json/internal",
+		"encoding/json/internal/jsonflags",
+		"encoding/json/internal/jsonopts",
+		"encoding/json/internal/jsonwire",
+		"encoding/json/jsontext",
+		"errors",
+		"fmt",
+		"io",
+		"math",
+		"math/bits",
+		"reflect",
+		"slices",
+		"strconv",
+		"strings",
+		"sync",
+		"time",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "encoding/json",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"cmp",
+		"encoding",
+		"encoding/json/internal",
+		"encoding/json/internal/jsonflags",
+		"encoding/json/internal/jsonopts",
+		"encoding/json/internal/jsonwire",
+		"encoding/json/jsontext",
+		"encoding/json/v2",
+		"errors",
+		"fmt",
+		"io",
+		"reflect",
+		"strconv",
+		"strings"
+	]
+}
+{
+	"ImportPath": "go/token",
+	"Standard": true,
+	"Imports": [
+		"cmp",
+		"fmt",
+		"iter",
+		"slices",
+		"strconv",
+		"sync",
+		"sync/atomic",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "sort",
+	"Standard": true,
+	"Imports": [
+		"internal/reflectlite",
+		"math/bits",
+		"slices"
+	]
+}
+{
+	"ImportPath": "go/scanner",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"fmt",
+		"go/token",
+		"io",
+		"path/filepath",
+		"sort",
+		"strconv",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "go/ast",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"cmp",
+		"fmt",
+		"go/scanner",
+		"go/token",
+		"io",
+		"iter",
+		"os",
+		"reflect",
+		"slices",
+		"strconv",
+		"strings",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "go/build/constraint",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"strconv",
+		"strings",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "go/parser",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"errors",
+		"fmt",
+		"go/ast",
+		"go/build/constraint",
+		"go/scanner",
+		"go/token",
+		"io",
+		"io/fs",
+		"os",
+		"path/filepath",
+		"strings"
+	]
+}
+{
+	"ImportPath": "os/exec",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"context",
+		"errors",
+		"internal/godebug",
+		"internal/syscall/execenv",
+		"internal/syscall/unix",
+		"io",
+		"io/fs",
+		"os",
+		"path/filepath",
+		"runtime",
+		"strconv",
+		"strings",
+		"sync/atomic",
+		"syscall",
+		"time"
+	]
+}
+{
+	"ImportPath": "internal/fuzz",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"context",
+		"crypto/sha256",
+		"encoding/binary",
+		"encoding/json",
+		"errors",
+		"fmt",
+		"go/ast",
+		"go/parser",
+		"go/token",
+		"internal/godebug",
+		"io",
+		"math",
+		"math/bits",
+		"os",
+		"os/exec",
+		"path/filepath",
+		"reflect",
+		"runtime",
+		"strconv",
+		"strings",
+		"sync",
+		"sync/atomic",
+		"syscall",
+		"time",
+		"unicode/utf8",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "os/signal",
+	"Standard": true,
+	"Imports": [
+		"context",
+		"os",
+		"slices",
+		"sync",
+		"syscall"
+	]
+}
+{
+	"ImportPath": "regexp/syntax",
+	"Standard": true,
+	"Imports": [
+		"slices",
+		"sort",
+		"strconv",
+		"strings",
+		"sync",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "regexp",
+	"Standard": true,
+	"Imports": [
+		"bytes",
+		"io",
+		"iter",
+		"regexp/syntax",
+		"slices",
+		"strconv",
+		"strings",
+		"sync",
+		"unicode",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "compress/flate",
+	"Standard": true,
+	"Imports": [
+		"bufio",
+		"errors",
+		"fmt",
+		"io",
+		"math",
+		"math/bits",
+		"slices",
+		"strconv",
+		"sync"
+	]
+}
+{
+	"ImportPath": "hash/crc32",
+	"Standard": true,
+	"Imports": [
+		"errors",
+		"hash",
+		"internal/byteorder",
+		"internal/cpu",
+		"sync",
+		"sync/atomic"
+	]
+}
+{
+	"ImportPath": "compress/gzip",
+	"Standard": true,
+	"Imports": [
+		"bufio",
+		"compress/flate",
+		"encoding/binary",
+		"errors",
+		"fmt",
+		"hash/crc32",
+		"io",
+		"time"
+	]
+}
+{
+	"ImportPath": "text/tabwriter",
+	"Standard": true,
+	"Imports": [
+		"fmt",
+		"io",
+		"unicode/utf8"
+	]
+}
+{
+	"ImportPath": "runtime/pprof",
+	"Standard": true,
+	"Imports": [
+		"bufio",
+		"bytes",
+		"cmp",
+		"compress/gzip",
+		"context",
+		"encoding/binary",
+		"errors",
+		"fmt",
+		"internal/abi",
+		"internal/profilerecord",
+		"internal/runtime/pprof/label",
+		"io",
+		"math",
+		"os",
+		"runtime",
+		"slices",
+		"sort",
+		"strconv",
+		"strings",
+		"sync",
+		"syscall",
+		"text/tabwriter",
+		"time",
+		"unsafe"
+	]
+}
+{
+	"ImportPath": "testing/internal/testdeps",
+	"Standard": true,
+	"Imports": [
+		"bufio",
+		"context",
+		"internal/fuzz",
+		"internal/testlog",
+		"io",
+		"os",
+		"os/signal",
+		"reflect",
+		"regexp",
+		"runtime/pprof",
+		"strings",
+		"sync",
+		"time"
+	]
+}
+{
+	"ImportPath": "example.com/assert",
+	"Module": {
+		"Path": "example.com/assert",
+		"Version": "v1.2.0",
+		"Time": "2026-01-01T00:00:00Z",
+		"Dir": "/tmp/exmodcache2/example.com/assert@v1.2.0",
+		"GoMod": "/tmp/exmodcache2/cache/download/example.com/assert/@v/v1.2.0.mod",
+		"GoVersion": "1.21",
+		"Sum": "h1:J18HwuznzUDou3wBvROUse0fs2V7+/Mi3r8T9eLvdxA=",
+		"GoModSum": "h1:QbrEMVca73Xh4KLp0qeVOoqMept/eY+jpu3muMHnG+Y="
+	}
+}
+{
+	"ImportPath": "example.com/orders [example.com/orders.test]",
+	"Module": {
+		"Path": "example.com/orders",
+		"Main": true,
+		"Dir": "/workspace/repo/examples/orders",
+		"GoMod": "/workspace/repo/examples/orders/go.mod",
+		"GoVersion": "1.24"
+	},
+	"Imports": [
+		"example.com/assert",
+		"example.com/payclient",
+		"example.com/retry",
+		"testing",
+		"example.com/clock",
+		"example.com/payclient",
+		"example.com/retry",
+		"fmt"
+	]
+}
+{
+	"ImportPath": "example.com/orders.test",
+	"Module": {
+		"Path": "example.com/orders",
+		"Main": true,
+		"Dir": "/workspace/repo/examples/orders",
+		"GoMod": "/workspace/repo/examples/orders/go.mod",
+		"GoVersion": "1.24"
+	},
+	"Imports": [
+		"example.com/orders [example.com/orders.test]",
+		"os",
+		"reflect",
+		"testing",
+		"testing/internal/testdeps"
+	]
+}

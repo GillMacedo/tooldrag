@@ -1,0 +1,24 @@
+{
+	"Module": {
+		"Path": "example.com/orders-split"
+	},
+	"Go": "1.24",
+	"Require": [
+		{
+			"Path": "example.com/assert",
+			"Version": "v1.0.0"
+		},
+		{
+			"Path": "example.com/clock",
+			"Version": "v1.0.0"
+		},
+		{
+			"Path": "example.com/payclient",
+			"Version": "v1.0.0"
+		},
+		{
+			"Path": "example.com/retry",
+			"Version": "v1.0.0"
+		}
+	]
+}

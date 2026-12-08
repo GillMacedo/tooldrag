@@ -1,0 +1,46 @@
+[
+	{
+		"package": "github.com/go-swagger/go-swagger/cmd/swagger",
+		"source": "go.mod:251"
+	},
+	{
+		"package": "github.com/mikefarah/yq/v4",
+		"source": "go.mod:252"
+	},
+	{
+		"package": "go.uber.org/mock/mockgen",
+		"source": "go.mod:253"
+	},
+	{
+		"package": "golang.org/x/tools/cmd/goimports",
+		"source": "go.mod:254"
+	},
+	{
+		"package": "github.com/mattn/goveralls",
+		"source": "fosite/go_mod_indirect_pins.go:9",
+		"tags": [
+			"tools"
+		]
+	},
+	{
+		"package": "github.com/ory/go-acc",
+		"source": "fosite/go_mod_indirect_pins.go:11",
+		"tags": [
+			"tools"
+		]
+	},
+	{
+		"package": "github.com/mattn/goveralls",
+		"source": "fosite/tools.go:9",
+		"tags": [
+			"tools"
+		]
+	},
+	{
+		"package": "github.com/ory/go-acc",
+		"source": "fosite/tools.go:12",
+		"tags": [
+			"tools"
+		]
+	}
+]
